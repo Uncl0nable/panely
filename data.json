@@ -53,7 +53,8 @@
           "channel": "MobileReviewsEh"
         }
       ],
-      "product_url": "https://bigblue-tech.com/products/solarpowa-x60"
+      "product_url": "https://bigblue-tech.com/products/solarpowa-x60",
+      "dimensions_cm": "25,8 × 21,4 × 6,0 cm"
     },
     {
       "id": "bigblue-b406-80w",
@@ -104,7 +105,8 @@
           "channel": "Pop Nomad Adventures"
         }
       ],
-      "product_url": "https://bigblue-tech.com/"
+      "product_url": "https://bigblue-tech.com/",
+      "dimensions_cm": "41,6 × 41,0 × 4,0 cm"
     },
     {
       "id": "bigblue-solarpowa-100",
@@ -155,7 +157,8 @@
           "channel": "Jeffery Geer"
         }
       ],
-      "product_url": "https://bigblue-tech.com/collections/solar-panel"
+      "product_url": "https://bigblue-tech.com/collections/solar-panel",
+      "dimensions_cm": "53,1 × 55,3 × 3,5 cm"
     },
     {
       "id": "anker-solix-ps60",
@@ -206,7 +209,8 @@
           "channel": "Footprint Hero with Alex Beale"
         }
       ],
-      "product_url": "https://www.ankersolix.com/eu/products/ps60-portable-solar-panel"
+      "product_url": "https://www.ankersolix.com/eu/products/ps60-portable-solar-panel",
+      "dimensions_cm": "26,6 × 23,2 × 6,4 cm"
     },
     {
       "id": "anker-solix-ps100-bifacial",
@@ -257,7 +261,8 @@
           "channel": "Footprint Hero with Alex Beale"
         }
       ],
-      "product_url": "https://anker.com.sg/products/anker-solix-ps100-bifacial-portable-solar-panel-100w-power-foldable-dual-sided-solar-charger-as310"
+      "product_url": "https://anker.com.sg/products/anker-solix-ps100-bifacial-portable-solar-panel-100w-power-foldable-dual-sided-solar-charger-as310",
+      "dimensions_cm": "51,0 × 60,0 × 6,4 cm"
     },
     {
       "id": "anker-625-solar-panel-100w",
@@ -308,7 +313,8 @@
           "channel": "Footprint Hero with Alex Beale"
         }
       ],
-      "product_url": "https://service.anker.com/article-description/Introduction-to-Anker-625-Solar-Panel-100W"
+      "product_url": "https://service.anker.com/article-description/Introduction-to-Anker-625-Solar-Panel-100W",
+      "dimensions_cm": "52,5 × 47,0 × 8,5 cm"
     },
     {
       "id": "ecoflow-60w-portable-type-c",
@@ -359,7 +365,8 @@
           "channel": "Tech Made Easy"
         }
       ],
-      "product_url": "https://eu.ecoflow.com/products/ecoflow-60w-portable-solar-panel"
+      "product_url": "https://eu.ecoflow.com/products/ecoflow-60w-portable-solar-panel",
+      "dimensions_cm": "31,7 × 30,9 × 4,0 cm"
     },
     {
       "id": "ecoflow-100w-flexible",
@@ -410,7 +417,8 @@
           "channel": "James Flores"
         }
       ],
-      "product_url": "https://us.ecoflow.com/products/100w-flexible-solar-panel"
+      "product_url": "https://us.ecoflow.com/products/100w-flexible-solar-panel",
+      "dimensions_cm": "105,5 × 61,2 × 2,5 cm (ohybný)"
     },
     {
       "id": "ecoflow-110w-portable-nextgen",
@@ -461,7 +469,8 @@
           "channel": "vuaeco"
         }
       ],
-      "product_url": "https://us.ecoflow.com/products/110w-portable-solar-panel"
+      "product_url": "https://us.ecoflow.com/products/110w-portable-solar-panel",
+      "dimensions_cm": "42,0 × 48,0 × 2,5 cm"
     },
     {
       "id": "allpowers-sp026-60w",
@@ -512,7 +521,8 @@
           "channel": "Urban Survivor"
         }
       ],
-      "product_url": "https://iallpowers.eu/products/allpowers-sp026-60w-foldable-solar-panelpolysilicon-cells"
+      "product_url": "https://iallpowers.eu/products/allpowers-sp026-60w-foldable-solar-panelpolysilicon-cells",
+      "dimensions_cm": "38,0 × 25,5 × 7,0 cm"
     },
     {
       "id": "allpowers-sp012-100w",
@@ -563,7 +573,8 @@
           "channel": "Ana's Food & Lifestyle"
         }
       ],
-      "product_url": "https://iallpowers.eu/products/allpowers-sp012-solar-panel-100w"
+      "product_url": "https://iallpowers.eu/products/allpowers-sp012-solar-panel-100w",
+      "dimensions_cm": "32,0 × 19,0 × 8,0 cm"
     },
     {
       "id": "allpowers-sp027-100w",
@@ -614,7 +625,8 @@
           "channel": "Survival Superhero"
         }
       ],
-      "product_url": "https://iallpowers.eu/products/allpowers-sp027-solar-panel-100w-polycrystalline-cells"
+      "product_url": "https://iallpowers.eu/products/allpowers-sp027-solar-panel-100w-polycrystalline-cells",
+      "dimensions_cm": "51,0 × 65,0 × 3,0 cm"
     },
     {
       "id": "allpowers-sf100-flexible-100w",
@@ -665,7 +677,8 @@
           "channel": "James Flores"
         }
       ],
-      "product_url": "https://iallpowers.com/products/allpowers-sf100-flexible-solar-panel-100w"
+      "product_url": "https://iallpowers.com/products/allpowers-sf100-flexible-solar-panel-100w",
+      "dimensions_cm": "58,7 × 58,7 × 0,6 cm (ohybný)"
     },
     {
       "id": "jackery-solarsaga-80",
@@ -716,7 +729,8 @@
           "channel": "Italjohn"
         }
       ],
-      "product_url": "https://www.jackery.com/products/solarsaga-80w-solar-panel"
+      "product_url": "https://www.jackery.com/products/solarsaga-80w-solar-panel",
+      "dimensions_cm": "90,6 × 52,8 × 2,7 cm (pevný)"
     },
     {
       "id": "jackery-solarsaga-100-air",
@@ -767,7 +781,8 @@
           "channel": "Greyson’s Garage"
         }
       ],
-      "product_url": "https://www.jackery.com/products/jackery-solarsaga-100-air"
+      "product_url": "https://www.jackery.com/products/jackery-solarsaga-100-air",
+      "dimensions_cm": "42,4 × 42,3 × 4,7 cm"
     },
     {
       "id": "jackery-solarsaga-100",
@@ -818,7 +833,8 @@
           "channel": "Greyson’s Garage"
         }
       ],
-      "product_url": "https://www.jackery.com/products/solarsaga-100w-solar-panel"
+      "product_url": "https://www.jackery.com/products/solarsaga-100w-solar-panel",
+      "dimensions_cm": "61,0 × 53,5 × 3,5 cm"
     },
     {
       "id": "bluetti-pv68",
@@ -869,7 +885,8 @@
           "channel": "Raspberry Rock ASMR"
         }
       ],
-      "product_url": "https://www.bluettipower.com/products/bluetti-pv68-solar-panel"
+      "product_url": "https://www.bluettipower.com/products/bluetti-pv68-solar-panel",
+      "dimensions_cm": "50,0 × 55,0 × 2,5 cm"
     },
     {
       "id": "bluetti-pv100",
@@ -920,7 +937,8 @@
           "channel": "Rob"
         }
       ],
-      "product_url": "https://www.bluettipower.com/products/pv100fx-flexible-solar-panel"
+      "product_url": "https://www.bluettipower.com/products/pv100fx-flexible-solar-panel",
+      "dimensions_cm": "59,5 × 56,5 × 3,5 cm"
     },
     {
       "id": "bluetti-sp120",
@@ -971,7 +989,8 @@
           "channel": "MakeUseOf"
         }
       ],
-      "product_url": "https://www.bluettipower.com/products/bluetti-120w-solar-panel"
+      "product_url": "https://www.bluettipower.com/products/bluetti-120w-solar-panel",
+      "dimensions_cm": "47,4 × 47,1 × 7,5 cm"
     },
     {
       "id": "goal-zero-nomad-100",
@@ -1022,7 +1041,8 @@
           "channel": "Danny Blanchard"
         }
       ],
-      "product_url": "https://goalzero.com/products/nomad-100-solar-panel"
+      "product_url": "https://goalzero.com/products/nomad-100-solar-panel",
+      "dimensions_cm": "52,0 × 39,4 × 5,1 cm"
     },
     {
       "id": "renogy-e-flex-80",
@@ -1073,7 +1093,8 @@
           "channel": "MegaWoodswalker"
         }
       ],
-      "product_url": "https://ca.renogy.com/products/renogy-e-flex-80w-portable-solar-panel"
+      "product_url": "https://ca.renogy.com/products/renogy-e-flex-80w-portable-solar-panel",
+      "dimensions_cm": "63,1 × 43,5 × 2,5 cm"
     },
     {
       "id": "renogy-e-flex-100",
@@ -1124,7 +1145,8 @@
           "channel": "Everyday Solar"
         }
       ],
-      "product_url": "https://www.renogy.com/e-flex-100-200w-n-type-portable-solar-panel/"
+      "product_url": "https://www.renogy.com/e-flex-100-200w-n-type-portable-solar-panel/",
+      "dimensions_cm": "61,6 × 53,6 × 4,5 cm"
     },
     {
       "id": "renogy-120w-foldable",
@@ -1175,7 +1197,8 @@
           "channel": "Sailing Sunday"
         }
       ],
-      "product_url": "https://www.renogy.com/collections/solar-panels"
+      "product_url": "https://www.renogy.com/collections/solar-panels",
+      "dimensions_cm": "67,0 × 55,1 × 2,5 cm"
     },
     {
       "id": "nitecore-fsp100",
@@ -1226,7 +1249,8 @@
           "channel": "GeneratorGrid"
         }
       ],
-      "product_url": "https://www.nitecore.com/product/fsp100"
+      "product_url": "https://www.nitecore.com/product/fsp100",
+      "dimensions_cm": "29,0 × 34,0 × 7,0 cm"
     },
     {
       "id": "ugreen-sc100",
@@ -1277,7 +1301,8 @@
           "channel": "TUSTIC Tecnologia"
         }
       ],
-      "product_url": "https://ugreen.jp/products/solar-panel-100w-sc100"
+      "product_url": "https://ugreen.jp/products/solar-panel-100w-sc100",
+      "dimensions_cm": "54,0 × 39,0 × 6,0 cm"
     },
     {
       "id": "flexsolar-c60",
@@ -1328,7 +1353,8 @@
           "channel": "AskIve Solar"
         }
       ],
-      "product_url": "https://flexsolarenergies.com/products/60w-foldable-solar-panel"
+      "product_url": "https://flexsolarenergies.com/products/60w-foldable-solar-panel",
+      "dimensions_cm": "35,0 × 23,0 × 5,5 cm"
     },
     {
       "id": "flexsolar-c100",
@@ -1379,7 +1405,8 @@
           "channel": "2 Standard Deviations"
         }
       ],
-      "product_url": "https://flexsolarenergies.com/products/flexsolar-c100-foldable-solar-panel-charger-100w"
+      "product_url": "https://flexsolarenergies.com/products/flexsolar-c100-foldable-solar-panel-charger-100w",
+      "dimensions_cm": "68,9 × 61,1 × 3,5 cm"
     },
     {
       "id": "flexsolar-c120-pro",
@@ -1430,7 +1457,8 @@
           "channel": "FlexSolar"
         }
       ],
-      "product_url": "https://flexsolarenergies.com/products/flexsolar-c120-foldable-solar-panel-charger-120w"
+      "product_url": "https://flexsolarenergies.com/products/flexsolar-c120-foldable-solar-panel-charger-120w",
+      "dimensions_cm": "56,4 × 35,8 × 4,1 cm"
     },
     {
       "id": "flashfish-tsp60",
@@ -1481,7 +1509,8 @@
           "channel": "Jason Chen"
         }
       ],
-      "product_url": "https://www.flashfishtech.com/products/flashfish-tsp60-portable-solar-panel-18v-60w-foldable-charger"
+      "product_url": "https://www.flashfishtech.com/products/flashfish-tsp60-portable-solar-panel-18v-60w-foldable-charger",
+      "dimensions_cm": "45,6 × 41,7 × 5,0 cm"
     },
     {
       "id": "flashfish-tsp100",
@@ -1532,7 +1561,8 @@
           "channel": "L HR"
         }
       ],
-      "product_url": "https://www.flashfishtech.com/products/flashfish-tsp100-portable-solar-panel-100w-18v-foldable"
+      "product_url": "https://www.flashfishtech.com/products/flashfish-tsp100-portable-solar-panel-100w-18v-foldable",
+      "dimensions_cm": "41,5 × 40,2 × 4,0 cm"
     },
     {
       "id": "choetech-sc007-80w",
@@ -1583,7 +1613,8 @@
           "channel": "Aus Power Banks"
         }
       ],
-      "product_url": "https://choetech.com/products/sc007-choetech-80w-18v-solar-charger-with-usb-c-pd-30w"
+      "product_url": "https://choetech.com/products/sc007-choetech-80w-18v-solar-charger-with-usb-c-pd-30w",
+      "dimensions_cm": "41,0 × 36,0 × 2,5 cm"
     },
     {
       "id": "choetech-sc008-120w",
@@ -1634,7 +1665,8 @@
           "channel": "Colin Russell Scottish wild camper"
         }
       ],
-      "product_url": "https://choetech.com/products/choetech-120w-foldable-solar-charger-with-kickstands-18v-dc-60w-pd-type-c"
+      "product_url": "https://choetech.com/products/choetech-120w-foldable-solar-charger-with-kickstands-18v-dc-60w-pd-type-c",
+      "dimensions_cm": "47,0 × 36,5 × 7,0 cm"
     },
     {
       "id": "daranener-sp100",
@@ -1685,7 +1717,8 @@
           "channel": "We Review For You"
         }
       ],
-      "product_url": "https://www.daranener.de/products/daranener-100w-solar-panel"
+      "product_url": "https://www.daranener.de/products/daranener-100w-solar-panel",
+      "dimensions_cm": "55,0 × 56,8 × 3,5 cm"
     },
     {
       "id": "rockpals-sp002-60w",
@@ -1736,7 +1769,8 @@
           "channel": "najie cadir"
         }
       ],
-      "product_url": "https://solarparadise.com/products/rockpals-sp002-foldable-solar-panel"
+      "product_url": "https://solarparadise.com/products/rockpals-sp002-foldable-solar-panel",
+      "dimensions_cm": "34,0 × 35,1 × 6,0 cm"
     },
     {
       "id": "rockpals-sp003-100w",
@@ -1787,7 +1821,8 @@
           "channel": "The Hippie Geeks"
         }
       ],
-      "product_url": "https://solarparadise.com/products/rockpals-sp003-portable-solar-panel"
+      "product_url": "https://solarparadise.com/products/rockpals-sp003-portable-solar-panel",
+      "dimensions_cm": "44,0 × 37,0 × 5,5 cm"
     },
     {
       "id": "vtoman-vs110",
@@ -1838,7 +1873,8 @@
           "channel": "Last Game Hunter"
         }
       ],
-      "product_url": "https://vtoman.com/products/vtoman-110w-portable-solar-panel"
+      "product_url": "https://vtoman.com/products/vtoman-110w-portable-solar-panel",
+      "dimensions_cm": "62,8 × 59,7 × 3,5 cm"
     },
     {
       "id": "oupes-100w-foldable",
@@ -1889,7 +1925,8 @@
           "channel": "Need Want Buy"
         }
       ],
-      "product_url": "https://oupes.com/products/oupes-100-portable-solar-panel"
+      "product_url": "https://oupes.com/products/oupes-100-portable-solar-panel",
+      "dimensions_cm": "55,5 × 59,0 × 5,0 cm"
     },
     {
       "id": "elecaenta-lsfc-60",
@@ -1940,7 +1977,8 @@
           "channel": "Fish Sleeping"
         }
       ],
-      "product_url": "https://elecaenta.com/products/lsfc-60w-portable-solar-panel"
+      "product_url": "https://elecaenta.com/products/lsfc-60w-portable-solar-panel",
+      "dimensions_cm": "36,5 × 36,0 × 0,5 cm"
     },
     {
       "id": "elecaenta-lsfc-120",
@@ -1991,7 +2029,8 @@
           "channel": "Jasonoid - Solar Power, Batteries, and More!"
         }
       ],
-      "product_url": "https://elecaenta.com/products/elecaenta-120w-portable-solar-panel"
+      "product_url": "https://elecaenta.com/products/elecaenta-120w-portable-solar-panel",
+      "dimensions_cm": "52,0 × 36,0 × 2,5 cm"
     },
     {
       "id": "fossibot-sp100-pro-bifacial",
@@ -2042,7 +2081,8 @@
           "channel": "The Solar Lab Plus and The Solar Lab"
         }
       ],
-      "product_url": "https://eu.fossibot.com/products/fossibot-sp100-pro"
+      "product_url": "https://eu.fossibot.com/products/fossibot-sp100-pro",
+      "dimensions_cm": "52,0 × 60,2 × 4,2 cm"
     },
     {
       "id": "dokio-ffsp-110m",
@@ -2093,7 +2133,8 @@
           "channel": "alex cc"
         }
       ],
-      "product_url": "http://www.dokiosolar.com/product/show-11.html"
+      "product_url": "http://www.dokiosolar.com/product/show-11.html",
+      "dimensions_cm": "50,0 × 70,0 × 1,2 cm"
     },
     {
       "id": "biolite-solarpanel-100",
@@ -2144,7 +2185,8 @@
           "channel": "Pure Power Solar with Max"
         }
       ],
-      "product_url": "https://www.bioliteenergy.com/products/solarpanel-100"
+      "product_url": "https://www.bioliteenergy.com/products/solarpanel-100",
+      "dimensions_cm": "51,0 × 36,2 × 3,8 cm"
     },
     {
       "id": "soshine-60w-portable",
@@ -2195,7 +2237,8 @@
           "channel": "SoGenFan"
         }
       ],
-      "product_url": "http://www.soshine.com.cn/c86-1.aspx"
+      "product_url": "http://www.soshine.com.cn/c86-1.aspx",
+      "dimensions_cm": "36,5 × 36,0 × 4,5 cm"
     },
     {
       "id": "poweroak-voltero-s120",
@@ -2236,7 +2279,8 @@
           "channel": "Seppi macht sich Frei !!!"
         }
       ],
-      "product_url": "https://poweroak.eu/solar-panels/voltero-s120-120w-18v-solar-panel-with-sunpower-cells"
+      "product_url": "https://poweroak.eu/solar-panels/voltero-s120-120w-18v-solar-panel-with-sunpower-cells",
+      "dimensions_cm": "42,0 × 29,0 × 3,0 cm"
     },
     {
       "id": "vevor-60w-foldable-n-type",
@@ -2287,7 +2331,8 @@
           "url": "https://www.youtube.com/watch?v=Rd_SDvRm_10",
           "channel": "Randy Reviews"
         }
-      ]
+      ],
+      "dimensions_cm": "31,0 × 23,0 × 5,0 cm"
     },
     {
       "id": "vevor-100w-flexible-solar-panel",
@@ -2322,7 +2367,8 @@
           "url": "https://www.youtube.com/watch?v=HLsz18oXEgo",
           "channel": "Everyday Solar"
         }
-      ]
+      ],
+      "dimensions_cm": "96,5 × 58,0 × 0,2 cm (ohybný)"
     },
     {
       "id": "vevor-100w-foldable-n-type-frame-kit",
@@ -2373,7 +2419,8 @@
           "url": "https://www.youtube.com/watch?v=HAU5K6uH5Cw",
           "channel": "Footprint Hero with Alex Beale"
         }
-      ]
+      ],
+      "dimensions_cm": "61,3 × 60,8 × 7,0 cm"
     },
     {
       "id": "vevor-120w-foldable-etfe",
@@ -2424,7 +2471,8 @@
           "url": "https://www.youtube.com/watch?v=nQaA710Ahh8",
           "channel": "Marko"
         }
-      ]
+      ],
+      "dimensions_cm": "47,9 × 53,5 × 3,0 cm"
     }
   ]
 }

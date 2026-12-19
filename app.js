@@ -320,6 +320,7 @@
 
           <div class="specs-row">
             <span class="spec-pill">Hmotnosť: <strong>${formatNumber(panel.weight_kg, 2)} kg</strong></span>
+            ${panel.dimensions_cm ? `<span class="spec-pill">Rozmer: <strong>${escapeHtml(panel.dimensions_cm)}</strong></span>` : ""}
             <span class="spec-pill">Pomer: <strong>${formatNumber(panel.power_to_weight_real, 1)} W/kg</strong> (reál)</span>
             <span class="spec-pill">STC/kg: <strong>${formatNumber(panel.power_to_weight_rated, 1)} W/kg</strong></span>
             <span class="spec-pill">Účinnosť: <strong>${formatNumber(panel.efficiency_pct, 1)} %</strong></span>
@@ -558,6 +559,7 @@
           ${renderMetricRow("Štítkový výkon (STC)", panels, (p) => p.rated_power_w, (v) => `${v} W`, "max")}
           ${renderMetricRow("Odhad reálneho výkonu", panels, (p) => p.real_power_w, (v) => `≈ ${v} W`, "max")}
           ${renderMetricRow("Hmotnosť", panels, (p) => p.weight_kg, (v) => `${formatNumber(v, 2)} kg`, "min")}
+          ${renderMetricRow("Rozmer (zložený)", panels, (p) => p.dimensions_cm || "—", (v) => escapeHtml(v), null)}
           ${renderMetricRow("Orientačná cena", panels, (p) => p.price_eur, (v) => `≈ ${v} €`, "min")}
           ${renderMetricRow("Pomer reálny W / kg", panels, (p) => p.power_to_weight_real, (v) => `${formatNumber(v, 1)} W/kg`, "max")}
           ${renderMetricRow("Pomer STC W / kg", panels, (p) => p.power_to_weight_rated, (v) => `${formatNumber(v, 1)} W/kg`, "max")}
