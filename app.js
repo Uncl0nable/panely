@@ -12,7 +12,10 @@
     searchQuery: "",
     sortBy: "ratio_real_desc",
     expandedIds: new Set(),
+    compareIds: [],
   };
+
+  const MAX_COMPARE = 3;
 
   const els = {
     searchInput: document.getElementById("searchInput"),
@@ -37,6 +40,14 @@
     statShown: document.getElementById("statShown"),
     statLightest: document.getElementById("statLightest"),
     statBestRatio: document.getElementById("statBestRatio"),
+    compareBar: document.getElementById("compareBar"),
+    compareBarTitle: document.getElementById("compareBarTitle"),
+    compareSlots: document.getElementById("compareSlots"),
+    clearCompareBtn: document.getElementById("clearCompareBtn"),
+    openCompareBtn: document.getElementById("openCompareBtn"),
+    compareModal: document.getElementById("compareModal"),
+    closeCompareBtn: document.getElementById("closeCompareBtn"),
+    compareTableWrap: document.getElementById("compareTableWrap"),
   };
 
   function escapeHtml(value) {
@@ -260,8 +271,11 @@
 
     const ddgFallback = `https://duckduckgo.com/?q=${encodeURIComponent(`${panel.model} solar panel review real world output`)}`;
 
+    const isSelectedCompare = state.compareIds.includes(panel.id);
+    const compareDisabled = !isSelectedCompare && state.compareIds.length >= MAX_COMPARE;
+
     return `
-      <article class="product-card" data-id="${escapeHtml(panel.id)}">
+      <article class="product-card ${isSelectedCompare ? "selected-compare" : ""}" data-id="${escapeHtml(panel.id)}">
         <div class="card-visual" aria-hidden="true">
           <div>
             <div class="visual-watts">${panel.rated_power_w} W</div>
@@ -274,6 +288,15 @@
           <div class="card-top-meta">
             <span class="brand-tag">${escapeHtml(panel.brand)}</span>
             ${badges.join("")}
+            <button
+              type="button"
+              class="compare-toggle ${isSelectedCompare ? "active" : ""}"
+              data-compare-id="${escapeHtml(panel.id)}"
+              aria-pressed="${isSelectedCompare ? "true" : "false"}"
+              ${compareDisabled ? 'disabled title="Môžeš porovnať maximálne 3 modely naraz"' : ""}
+            >
+              ${isSelectedCompare ? "✓ V porovnaní" : "+ Porovnať"}
+            </button>
           </div>
 
           <h3 class="card-title">
@@ -394,6 +417,183 @@
     els.cardsContainer.innerHTML = filtered
       .map((panel) => renderCard(panel, globalBestRatio))
       .join("");
+    updateCompareBar();
+  }
+
+  function getComparedPanels() {
+    return state.compareIds
+      .map((id) => state.allPanels.find((p) => p.id === id))
+      .filter(Boolean);
+  }
+
+  function toggleCompare(id) {
+    const idx = state.compareIds.indexOf(id);
+    if (idx !== -1) {
+      state.compareIds.splice(idx, 1);
+    } else if (state.compareIds.length < MAX_COMPARE) {
+      state.compareIds.push(id);
+    }
+    updateUI();
+    if (!els.compareModal.hidden) {
+      if (state.compareIds.length < 2) {
+        closeCompareModal();
+      } else {
+        renderCompareModal();
+      }
+    }
+  }
+
+  function updateCompareBar() {
+    const selected = getComparedPanels();
+    const hasAny = selected.length > 0;
+    els.compareBar.hidden = !hasAny;
+    document.body.classList.toggle("has-compare-bar", hasAny);
+    if (!hasAny) return;
+
+    els.compareBarTitle.textContent = `Porovnanie (${selected.length} / ${MAX_COMPARE})`;
+    const slotsHtml = [];
+    for (let i = 0; i < MAX_COMPARE; i += 1) {
+      const panel = selected[i];
+      if (panel) {
+        slotsHtml.push(`
+          <span class="compare-slot filled">
+            <span class="compare-slot-name" title="${escapeHtml(panel.model)}">${escapeHtml(panel.model)}</span>
+            <button type="button" class="compare-slot-remove" data-remove-compare="${escapeHtml(panel.id)}" aria-label="Odstrániť ${escapeHtml(panel.model)}">×</button>
+          </span>
+        `);
+      } else {
+        slotsHtml.push(`<span class="compare-slot empty">+ Model ${i + 1}</span>`);
+      }
+    }
+    els.compareSlots.innerHTML = slotsHtml.join("");
+    els.openCompareBtn.disabled = selected.length < 2;
+    els.openCompareBtn.textContent =
+      selected.length < 2
+        ? "Vyber ešte 1 model"
+        : `Porovnať vedľa seba (${selected.length})`;
+  }
+
+  function renderCompareLinks(items, type) {
+    const valid = (Array.isArray(items) ? items : []).filter((item) => safeUrl(item?.url));
+    if (valid.length === 0) {
+      return `<span style="color:var(--text-muted);font-size:0.8rem">—</span>`;
+    }
+    return `
+      <ul class="cmp-links-list">
+        ${valid
+          .slice(0, 3)
+          .map((item) => {
+            const href = safeUrl(item.url);
+            const label = escapeHtml(item.title || href);
+            return `<li><a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${label} ↗</a></li>`;
+          })
+          .join("")}
+      </ul>
+    `;
+  }
+
+  function renderMetricRow(label, panels, getter, formatter, mode) {
+    const values = panels.map(getter);
+    const bestVal =
+      mode === "max"
+        ? Math.max(...values)
+        : mode === "min"
+          ? Math.min(...values)
+          : null;
+    const allEqual = values.every((v) => v === values[0]);
+
+    return `
+      <tr>
+        <td class="metric-col">${escapeHtml(label)}</td>
+        ${panels
+          .map((p, idx) => {
+            const val = values[idx];
+            const isBest = bestVal !== null && !allEqual && val === bestVal;
+            return `
+              <td class="${isBest ? "cmp-best" : ""}">
+                ${formatter(val, p)}${isBest ? '<span class="cmp-best-tag">Top</span>' : ""}
+              </td>
+            `;
+          })
+          .join("")}
+      </tr>
+    `;
+  }
+
+  function renderCompareModal() {
+    const panels = getComparedPanels();
+    if (panels.length < 2) {
+      els.compareTableWrap.innerHTML = `<p>Vyber aspoň 2 modely na porovnanie.</p>`;
+      return;
+    }
+
+    const headCols = panels
+      .map((p) => {
+        const url = safeUrl(p.product_url);
+        return `
+          <th>
+            <div class="compare-head-card">
+              <div class="compare-head-top">
+                <span class="brand-tag">${escapeHtml(p.brand)}</span>
+                <button type="button" class="compare-remove-btn" data-remove-compare="${escapeHtml(p.id)}" aria-label="Odstrániť ${escapeHtml(p.model)}">×</button>
+              </div>
+              <strong class="compare-model-name">${escapeHtml(p.model)}</strong>
+              ${url ? `<a class="compare-link-inline" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">Stránka produktu ↗</a>` : ""}
+            </div>
+          </th>
+        `;
+      })
+      .join("");
+
+    els.compareTableWrap.innerHTML = `
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th class="metric-col">Parameter</th>
+            ${headCols}
+          </tr>
+        </thead>
+        <tbody>
+          ${renderMetricRow("Kategória výkonu", panels, (p) => p.category_power, (v) => escapeHtml(v), null)}
+          ${renderMetricRow("Štítkový výkon (STC)", panels, (p) => p.rated_power_w, (v) => `${v} W`, "max")}
+          ${renderMetricRow("Odhad reálneho výkonu", panels, (p) => p.real_power_w, (v) => `≈ ${v} W`, "max")}
+          ${renderMetricRow("Hmotnosť", panels, (p) => p.weight_kg, (v) => `${formatNumber(v, 2)} kg`, "min")}
+          ${renderMetricRow("Orientačná cena", panels, (p) => p.price_eur, (v) => `≈ ${v} €`, "min")}
+          ${renderMetricRow("Pomer reálny W / kg", panels, (p) => p.power_to_weight_real, (v) => `${formatNumber(v, 1)} W/kg`, "max")}
+          ${renderMetricRow("Pomer STC W / kg", panels, (p) => p.power_to_weight_rated, (v) => `${formatNumber(v, 1)} W/kg`, "max")}
+          ${renderMetricRow("Cena za 1 reálny W", panels, (p) => p.price_per_real_w, (v) => `${formatNumber(v, 2)} € / W`, "min")}
+          ${renderMetricRow("Účinnosť článkov", panels, (p) => p.efficiency_pct, (v) => `${formatNumber(v, 1)} %`, "max")}
+          <tr>
+            <td class="metric-col">Výstupy</td>
+            ${panels.map((p) => `<td>${escapeHtml(p.outputs)}</td>`).join("")}
+          </tr>
+          <tr>
+            <td class="metric-col">Poznámka</td>
+            ${panels.map((p) => `<td>${escapeHtml(p.note)}</td>`).join("")}
+          </tr>
+          <tr>
+            <td class="metric-col">Písomné recenzie</td>
+            ${panels.map((p) => `<td>${renderCompareLinks(p.reviews, "web")}</td>`).join("")}
+          </tr>
+          <tr>
+            <td class="metric-col">YouTube testy</td>
+            ${panels.map((p) => `<td>${renderCompareLinks(p.youtube_reviews, "youtube")}</td>`).join("")}
+          </tr>
+        </tbody>
+      </table>
+    `;
+  }
+
+  function openCompareModal() {
+    if (state.compareIds.length < 2) return;
+    renderCompareModal();
+    els.compareModal.hidden = false;
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeCompareModal() {
+    els.compareModal.hidden = true;
+    document.body.style.overflow = "";
   }
 
   function resetFilters() {
@@ -500,6 +700,12 @@
     });
 
     els.cardsContainer.addEventListener("click", (e) => {
+      const compareBtn = e.target.closest("[data-compare-id]");
+      if (compareBtn) {
+        toggleCompare(compareBtn.dataset.compareId);
+        return;
+      }
+
       const btn = e.target.closest("[data-toggle-id]");
       if (!btn) return;
       const id = btn.dataset.toggleId;
@@ -523,6 +729,35 @@
       btn.textContent = expanded
         ? "Skryť recenzie"
         : `Recenzie a testy${count ? ` (${count})` : ""}`;
+    });
+
+    els.compareBar.addEventListener("click", (e) => {
+      const rmBtn = e.target.closest("[data-remove-compare]");
+      if (rmBtn) toggleCompare(rmBtn.dataset.removeCompare);
+    });
+
+    els.clearCompareBtn.addEventListener("click", () => {
+      state.compareIds = [];
+      closeCompareModal();
+      updateUI();
+    });
+
+    els.openCompareBtn.addEventListener("click", openCompareModal);
+    els.closeCompareBtn.addEventListener("click", closeCompareModal);
+
+    els.compareModal.addEventListener("click", (e) => {
+      if (e.target.closest("[data-close-compare]")) {
+        closeCompareModal();
+        return;
+      }
+      const rmBtn = e.target.closest("[data-remove-compare]");
+      if (rmBtn) toggleCompare(rmBtn.dataset.removeCompare);
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && !els.compareModal.hidden) {
+        closeCompareModal();
+      }
     });
   }
 

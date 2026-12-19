@@ -164,6 +164,37 @@
     </div>
   </footer>
 
+  <!-- Sticky bottom bar for side-by-side compare (up to 3 models) -->
+  <div id="compareBar" class="compare-bar" role="region" aria-label="Vybrané panely na porovnanie" hidden>
+    <div class="container compare-bar-inner">
+      <div class="compare-bar-info">
+        <strong id="compareBarTitle">Porovnanie (0 / 3)</strong>
+        <div id="compareSlots" class="compare-slots"></div>
+      </div>
+      <div class="compare-bar-actions">
+        <button id="clearCompareBtn" class="compare-clear-btn" type="button">Vymazať</button>
+        <button id="openCompareBtn" class="compare-open-btn" type="button" disabled>
+          Porovnať vedľa seba
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Side-by-side comparison modal -->
+  <div id="compareModal" class="compare-modal" role="dialog" aria-modal="true" aria-labelledby="compareModalTitle" hidden>
+    <div class="compare-backdrop" data-close-compare="true"></div>
+    <div class="compare-dialog">
+      <div class="compare-dialog-head">
+        <div>
+          <h2 id="compareModalTitle">Porovnanie modelov vedľa seba</h2>
+          <p class="compare-dialog-sub">Zeleným zvýraznená najlepšia hodnota v každom parametri.</p>
+        </div>
+        <button id="closeCompareBtn" class="compare-close-btn" type="button" aria-label="Zavrieť porovnanie">×</button>
+      </div>
+      <div id="compareTableWrap" class="compare-table-wrap"></div>
+    </div>
+  </div>
+
   <script src="app.js" defer></script>
 </body>
 </html>
