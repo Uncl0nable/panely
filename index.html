@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SolarPorovnávač — Ľahké skladacie solárne panely na turistiku</title>
+  <meta name="description" content="Porovnávač skladacích turistických solárnych panelov (60 W – 120 W STC) s cieľom dosiahnuť reálny výkon okolo 60 W v teréne." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="SolarPorovnávač domov">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+            <rect x="2" y="7" width="28" height="18" rx="3" fill="#fff" fill-opacity="0.18" stroke="#fff" stroke-width="2" />
+            <line x1="11.3" y1="7" x2="11.3" y2="25" stroke="#fff" stroke-width="1.6" />
+            <line x1="20.6" y1="7" x2="20.6" y2="25" stroke="#fff" stroke-width="1.6" />
+            <line x1="2" y1="16" x2="30" y2="16" stroke="#fff" stroke-width="1.6" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Solar<span>Porovnávač</span></strong>
+          <small>Skladacie panely na turistiku (~60 W reálne)</small>
+        </span>
+      </a>
+
+      <div class="search-wrap" role="search">
+        <label class="sr-only" for="searchInput">Hľadať panel alebo značku</label>
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="Hľadať model, značku alebo výstup (napr. Nitecore, USB-C, bifacial)..."
+          autocomplete="off"
+        />
+        <button id="searchClearBtn" class="search-clear" type="button" aria-label="Vymazať vyhľadávanie" hidden>×</button>
+      </div>
+
+      <button id="mobileFilterBtn" class="mobile-filter-btn" type="button" aria-expanded="false" aria-controls="filtersSidebar">
+        Filtre <span id="activeFilterCount" class="filter-count" hidden>0</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="intro-strip">
+    <div class="container intro-inner">
+      <div class="intro-copy">
+        <h1>Vyber si ľahký skladací solárny panel na turistiku</h1>
+        <p>
+          Reálny výkon v teréne býva približne <strong>68–76 %</strong> štítkovej (STC) hodnoty.
+          Na stabilných <strong>~60 W</strong> sú preto ideálne ľahké modely triedy <strong>100 W – 120 W</strong> pod 3,3 kg.
+        </p>
+      </div>
+      <div class="stats-grid" id="statsGrid" aria-live="polite">
+        <div class="stat-box">
+          <span class="stat-value" id="statShown">—</span>
+          <span class="stat-label">Zobrazených modelov</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-value" id="statLightest">—</span>
+          <span class="stat-label">Najľahší (kg)</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-value" id="statBestRatio">—</span>
+          <span class="stat-label">Top reálny W/kg</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container layout">
+    <aside id="filtersSidebar" class="filters-panel" aria-label="Filtre">
+      <div class="filters-head">
+        <h2>Filtre</h2>
+        <button id="resetFiltersBtn" class="link-btn" type="button">Vynulovať</button>
+      </div>
+
+      <div class="filter-group">
+        <h3>Rýchly výber</h3>
+        <label class="checkbox-row">
+          <input id="onlyReal60" type="checkbox" />
+          <span>Len reálny výkon ≥ 60 W</span>
+        </label>
+        <label class="checkbox-row">
+          <input id="onlyUnder3kg" type="checkbox" />
+          <span>Ľahké do batoha (≤ 3,0 kg)</span>
+        </label>
+      </div>
+
+      <div class="filter-group">
+        <h3>Štítkový výkon (STC)</h3>
+        <div class="chip-group" id="powerChips" role="group" aria-label="Filter podľa výkonu">
+          <button type="button" class="chip active" data-power="all">Všetky</button>
+          <button type="button" class="chip" data-power="60 W">60 W</button>
+          <button type="button" class="chip" data-power="80 W">80 W</button>
+          <button type="button" class="chip" data-power="100 W+">100 W+</button>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <div class="slider-label">
+          <label for="maxWeightRange">Maximálna hmotnosť</label>
+          <strong id="maxWeightValue">6,0 kg</strong>
+        </div>
+        <input id="maxWeightRange" type="range" min="1.5" max="6.0" step="0.1" value="6.0" />
+        <div class="slider-scale"><span>1,5 kg</span><span>6,0 kg</span></div>
+      </div>
+
+      <div class="filter-group">
+        <div class="slider-label">
+          <label for="maxPriceRange">Maximálna cena</label>
+          <strong id="maxPriceValue">400 €</strong>
+        </div>
+        <input id="maxPriceRange" type="range" min="70" max="400" step="5" value="400" />
+        <div class="slider-scale"><span>70 €</span><span>400 €</span></div>
+      </div>
+
+      <div class="filter-group">
+        <div class="slider-label">
+          <h3>Značka</h3>
+          <button id="clearBrandsBtn" class="link-btn small" type="button" hidden>Všetky</button>
+        </div>
+        <div id="brandFilters" class="brand-list"></div>
+      </div>
+    </aside>
+
+    <section class="results-column" aria-label="Zoznam solárnych panelov">
+      <div class="toolbar">
+        <div class="results-summary">
+          <span id="resultsCount">Načítavam produkty…</span>
+          <span id="datasetMeta" class="dataset-meta"></span>
+        </div>
+
+        <div class="sort-wrap">
+          <label for="sortSelect">Zoradiť:</label>
+          <select id="sortSelect">
+            <option value="ratio_real_desc">Najlepší pomer reálny výkon / hmotnosť</option>
+            <option value="weight_asc">Od najľahších</option>
+            <option value="price_asc">Od najlacnejších</option>
+            <option value="ratio_rated_desc">Štítkový výkon / hmotnosť</option>
+            <option value="price_per_w_asc">Najnižšia cena za 1 reálny W</option>
+            <option value="real_power_desc">Od najvyššieho reálneho výkonu</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="cardsContainer" class="cards-list" aria-live="polite">
+        <div class="state-card">Načítavam databázu solárnych panelov z <code>data.json</code>…</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        <strong>SolarPorovnávač</strong> — statická webová aplikácia pripravená pre GitHub Pages.
+        Parametre (reálny výkon, hmotnosť, cena v EUR) sú orientačné a pred kúpou ich odporúčame overiť v recenziách pri každom modeli.
+      </p>
+      <p class="footer-links">
+        <a href="data.json" target="_blank" rel="noopener">data.json</a>
+        <span aria-hidden="true">·</span>
+        <a href="solarne_panely_prehlad.xlsx" download>Excel prehľad (.xlsx)</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

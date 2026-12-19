@@ -1,0 +1,2198 @@
+{
+  "generated_at": "2026-12-19T22:25:30",
+  "count": 44,
+  "currency": "EUR",
+  "note": "Reálny výkon v teréne je odhad pre letné slnko v strednej Európe (~68–76 % STC). Ceny a hmotnosti sú orientačné.",
+  "panels": [
+    {
+      "id": "bigblue-solarpowa-x60",
+      "brand": "BigBlue",
+      "model": "BigBlue SolarPowa X60",
+      "rated_power_w": 60,
+      "real_power_w": 44,
+      "weight_kg": 1.7,
+      "price_eur": 115,
+      "power_to_weight_rated": 35.3,
+      "power_to_weight_real": 25.9,
+      "price_per_real_w": 2.61,
+      "efficiency_pct": 24.7,
+      "category_power": "60 W",
+      "outputs": "USB-C PD 45 W, USB-A QC3.0 18 W, DC5521 + adaptéry",
+      "note": "N-Type články, ETFE povrch, krytie IP68 (telo panela). Veľmi kompaktný na batoh.",
+      "reviews": [
+        {
+          "title": "BigBlue SolarPowa X60 Review for Camping",
+          "url": "https://1waycamping.com/bigblue-solarpowa-x60-review/",
+          "snippet": "Nov 5, 2026 · BigBlue SolarPowa X60 review for camping. Check the 60 W panel, 45 W USB-C PD, folded size, and US power station compatibility."
+        },
+        {
+          "title": "BigBlue 60W Portable Solar Panel review - AutoBoosting",
+          "url": "https://autoboosting.com/bigblue-60w-portable-solar-panel-review/",
+          "snippet": "Nov 10, 2025 · Expect peak output close to the rated 60W under ideal conditions; real-world output will often be lower. N-type monocrystalline cells are the highlight here. They offer lower degradation rates and a better"
+        },
+        {
+          "title": "BigBlue Solar Charger Review 2026: Solar Panels and Power Bank",
+          "url": "https://www.solargenadvisor.com/brands/bigblue/",
+          "snippet": "Nov 26, 2026 · BigBlue solar charger review: every 14W to 150W folding solar panel and the 20,000mAh solar power bank, with real-world output, ports and a quick picker."
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "BigBlue SolarPowa X60: Unboxing our new favorite solar charger",
+          "url": "https://www.youtube.com/watch?v=BUrrrm0hLqo",
+          "channel": "Camp2Cabin"
+        },
+        {
+          "title": "Review - BigBlue 60W Portable Compact Solar Panel with PD 45W USB-C, 20W USB-A, DC Ports",
+          "url": "https://www.youtube.com/watch?v=fTSsNjJkUjU",
+          "channel": "SolarEMX"
+        },
+        {
+          "title": "Top 3 Solar Panels for Your Devices – My Picks from Testing Over $1000 Worth of Portable Panels",
+          "url": "https://www.youtube.com/watch?v=on8DDAuQJpg",
+          "channel": "MobileReviewsEh"
+        }
+      ]
+    },
+    {
+      "id": "bigblue-b406-80w",
+      "brand": "BigBlue",
+      "model": "BigBlue B406 80W",
+      "rated_power_w": 80,
+      "real_power_w": 56,
+      "weight_kg": 3.1,
+      "price_eur": 165,
+      "power_to_weight_rated": 25.8,
+      "power_to_weight_real": 18.1,
+      "price_per_real_w": 2.95,
+      "efficiency_pct": 22.0,
+      "category_power": "80 W",
+      "outputs": "USB-C PD 30–45 W, USB-A QC3.0, DC / Anderson + 10-v-1 adaptéry",
+      "note": "Kufríkový skladací panel s integrovanými stojanmi a rukoväťou.",
+      "reviews": [
+        {
+          "title": "Best Portable Solar Panels and Solar Battery Chargers ...",
+          "url": "https://www.consumerreports.org/electronics-computers/portable-chargers/best-portable-solar-panels-and-solar-battery-chargers-a9458729113/",
+          "snippet": "Jul 14, 2026 · Portable solar panels with a higher power output—often 100, 200, or even 400 watts of max power—are also available. These products tend to be heavier and bulkier, so they aren’t a good fit..."
+        },
+        {
+          "title": "Best Portable Solar Chargers | Tested & Ranked - GearLab",
+          "url": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-solar-power-bank",
+          "snippet": "Aug 9, 2026 · We chose the best, most popular, and most promising portable solar panels on the market today to test side by side in this review. We tested each model to see which delivered the most power and was the most"
+        },
+        {
+          "title": "BigBlue Solar Charger Review 2026: Solar Panels and Power Bank",
+          "url": "https://www.solargenadvisor.com/brands/bigblue/",
+          "snippet": "Nov 26, 2026 · BigBlue solar charger review: every 14W to 150W folding solar panel and the 20,000mAh solar power bank, with real-world output, ports and a quick picker."
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "Balcony Photovoltaics 2026 with EcoFlow STREAM [Beginner's Guide]",
+          "url": "https://www.youtube.com/watch?v=fi6Dl_9MGsI",
+          "channel": "SmartSolarBlok"
+        },
+        {
+          "title": "BigBlue Solapowa 100 Watt ETFE Solar Panel - 18V & 24V - Waterproof! Full Testing and Review",
+          "url": "https://www.youtube.com/watch?v=ZDEgbxjk8Ac",
+          "channel": "Jasonoid - Solar Power, Batteries, and More!"
+        },
+        {
+          "title": "Big Blue Solar Panel Review (3 Yrs Full-Time Everyday Use)",
+          "url": "https://www.youtube.com/watch?v=apaxJCUnpb8",
+          "channel": "Pop Nomad Adventures"
+        }
+      ]
+    },
+    {
+      "id": "bigblue-solarpowa-100",
+      "brand": "BigBlue",
+      "model": "BigBlue SolarPowa 100",
+      "rated_power_w": 100,
+      "real_power_w": 74,
+      "weight_kg": 2.8,
+      "price_eur": 185,
+      "power_to_weight_rated": 35.7,
+      "power_to_weight_real": 26.4,
+      "price_per_real_w": 2.5,
+      "efficiency_pct": 25.0,
+      "category_power": "100 W+",
+      "outputs": "MC4 + adaptér XT60/DC, USB-C PD 45 W, USB-A 18 W",
+      "note": "TOPCon N-Type články, IP68, výborný pomer výkon/hmotnosť pre reálnych ~70 W.",
+      "reviews": [
+        {
+          "title": "BigBlue SolarPowa 100 ETFE Review | Tested & Rated - GearLab",
+          "url": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/portable-solar-panel/bigblue-solarpowa-100-etfe",
+          "snippet": "Oct 19, 2023 · The SolarPowa 100 ETFE performed almost as well as the fastest charging panels in all direct solar charging tests. The SolarPowa 100 didn't put out the most energy, but it performed better than we expected"
+        },
+        {
+          "title": "BigBlue SolarPowa 100 ETFE Solar Panel Review: USB-C PD",
+          "url": "https://wattmojo.com/bigblue-solarpowa-100-etfe-solar-panel/",
+          "snippet": "Nov 14, 2026 · bigblue solarpowa 100 etfe solar panel is a 100W foldable hybrid with USB-C PD 45W, USB-A and MC4 outputs, audited here against small-station input windows."
+        },
+        {
+          "title": "BigBlue 100W Solar Charger Review",
+          "url": "https://solarvibeshub.com/bigblue-100w-solar-charger-review-reliable-power-for-your-off-grid-adventures/",
+          "snippet": "Oct 13, 2025 · This review will take a deep look at everything—specifications, real-world performance, usability, pros, cons, and comparisons—so you can decide whether this solar charger fits your energy needs on the go."
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "BigBlue SOLARPOWA 100 Portable Solar Panel - WATERPROOF!",
+          "url": "https://www.youtube.com/watch?v=UFS5KE0m26Q",
+          "channel": "Gonagain"
+        },
+        {
+          "title": "BigBlue SolarPowa 10 Review | Can a sub $40 solar charger actually be good?",
+          "url": "https://www.youtube.com/watch?v=Tmmk2KiSpxE",
+          "channel": "RandoTechInfo"
+        },
+        {
+          "title": "BigBlue Solar Panel Comparison of Wattage",
+          "url": "https://www.youtube.com/watch?v=ci-hs75jggk",
+          "channel": "Jeffery Geer"
+        }
+      ]
+    },
+    {
+      "id": "anker-solix-ps60",
+      "brand": "Anker SOLIX",
+      "model": "Anker SOLIX PS60",
+      "rated_power_w": 60,
+      "real_power_w": 45,
+      "weight_kg": 1.77,
+      "price_eur": 140,
+      "power_to_weight_rated": 33.9,
+      "power_to_weight_real": 25.4,
+      "price_per_real_w": 3.11,
+      "efficiency_pct": 23.0,
+      "category_power": "60 W",
+      "outputs": "USB-C, USB-A, MC4",
+      "note": "Ľahký a odolný panel s krytím IP68, ľahko zbaliteľný na víkendové túry.",
+      "reviews": [
+        {
+          "title": "How Solar Charging Works with a Power Station in 2026",
+          "url": "https://www.ankersolix.com/blogs/solar/solar-charging-for-portable-power-station",
+          "snippet": "Aug 5, 2026 · See how solar charging works inside a portable power station, from MPPT basics to matching Max Solar Input and panels for your Anker SOLIX model."
+        },
+        {
+          "title": "Anker SOLIX Review 2026: Which Model Is Actually Worth It?",
+          "url": "https://solargenlab.com/anker-solix-2026/",
+          "snippet": "Jul 15, 2026 · Best Overall: Anker SOLIX C2000 Gen 2 The C2000 Gen 2 is the real successor to Anker’s old F2000, and it’s the strongest all-rounder in the current lineup. It delivers 2400W continuous with a 4000W peak ra"
+        },
+        {
+          "title": "Anker SOLIX PS60 Portable Solar Panel - Anker SOLIX EU",
+          "url": "https://www.ankersolix.com/eu/products/ps60-portable-solar-panel",
+          "snippet": "Foldable to A4 Size: Slim down your solar panel to the size of an A4 sheet for easy storage. IP68 Waterproof and Dustproof: PS60 withstands rain, dust, and outdoor splashes for reliable power. Enhanced Durability: Advanc"
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "Anker SOLIX Solar Panel Guide: Off-Grid Living Made Simple",
+          "url": "https://www.youtube.com/watch?v=U4gMtcFkfeE",
+          "channel": "Anker SOLIX"
+        },
+        {
+          "title": "Anker SOLIX C200 Solar Generator",
+          "url": "https://www.youtube.com/watch?v=GOH5iRRi6Cs",
+          "channel": "ShadoWolf"
+        },
+        {
+          "title": "Anker Hates Me for Showing You This!",
+          "url": "https://www.youtube.com/watch?v=8Ngk4PdjMqc",
+          "channel": "Footprint Hero with Alex Beale"
+        }
+      ]
+    },
+    {
+      "id": "anker-solix-ps100-bifacial",
+      "brand": "Anker SOLIX",
+      "model": "Anker SOLIX PS100 Bifacial",
+      "rated_power_w": 100,
+      "real_power_w": 76,
+      "weight_kg": 2.8,
+      "price_eur": 195,
+      "power_to_weight_rated": 35.7,
+      "power_to_weight_real": 27.1,
+      "price_per_real_w": 2.57,
+      "efficiency_pct": 23.0,
+      "category_power": "100 W+",
+      "outputs": "MC4 (súčasťou adaptéry XT60/DC), kompaktné puzdro",
+      "note": "Obojstranný (bifacial) panel – dokáže zachytiť aj odrazené svetlo. Super váha.",
+      "reviews": [
+        {
+          "title": "Bifacial solar panels - Best Brands Side by Side",
+          "url": "https://www.bing.com/aclick?ld=e8RHSzCNOwSq-9CBZAAtLZcjVUCUw69T3wrbi2-0CC3Sn0L9IMpCRs1rx9h3g-xXQQ5SKZpLsl-zl9aG2ble1Nm_aUGSUBG8eZs6uznjnq7vZnN1fnTHKjemZ_qFWQqc7ewZTqHqSjbxmMOQ-YKEgAXIsdp4yU8PXv1_-nMmYeuVp9LhFd2jDGqmpuTDu4FYgmvsVzwA&u=aHR0cHMlM2ElMmYlMmZyZXZpZXdzLm9uZWNsZWFyd2lubmVyLmNvbSUyZnByb2R1Y3QlMmZiaWZhY2lhbC1zb2xhci1wYW5lbHMlMmYlM2ZjYW1wYWlnbm5hbWUlM2Q0ODcwMTM3NjclMjZtc2Nsa2lkJTNkNjNiN2NiZTliMWVlMTIyYmRjYmFhMGNmNDUxN2ZjYzklMjZ1dG1fc291cmNlJTNkYmluZyUyNnV0bV9tZWRpdW0lM2RjcGMlMjZ1dG1fY2FtcGFpZ24lM2RnZW8lMjUzQVVTJTI1MjAlMjU3QyUyNTIwc2l0ZSUyNTNBT0NXX3Nzcl90MyUyNTIwJTI1N0MlMjUyMHR5cGUlMjUzQUtXcyUyNTIwJTI1N0MlMjUyMGNhdGVnb3J5JTI1M0FBbGwlMjZ1dG1fdGVybSUzZGJpZmFjaWFsJTI1MjBzb2xhciUyNTIwcGFuZWxzJTI2dXRtX2NvbnRlbnQlM2RhZCUyNTIwZ3JvdXAxMA&rlid=63b7cbe9b1ee122bdcbaa0cf4517fcc9",
+          "snippet": "Discover top products, prices & reviews. Compare now and shop smarter. OneClearWinner.com - Stop browsing online stores for hours - we are doing it for you"
+        },
+        {
+          "title": "Anker SOLIX PS100 Bifacial Portable Solar Panel Review",
+          "url": "https://topnotchoutdoor.com/anker-solix-ps100-bifacial-portable-solar-panel-review/",
+          "snippet": "Nov 5, 2026 · The Anker SOLIX PS100 Bifacial Portable Solar Panel is our best portable solar panel for power stations pick, and it scored 82 out of 100 in our testing. A rugged, IP68 bifacial 100W that hits full output i"
+        },
+        {
+          "title": "Why doesn't Anker SOLIX PS100 Bifacial Portable Solar Panel ...",
+          "url": "https://support.ankersolix.com/s/article/Why-doesn-t-Anker-SOLIX-PS100-Bifacial-Portable-Solar-Panel-reach-the-rated-power-shown-in-the-specifications",
+          "snippet": "Solar panel output varies with sunlight intensity, panel orientation, and angle. Due to varying conditions, actual power may be lower than rated. For best results, test your panel under full, on obstructed sunlight. If y"
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "Charge your Anker SOLIX C300 or C300DC with the SUN! (Anker SOLIX PS100 100 Watt Solar Panel)",
+          "url": "https://www.youtube.com/watch?v=YsuvL9crb34",
+          "channel": "wwjoshdew"
+        },
+        {
+          "title": "100w solar panel review mhpowos vs Anker",
+          "url": "https://www.youtube.com/watch?v=t5y9Ix0lknA",
+          "channel": "DiyCommerce"
+        },
+        {
+          "title": "Anker Hates Me for Showing You This!",
+          "url": "https://www.youtube.com/watch?v=8Ngk4PdjMqc",
+          "channel": "Footprint Hero with Alex Beale"
+        }
+      ]
+    },
+    {
+      "id": "anker-625-solar-panel-100w",
+      "brand": "Anker",
+      "model": "Anker 625 Solar Panel 100W",
+      "rated_power_w": 100,
+      "real_power_w": 72,
+      "weight_kg": 5.0,
+      "price_eur": 240,
+      "power_to_weight_rated": 20.0,
+      "power_to_weight_real": 14.4,
+      "price_per_real_w": 3.33,
+      "efficiency_pct": 23.0,
+      "category_power": "100 W+",
+      "outputs": "XT60 (cez adaptér), USB-C 15 W, USB-A 12 W",
+      "note": "Robustná konštrukcia s ukazovateľom uhla slnka, ťažší skôr na autokemping.",
+      "reviews": [
+        {
+          "title": "Anker 625 Portable Solar Panel (100W) Review: Solar Power on ...Anker SOLIX 625 Solar Panel Review: Budget Option (2026)Watch This BEFORE You Buy A Anker 625 Solar Panel 100W!Best Anker 625 Solar Panel 100W Review 2025 — Is It Worth It ...Anker 625 Portable Solar Panel 100W Review [Smart Power]Anker 625 Solar Panel 100W (Foldable Portable Solar Charger ...Anker 625 Solar Panel Review: 100W Portable Power for Campers",
+          "url": "https://www.howtogeek.com/138548/anker-625-portable-solar-panel-100w-review-solar-power-on-the-go/",
+          "snippet": "Dec 13, 2022 · These panels can deliver upwards of 100W of power, are relatively portable, take less than 30 seconds to set up, and are ideal to have in an emergency. Here's my full review. Like everything Anker makes, t"
+        },
+        {
+          "title": "Anker SOLIX 625 Solar Panel Review: Budget Option (2026)Watch This BEFORE You Buy A Anker 625 Solar Panel 100W!Best Anker 625 Solar Panel 100W Review 2025 — Is It Worth It ...Anker 625 Portable Solar Panel 100W Review [Smart Power]Anker 625 Solar Panel 100W (Foldable Portable Solar Charger ...Anker 625 Solar Panel Review: 100W Portable Power for Campers",
+          "url": "https://backuppowerhub.com/anker-solix-625-solar-panel-review/",
+          "snippet": "Apr 6, 2026 · The Anker SOLIX 625 is the brand's most affordable portable solar panel. Analysis of wattage, efficiency, foldability, and which stations it pairs with best. Apr 6, 2026 · In this four-minute review I unbox"
+        },
+        {
+          "title": "Best Anker 625 Solar Panel 100W Review 2025 — Is It Worth It ...",
+          "url": "https://power.eliteaifinds.com/power-portable-solar/anker-625-solar-panel-100w-portable-foldable-charger",
+          "snippet": "The verdict: The Anker 625 100W Solar Panel is a well-engineered, feature-rich portable charger that delivers real-world performance to match its premium positioning."
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "Anker 625 100w Solar Panel!!",
+          "url": "https://www.youtube.com/watch?v=FVLRqH9JWfo",
+          "channel": "wwjoshdew"
+        },
+        {
+          "title": "Watch This BEFORE You Buy A Anker 625 Solar Panel 100W!",
+          "url": "https://www.youtube.com/watch?v=VdOZOAYk60g",
+          "channel": "Verified Reviews"
+        },
+        {
+          "title": "Anker Hates Me for Showing You This!",
+          "url": "https://www.youtube.com/watch?v=8Ngk4PdjMqc",
+          "channel": "Footprint Hero with Alex Beale"
+        }
+      ]
+    },
+    {
+      "id": "ecoflow-60w-portable-type-c",
+      "brand": "EcoFlow",
+      "model": "EcoFlow 60W Portable Type-C",
+      "rated_power_w": 60,
+      "real_power_w": 45,
+      "weight_kg": 1.9,
+      "price_eur": 119,
+      "power_to_weight_rated": 31.6,
+      "power_to_weight_real": 23.7,
+      "price_per_real_w": 2.64,
+      "efficiency_pct": 25.0,
+      "category_power": "60 W",
+      "outputs": "USB-C PD 60 W, XT60",
+      "note": "Nová generácia N-Type, extrémne čisté riešenie bez potreby powerbanky s adaptérmi.",
+      "reviews": [
+        {
+          "title": "EcoFlow 60W USB-C: review, output and efficiency - Best BatteriesEcoFlow USB-C Portable Solar Panel! POWER ANYWHERE! Portable ...EF ECOFLOW 60W Portable Solar Panel review - powerstationinfo.comEF ECOFLOW 60W Solar Panel Review - Battery SkillsEcoFlow 60W Portable Solar Panel – Test Outdoor In CarCustomer reviews for EF EcoFlow 60W Portable Solar Panel for ...Best Portable Solar Panels | Lab Tested & Ranked - GearLab",
+          "url": "https://en.best-batteries.com/reviews/ecoflow-panneau-solaire-60w/",
+          "snippet": "Sep 8, 2026 · At 2 kg and folding down to barely more than the thickness of a book, the EcoFlow 60W (USB-C) portable solar panel charges phones, tablets and small batteries directly in the sun, with no power station need"
+        },
+        {
+          "title": "EF ECOFLOW 60W Portable Solar Panel review - powerstationinfo.comEF ECOFLOW 60W Solar Panel Review - Battery SkillsEcoFlow 60W Portable Solar Panel – Test Outdoor In CarCustomer reviews for EF EcoFlow 60W Portable Solar Panel for ...Best Portable Solar Panels | Lab Tested & Ranked - GearLab",
+          "url": "https://powerstationinfo.com/ef-ecoflow-60w-portable-solar-panel-review/",
+          "snippet": "Feb 22, 2026 · Final Thoughts: Is the EF ECOFLOW 60W Portable Solar Panel Worth It? Taking everything into account, this panel offers a compelling mix of advanced efficiency, practical durability, and real-world portabil"
+        },
+        {
+          "title": "EF ECOFLOW 60W Solar Panel Review - Battery SkillsEcoFlow 60W Portable Solar Panel – Test Outdoor In CarCustomer reviews for EF EcoFlow 60W Portable Solar Panel for ...Best Portable Solar Panels | Lab Tested & Ranked - GearLab",
+          "url": "https://batteryskills.com/ef-ecoflow-60w-solar-panel-review/",
+          "snippet": "Oct 5, 2025 · We subjected the EcoFlow 60W panel to two weeks of rigorous testing in various real-world conditions. Our goal was to measure its actual output versus its claimed specs and evaluate its durability and ease "
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "Starlink Mini with EcoFlow River 2 and 60W Solar Panel",
+          "url": "https://www.youtube.com/watch?v=vut5PFymJZI",
+          "channel": "James Flores"
+        },
+        {
+          "title": "EcoFlow 60W Portable Solar Panel Unboxing",
+          "url": "https://www.youtube.com/watch?v=gyFHrbYXt78",
+          "channel": "James Flores"
+        },
+        {
+          "title": "LIGHT PORTABLE EcoFlow 45w and 60w solar panels",
+          "url": "https://www.youtube.com/watch?v=LqFiUWi8jxI",
+          "channel": "Tech Made Easy"
+        }
+      ]
+    },
+    {
+      "id": "ecoflow-100w-flexible",
+      "brand": "EcoFlow",
+      "model": "EcoFlow 100W Flexible",
+      "rated_power_w": 100,
+      "real_power_w": 74,
+      "weight_kg": 2.3,
+      "price_eur": 130,
+      "power_to_weight_rated": 43.5,
+      "power_to_weight_real": 32.2,
+      "price_per_real_w": 1.76,
+      "efficiency_pct": 23.0,
+      "category_power": "100 W+",
+      "outputs": "MC4 (bez USB regulátora)",
+      "note": "Ultraľahký ohybný panel (nie je skladací do tašky), vhodný na stan/karavan.",
+      "reviews": [
+        {
+          "title": "EcoFlow 100W flexible solar panel: review and price - Best ...EcoFlow 100W Flexible Solar Panel Review: Lightweight PanelEF ECOFLOW 100W Flexible Solar Panel review ...EcoFlow 100W Flexible Solar Panel Review (2026)EcoFlow 100W Flexible Solar Panel | EcoFlow PHEF ECOFLOW 100W Flexible Solar Panel Review - Battery Skills100W Flexible Solar Panel Test with EcoFlow and Allpowers",
+          "url": "https://en.best-batteries.com/reviews/ecoflow-100w-flexible-solar-panel/",
+          "snippet": "Aug 30, 2026 · Our review of the EcoFlow 100W flexible solar panel: real output matches what EcoFlow itself states, but flexibility is overstated and ventilation needs care. Aug 18, 2023 · I tested the EcoFlow 100W flexi"
+        },
+        {
+          "title": "EcoFlow 100W Flexible Solar Panel Review: Lightweight Panel",
+          "url": "https://mightygadget.com/ecoflow-100w-flexible-solar-panel-review/",
+          "snippet": "Aug 18, 2023 · I tested the EcoFlow 100W flexible solar panel wall-mounted in series, parallel and hybrid. It is light and well built, but performs much like rival panels."
+        },
+        {
+          "title": "EF ECOFLOW 100W Flexible Solar Panel review ...EcoFlow 100W Flexible Solar Panel Review (2026)EcoFlow 100W Flexible Solar Panel | EcoFlow PHEF ECOFLOW 100W Flexible Solar Panel Review - Battery Skills100W Flexible Solar Panel Test with EcoFlow and Allpowers",
+          "url": "https://powerstationinfo.com/ef-ecoflow-100w-flexible-solar-panel-review/",
+          "snippet": "Feb 28, 2026 · After looking at performance, design, installation, and real-world practicality, we see this panel as a strong option in the flexible solar category. We especially appreciate its high efficiency, lightweig"
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "Testing My First Solar Panel And Power Station In Winter At Off-Grid Cabin | EcoFlow Delta 2",
+          "url": "https://www.youtube.com/watch?v=iQENs6_BrUE",
+          "channel": "Alaska Cabin Adventures"
+        },
+        {
+          "title": "Which solar panel is the smartest?",
+          "url": "https://www.youtube.com/watch?v=JzrYt_WVlGQ",
+          "channel": "EcoFlow"
+        },
+        {
+          "title": "ECOFLOW 100W FLEXIBLE SOLAR PANEL ON SHED ROOF!",
+          "url": "https://www.youtube.com/watch?v=tqfjO_9FYyg",
+          "channel": "James Flores"
+        }
+      ]
+    },
+    {
+      "id": "ecoflow-110w-portable-nextgen",
+      "brand": "EcoFlow",
+      "model": "EcoFlow 110W Portable NextGen",
+      "rated_power_w": 110,
+      "real_power_w": 82,
+      "weight_kg": 3.3,
+      "price_eur": 159,
+      "power_to_weight_rated": 33.3,
+      "power_to_weight_real": 24.8,
+      "price_per_real_w": 1.94,
+      "efficiency_pct": 25.0,
+      "category_power": "100 W+",
+      "outputs": "MC4 / XT60i (cez priložený kábel)",
+      "note": "Ľahšia verzia obľúbenej 110 W série s IP68 a solárnym vodováhom na presné nastavenie.",
+      "reviews": [
+        {
+          "title": "EcoFlow 110W Solar Panel Review: Pros, Cons & Comparison (2026)",
+          "url": "https://powerstationlab.com/ecoflow-110w-solar-panel-review/",
+          "snippet": "Feb 1, 2026 · In this comprehensive EcoFlow 110W solar panel review for 2026, we put it to the test. We analyze its build quality, real-world output, and whether it deserves a spot in your camping gear."
+        },
+        {
+          "title": "EcoFlow 110 Review | Tested & Rated - GearLab",
+          "url": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/portable-solar-panel/ecoflow-110",
+          "snippet": "Aug 15, 2025 · The EcoFlow 110 saw less of a decrease in charge output than most other models during this test. Some panels generated more power, but the EcoFlow was consistently a top performer."
+        },
+        {
+          "title": "EcoFlow 110W Portable Solar Panel: Hands-On Review",
+          "url": "https://greenerideal.com/reviews/ecoflow-110w-portable-solar-panel-a-comprehensive-review/",
+          "snippet": "Nov 14, 2026 · Explore our in-depth review of the EcoFlow 110W Portable Solar Panel, a game-changer in portable solar technology with its unmatched 23% conversion efficiency, durable design, and user-friendly features."
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "My First Sufficient Solar Panel - EcoFlow 110W Review",
+          "url": "https://www.youtube.com/watch?v=HIKFazWruLs",
+          "channel": "pigmie"
+        },
+        {
+          "title": "Maximize Your EcoFlow 110W Solar Panel — Not Just for Camping (Save Some Bucks)",
+          "url": "https://www.youtube.com/watch?v=pZnQ16yQbS0",
+          "channel": "Torogi Pro"
+        },
+        {
+          "title": "Review: Ecoflow 110W foldable solar panel",
+          "url": "https://www.youtube.com/watch?v=vM48ej7LhOk",
+          "channel": "vuaeco"
+        }
+      ]
+    },
+    {
+      "id": "allpowers-sp026-60w",
+      "brand": "Allpowers",
+      "model": "Allpowers SP026 60W",
+      "rated_power_w": 60,
+      "real_power_w": 42,
+      "weight_kg": 2.4,
+      "price_eur": 99,
+      "power_to_weight_rated": 25.0,
+      "power_to_weight_real": 17.5,
+      "price_per_real_w": 2.36,
+      "efficiency_pct": 22.0,
+      "category_power": "60 W",
+      "outputs": "DC 18 V, USB-C PD, 2× USB-A, MC4 adaptér",
+      "note": "Cenovo dostupný skladací panel so vstavanými nožičkami a vreckom na káble.",
+      "reviews": [
+        {
+          "title": "Best ALLPOWERS Foldable 60W Solar Panel Review 2025 — Is It ...",
+          "url": "https://power.eliteaifinds.com/power-solar-panels/allpowers-foldable-60w-solar-panel-charger",
+          "snippet": "ALLPOWERS 60W foldable solar panel review: efficiency, portability, real-world output & how it compares to Jackery & Goal Zero. Is it worth buying in 2025?"
+        },
+        {
+          "title": "ALLPOWERS SP026 foldable solar panel review - Dimou Dimitris",
+          "url": "https://dimoudimitris.com/allpowers-sp026-foldable-solar-panel-review-2/",
+          "snippet": "It is self explanatory, that no AC unit will run from a 60W solar panel, but thanks to the intense summer sun and the multiple output ports of the SP026, I managed to keep multiple devices running for several hours."
+        },
+        {
+          "title": "ALLPOWERS 60W Foldable Solar Panel review - Zaguh",
+          "url": "https://zaguh.com/allpowers-60w-foldable-solar-panel-portable-charging-kit",
+          "snippet": "Oct 11, 2026 · In-depth review of the ALLPOWERS 60W foldable solar panel: real-world output testing, compatibility notes, pros and cons, and reliability observations to…"
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "Allpowers S200 & SP026 60w Solar Panels Review",
+          "url": "https://www.youtube.com/watch?v=Y4h1exGFAoU",
+          "channel": "Packing Less"
+        },
+        {
+          "title": "Allpowers 60W Solar Panel Review: Awesome and  cheap!! 10%off!",
+          "url": "https://www.youtube.com/watch?v=EXSbIdf89WU",
+          "channel": "Olle outdoors"
+        },
+        {
+          "title": "15 Mini Portable Solar Panels Tested! 5w-60w (SunJack, Goal Zero, BioLite, AllPowers, FlexSolar)",
+          "url": "https://www.youtube.com/watch?v=hYjIRs76rgE",
+          "channel": "Urban Survivor"
+        }
+      ]
+    },
+    {
+      "id": "allpowers-sp012-100w",
+      "brand": "Allpowers",
+      "model": "Allpowers SP012 100W",
+      "rated_power_w": 100,
+      "real_power_w": 70,
+      "weight_kg": 2.15,
+      "price_eur": 129,
+      "power_to_weight_rated": 46.5,
+      "power_to_weight_real": 32.6,
+      "price_per_real_w": 1.84,
+      "efficiency_pct": 22.5,
+      "category_power": "100 W+",
+      "outputs": "DC 18 V, 2× USB-A, adaptéry na powerstanice",
+      "note": "Jeden z najľahších 100 W skladacích panelov v prijateľnej cene (ľahké plátno).",
+      "reviews": [
+        {
+          "title": "Allpowers SPo12 100W Panel Review | Tested & Rated - GearLab",
+          "url": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/portable-solar-panel/allpowers-spo12-100w-panel",
+          "snippet": "Jul 15, 2024 · During testing in direct sunlight, we monitored each panel's watt output. In this test, the Allpowers performed well, consistently putting out 40.3 watts, which is near the top of the pack. For most panels"
+        },
+        {
+          "title": "Allpowers 100W Foldable Solar Panel SP012 - Trailspace",
+          "url": "https://www.trailspace.com/gear/allpowers/100w-foldable-solar-panel-sp012/",
+          "snippet": "May 27, 2026 · Verdict The Allpowers SP012 is a niche tool for long unsupported trips where portability is critical, and power requirements are large, especially if air traveling is involved. For most other scenarios—car"
+        },
+        {
+          "title": "Allpowers SP012 100W: Review, Ports and Price - Best BatteriesBest ALLPOWERS SP012 100W Solar Panel Review 2025 — Is It ...ALLPOWERS SP012 100W Foldable Solar Panel Charger Review: Is ...Review of the Allpowers 100 watt solar panel. All day test ...The 2 Best Portable Solar Battery Chargers of 2026 | Reviews ...",
+          "url": "https://en.best-batteries.com/reviews/allpowers-sp012-100w/",
+          "snippet": "Sep 10, 2026 · Our review of the Allpowers SP012 100W: foldable panel with dual USB + DC5525 output, 23.5% efficiency, multi-station compatible, with no stated IP rating. In real-world field use, the SP012 performs best "
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "ALLPOWERS 100w Monocrystalline Portable Solar Panel Review",
+          "url": "https://www.youtube.com/watch?v=yUi43Gl5SlA",
+          "channel": "Off Grid Basement"
+        },
+        {
+          "title": "Allpowers SP012 Foldable 100W Solar Panel Charger Review",
+          "url": "https://www.youtube.com/watch?v=MmY6DKv09Ag",
+          "channel": "Homestead With Joe"
+        },
+        {
+          "title": "Ultimate Showdown: ALLPOWERS 100W Solar Panel Comparison | UK Prepper",
+          "url": "https://www.youtube.com/watch?v=ybrUG8aw-Q8",
+          "channel": "Ana's Food & Lifestyle"
+        }
+      ]
+    },
+    {
+      "id": "allpowers-sp027-100w",
+      "brand": "Allpowers",
+      "model": "Allpowers SP027 100W",
+      "rated_power_w": 100,
+      "real_power_w": 70,
+      "weight_kg": 3.05,
+      "price_eur": 105,
+      "power_to_weight_rated": 32.8,
+      "power_to_weight_real": 23.0,
+      "price_per_real_w": 1.5,
+      "efficiency_pct": 23.0,
+      "category_power": "100 W+",
+      "outputs": "MC4, DC5525, USB-C PD, USB-A",
+      "note": "Populárny pomer cena/výkon s pevnými stojanmi a odolnosťou IP66.",
+      "reviews": [
+        {
+          "title": "Allpowers 100W Foldable Solar Panel Review: Budget SP027",
+          "url": "https://mightygadget.com/allpowers-100w-foldable-solar-panel-review/",
+          "snippet": "Aug 30, 2023 · I tested the Allpowers SP027 100W foldable solar panel with the R600. Pop-out legs make setup easy and it peaked at 70W, but there is no USB output port."
+        },
+        {
+          "title": "ALLPOWERS SP027 100W Polycrystalline Solar Panel Hands-On Review",
+          "url": "https://greenerideal.com/reviews/allpowers-sp027-100w-polycrystalline-solar-panel-hands-on-review/",
+          "snippet": "Sep 4, 2024 · This review is based on our hands-on experience with the ALLPOWERS SP027 100W Polycrystalline Solar Panel. The opinions expressed here are solely ours and not influenced by any external factors."
+        },
+        {
+          "title": "Best ALLPOWERS SP027 100W Solar Panel Review 2025 — Is It ...",
+          "url": "https://power.eliteaifinds.com/power-portable-solar/allpowers-sp027-100w-portable-solar-panel",
+          "snippet": "Real-world performance: Under optimal direct sunlight conditions with the panel angled correctly, users can realistically expect 80–95W of actual output — the 100W rating reflects peak laboratory conditions, which is sta"
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "ALLPOWERS SP027 Solar Panel: Can It Deliver 100W?",
+          "url": "https://www.youtube.com/watch?v=ZwybmMGDkE8",
+          "channel": "RANDOMFIX"
+        },
+        {
+          "title": "100W Solar Power on the GO?! ALLPOWERS SP027 Folding Panel REVIEW (Shocking Results!!)",
+          "url": "https://www.youtube.com/watch?v=mMeoGzwQiC0",
+          "channel": "Reviews Unscripted"
+        },
+        {
+          "title": "You Won’t BELIEVE This Solar Panel! ☀️ [Testing the AllPowers 100W Solar Panel]",
+          "url": "https://www.youtube.com/watch?v=eLtbWeBf8KE",
+          "channel": "Survival Superhero"
+        }
+      ]
+    },
+    {
+      "id": "allpowers-sf100-flexible-100w",
+      "brand": "Allpowers",
+      "model": "Allpowers SF100 Flexible 100W",
+      "rated_power_w": 100,
+      "real_power_w": 72,
+      "weight_kg": 2.2,
+      "price_eur": 99,
+      "power_to_weight_rated": 45.5,
+      "power_to_weight_real": 32.7,
+      "price_per_real_w": 1.38,
+      "efficiency_pct": 23.0,
+      "category_power": "100 W+",
+      "outputs": "MC4",
+      "note": "Tenký ETFE flexibilný panel s montážnymi okami, veľmi ľahký a lacný.",
+      "reviews": [
+        {
+          "title": "AllPowers 100W Flexible Solar Panel: Real-World Performance ...",
+          "url": "https://www.aliexpress.com/s/wiki-ssr/article/allpowers-100w-flexible-solar-panel",
+          "snippet": "The AllPowers 100W Flexible Solar Panel proved reliable and durable in real-world maritime use, delivering consistent power outputs even in harsh weather and maintaining functionality over extended outdoor deployments."
+        },
+        {
+          "title": "ALLPOWERS SF100 (2026): Output, Efficiency & Owner Reports",
+          "url": "https://stuffvsthings.com/p/allpowers-sf100-100w-flexible-solar-panel/",
+          "snippet": "ALLPOWERS SF100 100W Flexible Solar Panel, $100: A light ETFE panel for curved roofs, with low module efficiency. See specs, prices and what owners report."
+        },
+        {
+          "title": "ALLPOWERS 100W Portable Solar Panel Foldable: Real-World ...",
+          "url": "https://www.aliexpress.com/s/wiki-ssr/article/100w-portable-solar-panel-foldable",
+          "snippet": "A 100W portable solar panel foldable loses significant output under high heat, indirect sunlight, dust accumulation, and partial shading but these losses can be minimized with proper technique and preparation."
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "Flexible Solar Panels - Great Or Gimmick? Allpowers SF200 & 100",
+          "url": "https://www.youtube.com/watch?v=iW-tQDzBHXI",
+          "channel": "SmitHVAC"
+        },
+        {
+          "title": "Allpowers Flexible 100 Watt ETFE Solar Panel #Review and Expert Test #Solarpower #Offgrid",
+          "url": "https://www.youtube.com/watch?v=VqFR_3etYl0",
+          "channel": "Solar Power Edge"
+        },
+        {
+          "title": "100W Flexible Solar Panel Test with EcoFlow and Allpowers",
+          "url": "https://www.youtube.com/watch?v=OZufp8mJ5BQ",
+          "channel": "James Flores"
+        }
+      ]
+    },
+    {
+      "id": "jackery-solarsaga-80",
+      "brand": "Jackery",
+      "model": "Jackery SolarSaga 80",
+      "rated_power_w": 80,
+      "real_power_w": 62,
+      "weight_kg": 5.1,
+      "price_eur": 259,
+      "power_to_weight_rated": 15.7,
+      "power_to_weight_real": 12.2,
+      "price_per_real_w": 4.18,
+      "efficiency_pct": 25.0,
+      "category_power": "80 W",
+      "outputs": "DC8020 (reflexný obal súčasťou)",
+      "note": "Bifaciálny sklenený panel s reflexným puzdrom. Výborný výkon, ale ťažší na pešiu turistiku.",
+      "reviews": [
+        {
+          "title": "Solar panels that work with jackery - Best Brands Side by Side",
+          "url": "https://www.bing.com/aclick?ld=e8SKYo2c1eKsTUrFqSYVkXJjVUCUwCLs-77GvWaFhfhyPWCGyD3OH-Xmje84HyC2f2-1IcddyKBozi1EIkmYmjvfym-v5eW7Bt2QaHwuWof9sVQn2g5iy-AZtr-L8nXYmVN73DGRJv5vo9jMH37ycndmJ5ZMKeoBFybbw6zSHovJuwEk9vSX2gsYc782f4wttbvmPuPQ&u=aHR0cHMlM2ElMmYlMmZyZXZpZXdzLm9uZWNsZWFyd2lubmVyLmNvbSUyZnByb2R1Y3QlMmZzb2xhci1wYW5lbHMtdGhhdC13b3JrLXdpdGgtamFja2VyeSUyZiUzZmNhbXBhaWdubmFtZSUzZDQ4NjgzMDQyMSUyNm1zY2xraWQlM2QyNDc0MjIzMDUyZWYxMzEwOThiMjQ5MTZhN2E5YTc0MCUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jYW1wYWlnbiUzZGdlbyUyNTNBVVMlMjUyMCUyNTdDJTI1MjBzaXRlJTI1M0FPQ1dfc3NyX3QzJTI1MjAlMjU3QyUyNTIwdHlwZSUyNTNBS1dzJTI1MjAlMjU3QyUyNTIwY2F0ZWdvcnklMjUzQVBvc2l0aXZlUk9JJTI2dXRtX3Rlcm0lM2Rzb2xhciUyNTIwcGFuZWxzJTI1MjB0aGF0JTI1MjB3b3JrJTI1MjB3aXRoJTI1MjBqYWNrZXJ5JTI2dXRtX2NvbnRlbnQlM2RBZCUyNTIwZ3JvdXA2&rlid=2474223052ef131098b24916a7a9a740",
+          "snippet": "Discover top products, prices & reviews. Compare now and shop smarter. OneClearWinner.com - Stop browsing online stores for hours"
+        },
+        {
+          "title": "Jackery SolarSaga 80W: review and real weight - Best BatteriesJackery SolarSaga 80W: review and real weight - Best BatteriesJackery SolarSaga 80W Solar Panel: Setup, Output and What It ...Jackery SolarSaga 80W Portable Solar Panel Review: Is It ...Best Jackery SolarSaga 80W Review 2025 — Is It Worth It ...Testing the Jackery 80 watt dual sided solar panel in NYC in ...Testing the Excellent DUAL SIDED Jackery SolarSaga 80 Watt ...",
+          "url": "https://us.best-batteries.com/reviews/jackery-solarsaga-80w/",
+          "snippet": "Sep 8, 2026 · Our review of the Jackery SolarSaga 80W: a rigid panel that doesn't fold, dual-sided cells, real output between 30 and 70W, no USB port, and shrinking US availability. Sep 8, 2026 · Our review of the Jacker"
+        },
+        {
+          "title": "Jackery SolarSaga 80W: review and real weight - Best BatteriesJackery SolarSaga 80W Solar Panel: Setup, Output and What It ...Jackery SolarSaga 80W Portable Solar Panel Review: Is It ...Best Jackery SolarSaga 80W Review 2025 — Is It Worth It ...Testing the Jackery 80 watt dual sided solar panel in NYC in ...Testing the Excellent DUAL SIDED Jackery SolarSaga 80 Watt ...",
+          "url": "https://en.best-batteries.com/reviews/jackery-solarsaga-80w/",
+          "snippet": "Sep 8, 2026 · Our review of the Jackery SolarSaga 80W: a rigid panel that doesn't fold, dual-sided cells, real output between 30 and 70W, no USB port, and an award-winning build. Nov 14, 2026 · The jackery solarsaga 80w "
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "Jackery DUAL SIDED Solar Panel Review Testing  Jackery  SolarSaga 80w Solar Panel",
+          "url": "https://www.youtube.com/watch?v=yCCRio5oxj4",
+          "channel": "Tech Made Easy"
+        },
+        {
+          "title": "The NEW Jackery (Bifacial) 100w Solar Panel Review",
+          "url": "https://www.youtube.com/watch?v=SF7RqvaA4O8",
+          "channel": "Tolbers"
+        },
+        {
+          "title": "Testing the Excellent DUAL SIDED Jackery SolarSaga 80 Watt Solar Panel in my Vanagon T3",
+          "url": "https://www.youtube.com/watch?v=tGSIrcnwWL4",
+          "channel": "Italjohn"
+        }
+      ]
+    },
+    {
+      "id": "jackery-solarsaga-100-air",
+      "brand": "Jackery",
+      "model": "Jackery SolarSaga 100 Air",
+      "rated_power_w": 100,
+      "real_power_w": 74,
+      "weight_kg": 3.2,
+      "price_eur": 310,
+      "power_to_weight_rated": 31.2,
+      "power_to_weight_real": 23.1,
+      "price_per_real_w": 4.19,
+      "efficiency_pct": 24.3,
+      "category_power": "100 W+",
+      "outputs": "DC7909/8020, USB-C, USB-A",
+      "note": "Kompaktnejšia 4-dielna verzia legendárnej série SolarSaga 100.",
+      "reviews": [
+        {
+          "title": "Jackery SolarSaga 100 Review | Tested & Rated - GearLab",
+          "url": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/portable-solar-panel/jackery-solarsaga-100",
+          "snippet": "Aug 15, 2025 · While all panels in our testing showed a wattage output drop during our cloudy day tests under the Big White Sheet, the SolarSaga 100 continued to impress us and outperformed the rest."
+        },
+        {
+          "title": "Jackery SolarSaga 100 Air portable solar panel review",
+          "url": "https://solarpowergenius.com/reviews/jackery-solarsaga-100-air",
+          "snippet": "Dec 2, 2026 · This is a spec-based review: the figures come from Jackery's US product page, its user manual, and its SolarSaga 100 Air guide, plus NASA sun data and other outlets' hands-on tests, which we name."
+        },
+        {
+          "title": "Jackery SolarSaga 100 Air Review (2026) - offsetsolar.com",
+          "url": "https://offsetsolar.com/review/jackery-solarsaga-100-air/",
+          "snippet": "Our verdicts weigh independent lab and bench testing, long-term owner reports, and manufacturer specifications — cross-checked against real-world use, not repeated from the spec sheet. Every figure cited reflects that pu"
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "The NEW Jackery (Bifacial) 100w Solar Panel Review",
+          "url": "https://www.youtube.com/watch?v=SF7RqvaA4O8",
+          "channel": "Tolbers"
+        },
+        {
+          "title": "Jackery SolarSaga 100 Solar Panel | First Impressions",
+          "url": "https://www.youtube.com/watch?v=y3ojqrOE7_E",
+          "channel": "Road Trip Reviews"
+        },
+        {
+          "title": "Jackery 1000 and Solar Panel Brutally Honest Review (watch before buying)",
+          "url": "https://www.youtube.com/watch?v=o71hDUG_r8E",
+          "channel": "Greyson’s Garage"
+        }
+      ]
+    },
+    {
+      "id": "jackery-solarsaga-100",
+      "brand": "Jackery",
+      "model": "Jackery SolarSaga 100",
+      "rated_power_w": 100,
+      "real_power_w": 74,
+      "weight_kg": 3.6,
+      "price_eur": 289,
+      "power_to_weight_rated": 27.8,
+      "power_to_weight_real": 20.6,
+      "price_per_real_w": 3.91,
+      "efficiency_pct": 24.3,
+      "category_power": "100 W+",
+      "outputs": "DC7909/8020, USB-C 15 W, USB-A 12 W",
+      "note": "Osvedčený 2-dielny panel s rukoväťou a rýchlym rozložením, IP68.",
+      "reviews": [
+        {
+          "title": "Jackery SolarSaga 100 Review | Tested & Rated - GearLab",
+          "url": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/portable-solar-panel/jackery-solarsaga-100",
+          "snippet": "Aug 15, 2025 · While all panels in our testing showed a wattage output drop during our cloudy day tests under the Big White Sheet, the SolarSaga 100 continued to impress us and outperformed the rest."
+        },
+        {
+          "title": "Jackery SolarSaga 100W: review and real output - Best BatteriesIs The Jackery SolarSaga 100W Solar Panel Worth It?Jackery SolarSaga 100W Review 2026 - offsetsolar.comJackery SolarSaga 100W Bifacial Review – Fast Setup, Real ...Jackery SolarSaga 100W Review: Is It Worth the Price? (2026)Jackery SolarSaga 100W Review — New World Survival",
+          "url": "https://en.best-batteries.com/reviews/jackery-solarsaga-100w/",
+          "snippet": "Sep 8, 2026 · Our review of the Jackery SolarSaga 100W: real output between 50 and 95W, a more nuanced IP68 rating, USB charging, and generations not to mix up. We recently reviewed the Jackery Explorer 1000, which is a "
+        },
+        {
+          "title": "Is The Jackery SolarSaga 100W Solar Panel Worth It?Jackery SolarSaga 100W Review 2026 - offsetsolar.comJackery SolarSaga 100W Bifacial Review – Fast Setup, Real ...Jackery SolarSaga 100W Review: Is It Worth the Price? (2026)Jackery SolarSaga 100W Review — New World Survival",
+          "url": "https://thecampingnerd.com/jackery-solarsaga-100w-review-tests/",
+          "snippet": "We recently reviewed the Jackery Explorer 1000, which is a portable power station not only for travelers but also homeowners that want to have a backup power source in case of an emergency. Jackery also makes solar panel"
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "The NEW Jackery (Bifacial) 100w Solar Panel Review",
+          "url": "https://www.youtube.com/watch?v=SF7RqvaA4O8",
+          "channel": "Tolbers"
+        },
+        {
+          "title": "Jackery SolarSaga 100 Solar Panel | First Impressions",
+          "url": "https://www.youtube.com/watch?v=y3ojqrOE7_E",
+          "channel": "Road Trip Reviews"
+        },
+        {
+          "title": "Jackery 1000 and Solar Panel Brutally Honest Review (watch before buying)",
+          "url": "https://www.youtube.com/watch?v=o71hDUG_r8E",
+          "channel": "Greyson’s Garage"
+        }
+      ]
+    },
+    {
+      "id": "bluetti-pv68",
+      "brand": "Bluetti",
+      "model": "Bluetti PV68",
+      "rated_power_w": 68,
+      "real_power_w": 49,
+      "weight_kg": 3.4,
+      "price_eur": 119,
+      "power_to_weight_rated": 20.0,
+      "power_to_weight_real": 14.4,
+      "price_per_real_w": 2.43,
+      "efficiency_pct": 23.4,
+      "category_power": "60 W",
+      "outputs": "MC4",
+      "note": "Kvalitné ETFE spracovanie pre menšie stanice Bluetti, vyššia váha na 68 W.",
+      "reviews": [
+        {
+          "title": "Bluetti Solar Panel Review: Real-World Output, Prices ...",
+          "url": "https://www.voltventurelab.com/bluetti-solar-panel-review-real-world-output/",
+          "snippet": "Nov 4, 2026 · Our Bluetti solar panel review covers real-world output data, 2026 prices, efficiency ratings, and honest tradeoffs to help you pick the right panel."
+        },
+        {
+          "title": "Bluetti Solar Panels Review 2026: Which Panel Is Best?BLUETTI Review 2026 — Tested & Rated | NerdBibleBluetti Solar Panel Review 2026: Worth It or Not?Bluetti Solar Panels Review for Off-GridI've Tested Power Stations From Anker, Bluetti ... - PCMagBluetti PV68 68W Solar Panel Review - YouTube",
+          "url": "https://backuppowerhub.com/bluetti-solar-panels-review/",
+          "snippet": "Apr 7, 2026 · This guide analyzes the full Bluetti solar panel lineup based on published specifications, verified compatibility data, and owner feedback across the product line. Across our hands-on testing, BLUETTI stood"
+        },
+        {
+          "title": "BLUETTI Review 2026 — Tested & Rated | NerdBible",
+          "url": "https://nerdbible.com/solar-panels/reviews/bluetti-solar",
+          "snippet": "Across our hands-on testing, BLUETTI stood out where it matters most for solar Panels buyers: battery + panel bundles; high-voltage options; home backup path. The full list of strengths is above."
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "Bluetti PV68 Solar Panel Testing with River 2 Power Station",
+          "url": "https://www.youtube.com/watch?v=dpeIdM6GdCo",
+          "channel": "Charger Harbor"
+        },
+        {
+          "title": "Bluetti PV68 68W Solar Panel Review",
+          "url": "https://www.youtube.com/watch?v=Qtr1oqFSVc8",
+          "channel": "Charger Harbor"
+        },
+        {
+          "title": "Solar with the Bluetti PV68",
+          "url": "https://www.youtube.com/watch?v=q8lcjVG0J_E",
+          "channel": "Raspberry Rock ASMR"
+        }
+      ]
+    },
+    {
+      "id": "bluetti-pv100",
+      "brand": "Bluetti",
+      "model": "Bluetti PV100",
+      "rated_power_w": 100,
+      "real_power_w": 73,
+      "weight_kg": 4.9,
+      "price_eur": 169,
+      "power_to_weight_rated": 20.4,
+      "power_to_weight_real": 14.9,
+      "price_per_real_w": 2.32,
+      "efficiency_pct": 23.4,
+      "category_power": "100 W+",
+      "outputs": "MC4",
+      "note": "Spoľahlivý monokryštalický panel s dlhou životnosťou a krytím IP65.",
+      "reviews": [
+        {
+          "title": "Bluetti Solar Panel Review: Real-World Output, Prices ...",
+          "url": "https://www.voltventurelab.com/bluetti-solar-panel-review-real-world-output/",
+          "snippet": "Nov 4, 2026 · Our Bluetti solar panel review covers real-world output data, 2026 prices, efficiency ratings, and honest tradeoffs to help you pick the right panel."
+        },
+        {
+          "title": "Bluetti Solar Panels Review 2026: Which Panel Is Best?Powerful BLUETTI PV100 100W Solar Panel Review - wattmojo.comBluetti PV100 FX Review (2026) - offsetsolar.comBluetti PV100 FX Flexible Solar Panel Review (2026)Bluetti Elite 100 V2 Review (2026): 1,000W Solar for $549Bluetti SP100L Review (2026)",
+          "url": "https://backuppowerhub.com/bluetti-solar-panels-review/",
+          "snippet": "Apr 7, 2026 · Every Bluetti solar panel reviewed for 2026: PV100 FX, 200W, 350W, SolarX 4K and more. Efficiency, weight, price and best use case for each. Nov 14, 2026 · One PV100 is a gentle start on that window: the st"
+        },
+        {
+          "title": "Powerful BLUETTI PV100 100W Solar Panel Review - wattmojo.com",
+          "url": "https://wattmojo.com/bluetti-pv100-100w-solar-panel/",
+          "snippet": "Nov 14, 2026 · One PV100 is a gentle start on that window: the station could take ten times the wattage, so owners planning a permanent solar setup should read this panel as a first step, not the destination."
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "BLUETTI 100W Foldable Solar Panel with Adjustable Kickstands for Bluetti Power Station.",
+          "url": "https://www.youtube.com/watch?v=z7iVoIG53Go",
+          "channel": "JFFWestCoast"
+        },
+        {
+          "title": "BLUETTI Elite 30 V2 Solar Input Test (Charging With a 100W Solar Panel) | LiFePO4 Power Station",
+          "url": "https://www.youtube.com/watch?v=dRnM_Z-uTHg",
+          "channel": "Ryzzun Reviews // Luis Angel"
+        },
+        {
+          "title": "Bluetti EB3A connected with the XTAR SP100 Flexible Solarpanel",
+          "url": "https://www.youtube.com/watch?v=uYPsW2-R0GU",
+          "channel": "Rob"
+        }
+      ]
+    },
+    {
+      "id": "bluetti-sp120",
+      "brand": "Bluetti",
+      "model": "Bluetti SP120",
+      "rated_power_w": 120,
+      "real_power_w": 88,
+      "weight_kg": 4.3,
+      "price_eur": 269,
+      "power_to_weight_rated": 27.9,
+      "power_to_weight_real": 20.5,
+      "price_per_real_w": 3.06,
+      "efficiency_pct": 23.4,
+      "category_power": "100 W+",
+      "outputs": "MC4",
+      "note": "Skladací SunPower panel s výbornou stabilitou výkonu aj pri miernom opare.",
+      "reviews": [
+        {
+          "title": "Bluetti solar panel - Best Brands Side by Side",
+          "url": "https://www.bing.com/aclick?ld=e8rFKVaDjFW1bsjjVJNl-MbzVUCUxgXifrbycNSizEE4H-Hk1h1N0TW-QJkF4d0BGps2PCYgishGnEnC0YiVjrQO84BUPm_CLz67Yb9slJj9mnK36OQ52YIWM-r-lSckYA5uNHW6LRbd3QeN8vona1TD5-WlJBfSypA-g7i60GiafCqZ-8_iMuOxZJzeJpWUrk9pzLMA&u=aHR0cHMlM2ElMmYlMmZyZXZpZXdzLm9uZWNsZWFyd2lubmVyLmNvbSUyZnByb2R1Y3QlMmZibHVldHRpLXNvbGFyLXBhbmVsJTJmJTNmY2FtcGFpZ25uYW1lJTNkNDg3MDEzNzY3JTI2bXNjbGtpZCUzZDA4MjhkNDlhN2FlMTExMmY5NmMwYmZiYzhmOTkxNmViJTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkZ2VvJTI1M0FVUyUyNTIwJTI1N0MlMjUyMHNpdGUlMjUzQU9DV19zc3JfdDMlMjUyMCUyNTdDJTI1MjB0eXBlJTI1M0FLV3MlMjUyMCUyNTdDJTI1MjBjYXRlZ29yeSUyNTNBQWxsJTI2dXRtX3Rlcm0lM2RibHVldHRpJTI1MjBzb2xhciUyNTIwcGFuZWwlMjZ1dG1fY29udGVudCUzZGFkJTI1MjBncm91cDEy&rlid=0828d49a7ae1112f96c0bfbc8f9916eb",
+          "snippet": "Discover top products, prices & reviews. Compare now and shop smarter. OneClearWinner.com - Stop browsing online stores for hours - we are doing it for you"
+        },
+        {
+          "title": "Bluetti Solar Panel Review: Real-World Output, Prices ...",
+          "url": "https://www.voltventurelab.com/bluetti-solar-panel-review-real-world-output/",
+          "snippet": "Nov 4, 2026 · Our Bluetti solar panel review covers real-world output data, 2026 prices, efficiency ratings, and honest tradeoffs to help you pick the right panel."
+        },
+        {
+          "title": "Bluetti 120W Solar Panel Review - Solar Generator Guide",
+          "url": "https://solargenerator.guide/bluetti-sp-120-review/",
+          "snippet": "Bluetti's 120W solar panel is a great all-around choice for any portable solar power solution. Learn more in our in-depth review."
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "Bluetti SP120 Solar Panel Review: A Premium Portable Panel for Small to Mid Size Solar Generators",
+          "url": "https://www.youtube.com/watch?v=rFg1_5YsNLA",
+          "channel": "Outdoor Matters"
+        },
+        {
+          "title": "PREMIUM 120w Portable Waterproof SOLAR PANEL! Bluetti SP120 Solar Panel Review",
+          "url": "https://www.youtube.com/watch?v=ZuCnR0gLcDU",
+          "channel": "HOBOTECH"
+        },
+        {
+          "title": "Maxoak Bluetti SP120: Portable, Powerful, Solar Panel",
+          "url": "https://www.youtube.com/watch?v=ttIilac517s",
+          "channel": "MakeUseOf"
+        }
+      ]
+    },
+    {
+      "id": "goal-zero-nomad-100",
+      "brand": "Goal Zero",
+      "model": "Goal Zero Nomad 100",
+      "rated_power_w": 100,
+      "real_power_w": 72,
+      "weight_kg": 4.6,
+      "price_eur": 379,
+      "power_to_weight_rated": 21.7,
+      "power_to_weight_real": 15.7,
+      "price_per_real_w": 5.26,
+      "efficiency_pct": 22.0,
+      "category_power": "100 W+",
+      "outputs": "8 mm DC (modrý), možnosť reťazenia",
+      "note": "Odolná expedičná klasika od Goal Zero, vyššia cena aj hmotnosť.",
+      "reviews": [
+        {
+          "title": "Goal Zero Nomad 100 review: real power and price - Best BatteriesGoal Zero Nomad 100 Solar Panel Solar Panel ReviewGoal Zero Nomad 100 Solar Panel Review - topsolargear.comSide-by-side testing of Goal Zero Nomad 20W, 50W, & 100W ...Goal Zero Nomad 100: Review and Test - Best BatteriesGoal Zero Solar Panels Reviewed and Compared 2026Nomad 100 Portable Solar Panel - Goal Zero",
+          "url": "https://en.best-batteries.com/reviews/goalzero-nomad-100/",
+          "snippet": "Sep 8, 2026 · Our review of the Goal Zero Nomad 100: real-world output of 50 to 80W against the rated 100W, a proprietary port with no USB, honest price and limits. Aug 18, 2026 · The Goal Zero Nomad 100 is a 100W solar "
+        },
+        {
+          "title": "Goal Zero Nomad 100 Solar Panel Solar Panel Review",
+          "url": "https://thetopzoneblog.com/reviews/goal-zero-nomad-100-solar-panel-solar-panel-review/",
+          "snippet": "Aug 18, 2026 · The Goal Zero Nomad 100 is a 100W solar panel meant for Goal Zero power stations, backed by strong build quality with an 8.0 build-quality pillar score. It gives solid sun output for charging, but it takes"
+        },
+        {
+          "title": "Goal Zero Nomad 100 Solar Panel Review - topsolargear.com",
+          "url": "https://topsolargear.com/goal-zero-solar-panel/",
+          "snippet": "Sep 9, 2026 · The Nomad 100 is Goal Zero's flagship panel. Here's who it's actually worth the premium for, and who should skip it."
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "goal zero nomad 100 vs Boulder 100 are they even worth the money",
+          "url": "https://www.youtube.com/watch?v=0Uh58DlPqHY",
+          "channel": "TheTarzans"
+        },
+        {
+          "title": "GOAL ZERO NOMAD PORTABLE SOLAR PANELS | TECH VIDEO",
+          "url": "https://www.youtube.com/watch?v=lfNbHJdSEp4",
+          "channel": "Goal Zero"
+        },
+        {
+          "title": "Side-by-side testing of Goal Zero Nomad 20W, 50W, & 100W panels with Sherpa 100AC",
+          "url": "https://www.youtube.com/watch?v=JGe9src4Npw",
+          "channel": "Danny Blanchard"
+        }
+      ]
+    },
+    {
+      "id": "renogy-e-flex-80",
+      "brand": "Renogy",
+      "model": "Renogy E.Flex 80",
+      "rated_power_w": 80,
+      "real_power_w": 58,
+      "weight_kg": 3.2,
+      "price_eur": 155,
+      "power_to_weight_rated": 25.0,
+      "power_to_weight_real": 18.1,
+      "price_per_real_w": 2.67,
+      "efficiency_pct": 22.5,
+      "category_power": "80 W",
+      "outputs": "MC4, USB-C PD, USB-A",
+      "note": "Kompaktný turistický panel s odolným laminovaním a pútkom na zavesenie.",
+      "reviews": [
+        {
+          "title": "Reviews for Renogy 80-Watt E.Flex Portable Monocrystalline ...",
+          "url": "https://www.homedepot.com/p/reviews/Renogy-80-Watt-E-Flex-Portable-Monocrystalline-Solar-Panel-Foldable-Solar-Charger-for-Power-Station-Generator-Waterproof-RSP80EF-US/323468453/1",
+          "snippet": "Read page 1 of our customer reviews for more information on the Renogy 80-Watt E.Flex Portable Monocrystalline Solar Panel, Foldable Solar Charger for Power Station/Generator, Waterproof."
+        },
+        {
+          "title": "These new portable solar panels are the cat’s meow!",
+          "url": "https://www.rvtravel.com/portable-solar-panels-cats-meow-1113/",
+          "snippet": "Jul 15, 2023 · Once programmed, I set the portable solar panels in the sun to experiment with the system. The screen on the charge controller allows the user to view Charging Current, Battery Voltage, Battery Capacity (s"
+        },
+        {
+          "title": "Renogy Solar Panels Review 2025: Are They Worth It?",
+          "url": "https://www.sunhub.com/blog/renogy-solar-panels-review-2025/",
+          "snippet": "Mar 5, 2025 · Looking for an honest Renogy Solar Panels review in 2025? Discover specs, pricing, pros & cons, and the best Renogy panels for off-grid use."
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "Renogy E Flex 30W Portable Solar Panel",
+          "url": "https://www.youtube.com/watch?v=5Pl0k6I08Ig",
+          "channel": "Watson's Reviews"
+        },
+        {
+          "title": "Renogy E.Flex-Core 200w Portable Folding Solar Panel Review",
+          "url": "https://www.youtube.com/watch?v=-HoQa7lgoSc",
+          "channel": "Astro"
+        },
+        {
+          "title": "RENOGY E.FLEX 10W Portable Solar Panel Charger Review. Minimalist and small!",
+          "url": "https://www.youtube.com/watch?v=xG9c1Xx7FhM",
+          "channel": "MegaWoodswalker"
+        }
+      ]
+    },
+    {
+      "id": "renogy-e-flex-100",
+      "brand": "Renogy",
+      "model": "Renogy E.Flex 100",
+      "rated_power_w": 100,
+      "real_power_w": 74,
+      "weight_kg": 3.3,
+      "price_eur": 125,
+      "power_to_weight_rated": 30.3,
+      "power_to_weight_real": 22.4,
+      "price_per_real_w": 1.69,
+      "efficiency_pct": 22.5,
+      "category_power": "100 W+",
+      "outputs": "MC4 + DC adaptéry, USB-C PD, USB-A",
+      "note": "Výborný pomer cena/hmotnosť/výkon v triede 100 W značkových panelov.",
+      "reviews": [
+        {
+          "title": "Renogy 100W Flexible Solar Panel Review for RVs – Real-World ...",
+          "url": "https://rvoutfitting.com/renogy-100w-flexible-solar-panel-review/",
+          "snippet": "Nov 14, 2025 · Honest Renogy Flexible Solar Panel 100 Watt review for RVs and vans – real owner feedback on power output, durability, install tips, pros, cons & best use cases."
+        },
+        {
+          "title": "Renogy 100W Flexible Solar Panel Review — Curved-Roof Pick",
+          "url": "https://solarpowerpicks.com/solar-panels/reviews/renogy-100w-flexible-solar-panel/",
+          "snippet": "Renogy Flexible Solar Panel review: 100W 12V monocrystalline, ~1/10 in thin, MC4 leads, bends to curved RV, van, and boat roofs — real output and honest trade-offs."
+        },
+        {
+          "title": "RENOGY, Portable Solar Panel, 100W, Black, Lightweight ...Renogy E.Flex5 Review | Tested & Rated - GearLabRenogy 100W Solar Panel Review: A 3-Month Hands-On TestRenogy 100W Flexible Solar Panel Review 2026 - ecosmartworld.comRenogy 100 Watt Flexible Panel - Overview & Comparison",
+          "url": "https://www.walmart.com/ip/Renogy-100W-Portable-Solar-Panel/8664301129",
+          "snippet": "Daily Power Output: The 100W EFlex solar panel can generate up to 500Wh per day under average sun intensity, providing a versatile charging solution for portable power stations or off-grid DC batteries during short trips"
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "Testing Renogy's 100W Portable Solar Panel [Extreme Conditions in the Grand Canyon]",
+          "url": "https://www.youtube.com/watch?v=ardxOzdKiQI",
+          "channel": "Freedom in a Can"
+        },
+        {
+          "title": "We Tested 4 Renogy Solar Panels & One Panel survived the shade! | Sailing Sunday",
+          "url": "https://www.youtube.com/watch?v=zXVuaTBQsAg",
+          "channel": "Sailing Sunday"
+        },
+        {
+          "title": "Renogy 100W Vs ECO-WORTHY 100W | Tested!",
+          "url": "https://www.youtube.com/watch?v=nBHQICXr2W0",
+          "channel": "Everyday Solar"
+        }
+      ]
+    },
+    {
+      "id": "renogy-120w-foldable",
+      "brand": "Renogy",
+      "model": "Renogy 120W Foldable",
+      "rated_power_w": 120,
+      "real_power_w": 88,
+      "weight_kg": 4.2,
+      "price_eur": 189,
+      "power_to_weight_rated": 28.6,
+      "power_to_weight_real": 21.0,
+      "price_per_real_w": 2.15,
+      "efficiency_pct": 23.0,
+      "category_power": "100 W+",
+      "outputs": "MC4, nastaviteľné stojany",
+      "note": "Ľahký 120 W panel vhodný aj pri horších svetelných podmienkach v horách.",
+      "reviews": [
+        {
+          "title": "Customer reviews for Renogy 120W 12V Anti-Shading Solar Panel ...",
+          "url": "https://www.walmart.com/reviews/product/16995308764",
+          "snippet": "Discover customer reviews for Renogy 120W 12V Anti-Shading Solar Panel ShadowFlux, 16BB N-Type, 25% High-Efficiency & Anti-Shading, IP67 Waterproof, Lightweight for RV/Pickup/SUV Charging on Walmart.com. Read real feedba"
+        },
+        {
+          "title": "Renogy E.Flex 120W Portable Solar Panel Review",
+          "url": "https://stuffvsthings.com/p/renogy-e-flex-120w-portable-solar-panel/",
+          "snippet": "Measured: Renogy's 200 W N-type E.Flex gave 177 W over a one-hour test, 88 percent of its rating, ranked first of 12 portable panels with an Editors' Choice award"
+        },
+        {
+          "title": "Best Portable Solar Panels | Lab Tested & Ranked - GearLab",
+          "url": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-portable-solar-panel",
+          "snippet": "Jul 13, 2026 · During the test, we recorded the input power every 30 minutes to calculate the actual output power relative to each panel's claimed wattage. We performed these power-efficiency tests at an elevation of 630"
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "Renogy 120 Watt ShadowFlux Solar Panel Review – Real World Testing",
+          "url": "https://www.youtube.com/watch?v=LgSd0Js3shU",
+          "channel": "Primal Outdoors - Camping and Overlanding"
+        },
+        {
+          "title": "Next-Gen Renogy Solar Panels Finally Here! 300 Watt- 400 Watt & More!",
+          "url": "https://www.youtube.com/watch?v=ObPe-SSdvMI",
+          "channel": "JOHNNY'S WEEKENDS-Power Your World! Solar & More!"
+        },
+        {
+          "title": "We Tested 4 Renogy Solar Panels & One Panel survived the shade! | Sailing Sunday",
+          "url": "https://www.youtube.com/watch?v=zXVuaTBQsAg",
+          "channel": "Sailing Sunday"
+        }
+      ]
+    },
+    {
+      "id": "nitecore-fsp100",
+      "brand": "Nitecore",
+      "model": "Nitecore FSP100",
+      "rated_power_w": 100,
+      "real_power_w": 74,
+      "weight_kg": 2.1,
+      "price_eur": 325,
+      "power_to_weight_rated": 47.6,
+      "power_to_weight_real": 35.2,
+      "price_per_real_w": 4.39,
+      "efficiency_pct": 24.0,
+      "category_power": "100 W+",
+      "outputs": "USB-C PD 60 W, 2× USB-A, DC7909",
+      "note": "Top voľba na ultralight turistiku: 8-dielne skladanie do rozmeru notebooku, IPX5.",
+      "reviews": [
+        {
+          "title": "Nitecore FSP100 100 Foldable Solar Panel Review - OpticSale",
+          "url": "https://www.opticsale.com/nitecore-fsp100-100-foldable-solar-panel-review/",
+          "snippet": "Sep 7, 2026 · Direct sunlight yielded the promised 100W output for my power station, charging it significantly faster than my previous setups. The Nitecore FSP100 demonstrated excellent ease of use; no complicated setup "
+        },
+        {
+          "title": "Nitecore NES500 Power Station and FSP100 Solar Panel Review ...",
+          "url": "https://www.makeuseof.com/nitecore-nes500-power-station-and-fsp100-solar-panel-review/",
+          "snippet": "Oct 19, 2021 · Overall, the FSP100 performance was acceptable, and the lightweight makes it more portable than other solar panels in this class. The ports also allow you to charge devices directly, which is helpful if yo"
+        },
+        {
+          "title": "Expert review of NITECORE Nitecore FSP100 100 Foldable Solar ...",
+          "url": "https://www.expertvoice.com/review/291883",
+          "snippet": "★★★★★ Read Nate L.`s 5-star review of NITECORE Nitecore FSP100 100 Foldable Solar Panel"
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "Nitecore FSP100 - Portable Solar Panel",
+          "url": "https://www.youtube.com/watch?v=FurOnkQbwoA",
+          "channel": "Nitecore Store"
+        },
+        {
+          "title": "The Nitecore FSP100 Foldable Solar Panel (100W) FIRST LOOK!",
+          "url": "https://www.youtube.com/watch?v=cW9kth5dddI",
+          "channel": "Nightwalker Lab"
+        },
+        {
+          "title": "NITECORE FSP100W - Best Foldable 100W Solar Panel?",
+          "url": "https://www.youtube.com/watch?v=ZN15wcb5UMI",
+          "channel": "GeneratorGrid"
+        }
+      ]
+    },
+    {
+      "id": "ugreen-sc100",
+      "brand": "Ugreen",
+      "model": "Ugreen SC100",
+      "rated_power_w": 100,
+      "real_power_w": 73,
+      "weight_kg": 5.0,
+      "price_eur": 219,
+      "power_to_weight_rated": 20.0,
+      "power_to_weight_real": 14.6,
+      "price_per_real_w": 3.0,
+      "efficiency_pct": 23.0,
+      "category_power": "100 W+",
+      "outputs": "XT60, priložené adaptéry pre stanice",
+      "note": "Stabilné stojany s heliomérom na nastavenie uhla, IP67, ťažší na chrbát.",
+      "reviews": [
+        {
+          "title": "Ugreen SC100 vs EcoFlow 100W Flexible Solar Panel ...",
+          "url": "https://e-catalog.com/cmp/166971/sc100-vs-100w-flexible-solar-panel/",
+          "snippet": "As part of the tests, the weather of a clear sunny day with an air temperature of +25 °C, no wind, solar intensity of 1000 W/m² and an emission spectrum relative to air mass of 1.5 is simulated. The surface of the solar "
+        },
+        {
+          "title": "FlexSolar 100W Review | Tested & Rated - GearLab",
+          "url": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/portable-solar-panel/flexsolar-100w",
+          "snippet": "Jul 13, 2026 · The FlexSolar 100W is a small, compact solar panel that unfolds into a large solar array. When folded, this panel is small enough to fit in a backpack. But it unfolds into 10 individual solar panels that g"
+        },
+        {
+          "title": "Ugreen SC100 vs EcoFlow 100W Flexible Solar Panel ...",
+          "url": "https://e-catalog.co.uk/cmp/166971/sc100-vs-100w-flexible-solar-panel/",
+          "snippet": "The most compact solar panels will come in handy for charging mobile gadgets and flashlights on a camping trip, universal models of portable panels can charge more equipment, and the largest “portables” quietly provide e"
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "UGreen 200w Portable Solar Panel Test & Review",
+          "url": "https://www.youtube.com/watch?v=MzLCihLGxOI",
+          "channel": "ColoradoRMN"
+        },
+        {
+          "title": "Better than a power station? Lighter, cheaper micro power system",
+          "url": "https://www.youtube.com/watch?v=HfGPtwc8osg",
+          "channel": "Todd Parker"
+        },
+        {
+          "title": "Panel Solar Plegable - UGREEN de 100 Watts",
+          "url": "https://www.youtube.com/watch?v=8damxIBuI_I",
+          "channel": "TUSTIC Tecnologia"
+        }
+      ]
+    },
+    {
+      "id": "flexsolar-c60",
+      "brand": "FlexSolar",
+      "model": "FlexSolar C60",
+      "rated_power_w": 60,
+      "real_power_w": 43,
+      "weight_kg": 2.5,
+      "price_eur": 89,
+      "power_to_weight_rated": 24.0,
+      "power_to_weight_real": 17.2,
+      "price_per_real_w": 2.07,
+      "efficiency_pct": 22.0,
+      "category_power": "60 W",
+      "outputs": "USB-C PD 45 W, USB-A QC3.0, DC5521 + adaptéry",
+      "note": "Cenovo prívetivý 60 W model s ETFE povrchom a priamym USB-C nabíjaním.",
+      "reviews": [
+        {
+          "title": "FlexSolar 60W Review | Tested & Rated - GearLab",
+          "url": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/solar-power-bank/flexsolar-60w",
+          "snippet": "Aug 9, 2026 · When we challenged the FlexSolar 60W during our indirect sunlight test, it again easily collected more energy than smaller panels. When placed underneath a white sheet suspended over the panels, it was able"
+        },
+        {
+          "title": "FlexSolar 60W Portable Solar Panel Charger ReviewedFlexSolar S60 60W Review: Rating, Tested Output & SpecsFlexSolar 60W Review – GearLab | Solar NowFlexSolar 60W Review | Tested & Rated - The Rabbit SentinelPortable 60W Solar Panel for Moto-Camping - Is it Worth It ...FlexSolar 60-Watt Solar Panel Review Test | How Many Watts ...",
+          "url": "https://thecampingnerd.com/flexsolar-60w-panel-review/",
+          "snippet": "I recently reviewed the FlexSolar 40W solar panel charger, which is a very portable panel capable of charging both USB devices and power stations. The conclusion in that review was that it’s a great panel even though it "
+        },
+        {
+          "title": "FlexSolar S60 60W Review: Rating, Tested Output & Specs",
+          "url": "https://www.gearranking.com/solar-panels/flexsolar-s60/",
+          "snippet": "Oct 30, 2026 · The most power independent reviewers measured from the panel in real sun. Heat, haze, sun angle and the device being charged all cut output, so 70-85% of the rated watts is a normal real-world result."
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "Best Portable Solar Panels Tested — Which Ones Actually Deliver? (10–80W)",
+          "url": "https://www.youtube.com/watch?v=X23yfuQELJk",
+          "channel": "Todd Parker"
+        },
+        {
+          "title": "Battery vs Solar Panel | Flexsolar Panels Test",
+          "url": "https://www.youtube.com/watch?v=76y_NX2htvg",
+          "channel": "CoachBill315"
+        },
+        {
+          "title": "FlexSolar 60 Watt Solar Panel | Help Me Out Here",
+          "url": "https://www.youtube.com/watch?v=CfmBikgJtRE",
+          "channel": "AskIve Solar"
+        }
+      ]
+    },
+    {
+      "id": "flexsolar-c100",
+      "brand": "FlexSolar",
+      "model": "FlexSolar C100",
+      "rated_power_w": 100,
+      "real_power_w": 72,
+      "weight_kg": 3.5,
+      "price_eur": 149,
+      "power_to_weight_rated": 28.6,
+      "power_to_weight_real": 20.6,
+      "price_per_real_w": 2.07,
+      "efficiency_pct": 23.0,
+      "category_power": "100 W+",
+      "outputs": "USB-C PD, USB-A, DC5521 + adaptéry",
+      "note": "Univerzálny panel s dobrým príslušenstvom a jednoduchým prenosným vreckom.",
+      "reviews": [
+        {
+          "title": "FlexSolar 100W Review | Tested & Rated - GearLab",
+          "url": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/portable-solar-panel/flexsolar-100w",
+          "snippet": "Jul 13, 2026 · In our charging tests, the FlexSolar 100W generated 70 watts of power in one hour. This isn't nearly as much as many of the larger 200-watt panels we tested. But overall, we're okay with a loss of efficien"
+        },
+        {
+          "title": "The FLEXSOLAR C100W Foldable Solar Panel Review",
+          "url": "https://crowsurvival.com/the-flexsolar-c100w-foldable-solar-panel-review/",
+          "snippet": "Nov 29, 2026 · Our FLEXSOLAR C100W foldable solar panel review covers real-world output, ports, IP65 weather resistance, battery charging safety, pros, cons and value."
+        },
+        {
+          "title": "FlexSolar 100W Portable Solar Panel Review: PD3.0 USB-C ...",
+          "url": "https://solarpanelempire.com/flexsolar-100w-portable-solar-panel-review/",
+          "snippet": "Jul 29, 2026 · In-depth review of the FlexSolar 100W Portable Solar panel with PD3.0 USB-C, QC3.0 USB-A, and DC outputs. Real-world testing, pros/cons, and buying advice."
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "Battery vs Solar Panel | Flexsolar Panels Test",
+          "url": "https://www.youtube.com/watch?v=76y_NX2htvg",
+          "channel": "CoachBill315"
+        },
+        {
+          "title": "FlexSolar 100W Portable Solar Panel Review: Is It Worth It?",
+          "url": "https://www.youtube.com/watch?v=yN1wEas-n9M",
+          "channel": "Deal or Dust"
+        },
+        {
+          "title": "Review of 3 FlexSolar Travel Solar Panels: 30, 60 and 100 Watts",
+          "url": "https://www.youtube.com/watch?v=9yNd1tFzOao",
+          "channel": "2 Standard Deviations"
+        }
+      ]
+    },
+    {
+      "id": "flexsolar-c120-pro",
+      "brand": "FlexSolar",
+      "model": "FlexSolar C120 Pro",
+      "rated_power_w": 120,
+      "real_power_w": 86,
+      "weight_kg": 4.0,
+      "price_eur": 169,
+      "power_to_weight_rated": 30.0,
+      "power_to_weight_real": 21.5,
+      "price_per_real_w": 1.97,
+      "efficiency_pct": 23.0,
+      "category_power": "100 W+",
+      "outputs": "MC4, USB-C PD 60 W, USB-A QC3.0",
+      "note": "Vyššia rezerva výkonu pri relatívne nízkej hmotnosti na 120 W triedu.",
+      "reviews": [
+        {
+          "title": "FlexSolar 120W Review: Solar Panel for Camping - Nordic Gear Lab",
+          "url": "https://nordicgearlab.com/flexsolar-120w-foldable-solar-panel-review-after-6-months/",
+          "snippet": "Mar 24, 2026 · After about 6 months and at least 5 outdoor uses, the FlexSolar 120W has earned a very simple place in my gear: it is the foldable solar panel I most want to bring on short camping trips."
+        },
+        {
+          "title": "FlexSolar 120W Foldable Solar Panel Kit review - The power of ...FlexSolar 120W Foldable Solar Panel Kit Review – The Power of ...FlexSolar 120 watt Portable Solar Charger Review - Pros ...FlexSolar C120 PRO Foldable Solar Panels Charger | 120W8 Best Portable Solar Panels (December 2026)",
+          "url": "https://the-gadgeteer.com/2022/04/27/flexsolar-120w-foldable-solar-panel-kit-review-the-power-of-the-sun-in-the-palm-of-your-hand/",
+          "snippet": "The FlexSolar 120W Foldable Solar Panel Kit is a portable, four-panel monocrystalline solar panel set with an integrated junction box as well as a separate Solar Charge Controller designed for temporary off-grid charging"
+        },
+        {
+          "title": "FlexSolar 120W Foldable Solar Panel Kit Review – The Power of ...",
+          "url": "https://flexsolarenergies.com/blogs/news/flexsolar-120w-foldable-solar-panel-kit-review",
+          "snippet": "Jun 23, 2022 · While I had the bright idea of testing a solar panel kit in a city known mainly for its cloudy skies and rain, I was lucky enough to get a few partly sunny days on the roof of my building to test out the F"
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "Flexsolar 120 Watt Folding Solar Panel Kit",
+          "url": "https://www.youtube.com/watch?v=hUWJ59yBY88",
+          "channel": "JIUJITSU2000"
+        },
+        {
+          "title": "Review of 3 FlexSolar Travel Solar Panels: 30, 60 and 100 Watts",
+          "url": "https://www.youtube.com/watch?v=9yNd1tFzOao",
+          "channel": "2 Standard Deviations"
+        },
+        {
+          "title": "FlexSolar® C120 Foldable Solar Panel Charger 120W",
+          "url": "https://www.youtube.com/watch?v=ZCcPgxdmOK8",
+          "channel": "FlexSolar"
+        }
+      ]
+    },
+    {
+      "id": "flashfish-tsp60",
+      "brand": "Flashfish",
+      "model": "Flashfish TSP60",
+      "rated_power_w": 60,
+      "real_power_w": 41,
+      "weight_kg": 1.9,
+      "price_eur": 85,
+      "power_to_weight_rated": 31.6,
+      "power_to_weight_real": 21.6,
+      "price_per_real_w": 2.07,
+      "efficiency_pct": 21.5,
+      "category_power": "60 W",
+      "outputs": "DC5521 + adaptéry, USB-C, USB-A QC3.0",
+      "note": "Nízka cena a hmotnosť pod 2 kg – solídny vstup do turistických panelov.",
+      "reviews": [
+        {
+          "title": "FlashFish TSP60 60W Solar Panel Review (2026): A 1.9kg 60W ...",
+          "url": "https://outdoorgearverdict.com/reviews/flashfish-tsp60-eu-solar-panel",
+          "snippet": "FlashFish lists 60 watts of rated output at 18V, monocrystalline ETFE cells at 21.5 to 23.5% efficiency, a USB-C port that outputs up to 45W, and a QC3.0 USB-A port at 18W, so you can charge a phone or tablet without a s"
+        },
+        {
+          "title": "Powerful FlashFish TSP60 60W Solar Panel: Water Audit",
+          "url": "https://wattmojo.com/flashfish-tsp60-60w-solar-panel/",
+          "snippet": "Nov 22, 2026 · The short version: the FlashFish TSP60 60W solar panel is an honest little folder with a dishonest listing. Plan on roughly 225Wh from a good day, keep it dry whatever the marketplace says, and use its 45W"
+        },
+        {
+          "title": "FlashFish TSP60 Portable Solar Panel 18V 60W Review: Real ...",
+          "url": "https://www.aliexpress.com/s/wiki-ssr/article/flash-fish-tsp60-portable-solar-panel-18v-60w-review",
+          "snippet": "Flash Fish TSP60 portable solar panel produces real-world outputs typically ranging from 20–25W, far below its stated 60W rating, influenced greatly by factors like shade, temperature, cleanliness, and positioning."
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "Flashfish P60 560W + 100w Solar Panel (Portable Power Station Test)",
+          "url": "https://www.youtube.com/watch?v=7KJk2Ih4_I0",
+          "channel": "Urban Survivor"
+        },
+        {
+          "title": "Flashfish Lightweight 120w AC Power Station 🔋 and 18v/60w Solar Panel ☀️ [Review & Test]",
+          "url": "https://www.youtube.com/watch?v=uiR8X2BUe6Y",
+          "channel": "Urban Survivor"
+        },
+        {
+          "title": "Flashfish 60W solar panel",
+          "url": "https://www.youtube.com/watch?v=9yJS1ZagFsE",
+          "channel": "Jason Chen"
+        }
+      ]
+    },
+    {
+      "id": "flashfish-tsp100",
+      "brand": "Flashfish",
+      "model": "Flashfish TSP100",
+      "rated_power_w": 100,
+      "real_power_w": 68,
+      "weight_kg": 3.0,
+      "price_eur": 119,
+      "power_to_weight_rated": 33.3,
+      "power_to_weight_real": 22.7,
+      "price_per_real_w": 1.75,
+      "efficiency_pct": 22.0,
+      "category_power": "100 W+",
+      "outputs": "DC5521 + adaptéry, USB-C PD, USB-A QC3.0",
+      "note": "Veľmi slušný pomer cena/reálny výkon v ľahšom balení okolo 3 kg.",
+      "reviews": [
+        {
+          "title": "Proven FlashFish TSP100 100W Solar Panel: Port Audit",
+          "url": "https://wattmojo.com/flashfish-tsp100-100w-solar-panel/",
+          "snippet": "Nov 22, 2026 · Nearly is the operative word. This review is research-based, not hands-on: WattMojo has not tested the FlashFish TSP100 100W solar panel. Every figure comes from FlashFish’s own US and EU stores, the manua"
+        },
+        {
+          "title": "Flashfish 100W Foldable Solar Panel Review ...",
+          "url": "https://portablepowerbackup.com/flashfish-100w-foldable-solar-panel-review/",
+          "snippet": "Jun 24, 2026 · After a week of testing the Flashfish 100W 18v Foldable Solar Panel, I’m genuinely impressed with its 23.5% monocrystalline efficiency and the rare 65W USB-C port that charges my tablet faster than any oth"
+        },
+        {
+          "title": "FlashFish TSP60 vs TSP100 for USB Charging",
+          "url": "https://www.flashfishtech.com/blogs/energy-guide/tsp60-vs-tsp100-direct-usb-charging",
+          "snippet": "Jul 19, 2026 · Compare FlashFish TSP60 and TSP100 USB-C and USB-A outputs, device-input checks, cable needs, sunlight conditions, and no-storage limits."
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "FlashFish 18V 100W Folding Solar Panel",
+          "url": "https://www.youtube.com/watch?v=tn9bU_Fe0IU",
+          "channel": "ShotokuTech"
+        },
+        {
+          "title": "Flashfish P60 560W + 100w Solar Panel (Portable Power Station Test)",
+          "url": "https://www.youtube.com/watch?v=7KJk2Ih4_I0",
+          "channel": "Urban Survivor"
+        },
+        {
+          "title": "Flashfish TSP100W 18V 100W Portable Solar Panel",
+          "url": "https://www.youtube.com/watch?v=oqBkYp6aRAI",
+          "channel": "L HR"
+        }
+      ]
+    },
+    {
+      "id": "choetech-sc007-80w",
+      "brand": "Choetech",
+      "model": "Choetech SC007 80W",
+      "rated_power_w": 80,
+      "real_power_w": 57,
+      "weight_kg": 3.55,
+      "price_eur": 155,
+      "power_to_weight_rated": 22.5,
+      "power_to_weight_real": 16.1,
+      "price_per_real_w": 2.72,
+      "efficiency_pct": 23.0,
+      "category_power": "80 W",
+      "outputs": "USB-C PD 60 W, USB-A QC3.0, DC + adaptéry",
+      "note": "Silný 60 W USB-C PD výstup priamo z panela, ideálny pre laptop a powerbanky.",
+      "reviews": [
+        {
+          "title": "CHOETECH Portable Solar Panel charger review - The Gadgeteer",
+          "url": "https://the-gadgeteer.com/2020/11/02/choetech-portable-solar-panel-charger-review/",
+          "snippet": "Nov 2, 2020 · It’s 80W maximum output means you can expect to fast-charge smaller devices if they’re capable of fast-charging standards, while it can also charge something like a laptop as well- though you..."
+        },
+        {
+          "title": "Review: CHOETECH 80W Foldable Portable Solar Panel Charger",
+          "url": "https://www.wirelesshack.org/review-choetech-80w-foldable-portable-solar-panel-charger.html",
+          "snippet": "To test the unit I set the panels in the direct sunlight and plugged in a smartphone which started to charge rapidly. How much power output will be directly related to how much sunlight there is."
+        },
+        {
+          "title": "Choetech SC007 80W Foldable Solar Charger – Portable Panel ...Im Test – 80W Solar Panel, Model SC007 von ChoetechReview: Choetech 80 W Solar Panel mit USB PD im Test",
+          "url": "https://choetech.com/products/sc007-choetech-80w-18v-solar-charger-with-usb-c-pd-30w",
+          "snippet": "Bought this 80W solar panels for charging phones and iPad when we’re camping. This solar panels are pretty light-weight and solid and does not take too long to fully charge the power banks. I like it has additional USB p"
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "Choetech 80W 18V Solar Panel Review (Power Delivery)",
+          "url": "https://www.youtube.com/watch?v=ZxZ3QB6KPLI",
+          "channel": "Pedals & Pixels"
+        },
+        {
+          "title": "SC007 Choetech 80W Foldable Solar Charger",
+          "url": "https://www.youtube.com/watch?v=lIlF-Bso5h8",
+          "channel": "Choetech Official"
+        },
+        {
+          "title": "WATERPROOF Foldable Portable OFF-GRID Power | 80W Choetech Folding Solar Panel",
+          "url": "https://www.youtube.com/watch?v=ufTjYxYBoSg",
+          "channel": "Aus Power Banks"
+        }
+      ]
+    },
+    {
+      "id": "choetech-sc008-120w",
+      "brand": "Choetech",
+      "model": "Choetech SC008 120W",
+      "rated_power_w": 120,
+      "real_power_w": 85,
+      "weight_kg": 4.6,
+      "price_eur": 179,
+      "power_to_weight_rated": 26.1,
+      "power_to_weight_real": 18.5,
+      "price_per_real_w": 2.11,
+      "efficiency_pct": 23.5,
+      "category_power": "100 W+",
+      "outputs": "USB-C PD 60 W, 2× USB-A QC3.0, DC + adaptéry",
+      "note": "ETFE povrch, bohatá konektorová výbava, dobrá dostupnosť v EÚ e-shopoch.",
+      "reviews": [
+        {
+          "title": "CHOETECH 120W Foldable Solar Charger, 18V DC, 60W PD Type C ...Are 5 Best Solar Panel Setups for Off-Grid Camping Worth It?CHOETECH 120W Solar Panel for Multiple Devices - Walmart.comCHOETECH SC008 120W Foldable Solar ChargerChoetech 120W Foldable Solar Charger With Kickstands ... - Emia",
+          "url": "https://www.walmart.com/ip/Choetech-120W-Foldable-Solar-Charger-With-Kickstands-18V-DC-60W-PD-Type-C/584051080",
+          "snippet": "It can be used to mount the solar panel and hold it at an angle of 45° to the ground for maximum output energy efficiency. Ideal for the outdoors and even unexpected power outages. Oct 28, 2026 · Compare 5 off-grid campi"
+        },
+        {
+          "title": "Are 5 Best Solar Panel Setups for Off-Grid Camping Worth It?",
+          "url": "https://budgetroo.com.au/blogs/news/5-best-solar-panel-setups-off-grid-camping",
+          "snippet": "Oct 28, 2026 · Compare 5 off-grid camping solar panel setups with real prices, wattage and worked energy budgets. Find the setup that fits your camping style."
+        },
+        {
+          "title": "CHOETECH 120W Solar Panel for Multiple Devices - Walmart.comCHOETECH SC008 120W Foldable Solar ChargerChoetech 120W Foldable Solar Charger With Kickstands ... - Emia",
+          "url": "https://www.walmart.com/ip/CHOETECH-120W-Solar-Panel-for-Multiple-Devices/13957556313",
+          "snippet": "Durable Solar Panel: Solar panel portable charger is designed with a rubber handle and bracket stand. It can be used to mount the solar panel and hold it at an angle of 45 to the ground for maximum output energy efficien"
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "ULTIMATE Solar Panel for ON THE GO Power | Choetech 120W",
+          "url": "https://www.youtube.com/watch?v=899CAXPwT6U",
+          "channel": "Aus Power Banks"
+        },
+        {
+          "title": "Choetech 120W Solar Charger",
+          "url": "https://www.youtube.com/watch?v=CC_I0_V0atg",
+          "channel": "Choetech Official"
+        },
+        {
+          "title": "Gear review: Choetech solar panels. Wild camping Scotland.",
+          "url": "https://www.youtube.com/watch?v=zbXcwFEgKg4",
+          "channel": "Colin Russell Scottish wild camper"
+        }
+      ]
+    },
+    {
+      "id": "daranener-sp100",
+      "brand": "DaranEner",
+      "model": "DaranEner SP100",
+      "rated_power_w": 100,
+      "real_power_w": 72,
+      "weight_kg": 3.22,
+      "price_eur": 139,
+      "power_to_weight_rated": 31.1,
+      "power_to_weight_real": 22.4,
+      "price_per_real_w": 1.93,
+      "efficiency_pct": 22.4,
+      "category_power": "100 W+",
+      "outputs": "MC4, XT60/DC adaptéry, USB-C, USB-A",
+      "note": "Prijateľná váha 3,2 kg, krytie IP65 a kompaktný rozmer po zložení.",
+      "reviews": [
+        {
+          "title": "DaranEner 100W Solar Panel for NEO300 Review",
+          "url": "https://inverterreview.com/daranener-100w-solar-panel-review/",
+          "snippet": "Sep 2, 2025 · We look at the DaranEner 100W Solar Panel for NEO300: lightweight build, USB & DC outputs, and the complaints: price could be a concern."
+        },
+        {
+          "title": "DaranEner SP100 100W Solar Panel Instruction ManualDaranEner 100 watt Solar Panel for NEO300 Review - Pros ...DaranEner SP100 100W Portable Solar Panel Instruction ManualDaranEner 100 watt Solar Panel for NEO300 Review - Pros ...XTAR SP100 Portable Solar Panel Reviewed & TestedDaranEner 100 watt Foldable Solar Panel Review - Pros & Cons ...",
+          "url": "https://manuals.plus/asin/B0BQRH8T5G",
+          "snippet": "Comprehensive instruction manual for the DaranEner SP100 100W Solar Panel, covering setup, operation, maintenance, troubleshooting, and specifications for efficient portable power. May 7, 2026 · This solar panel works wi"
+        },
+        {
+          "title": "DaranEner 100 watt Solar Panel for NEO300 Review - Pros ...",
+          "url": "https://inverterreview.com/daranener-100-watt-solar-panel-for-neo300-review-pros-cons-daranener-sp100-2/",
+          "snippet": "May 7, 2026 · This solar panel works with the DaranEner NEO300 solar generator. It can also charge other devices using its USB and DC ports. Notice how easy it is to set up. Just unfold it, and the sun does the rest. Thi"
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "[Review] DaranEner Neo300 + 100W Solar Panel Portable Battery Charger",
+          "url": "https://www.youtube.com/watch?v=8UiS7YocOhU",
+          "channel": "GearChase (GearChase.com)"
+        },
+        {
+          "title": "MacBook + iPhone Killed This $69 Power Station in Real Time",
+          "url": "https://www.youtube.com/watch?v=LQ_VRFtLCFM",
+          "channel": "TORR3NT's Tech"
+        },
+        {
+          "title": "Which is better, which one lasts longer? DaranEner",
+          "url": "https://www.youtube.com/watch?v=8yrn4gn0LCA",
+          "channel": "We Review For You"
+        }
+      ]
+    },
+    {
+      "id": "rockpals-sp002-60w",
+      "brand": "Rockpals",
+      "model": "Rockpals SP002 60W",
+      "rated_power_w": 60,
+      "real_power_w": 42,
+      "weight_kg": 2.49,
+      "price_eur": 109,
+      "power_to_weight_rated": 24.1,
+      "power_to_weight_real": 16.9,
+      "price_per_real_w": 2.6,
+      "efficiency_pct": 22.0,
+      "category_power": "60 W",
+      "outputs": "DC5521 + adaptéry, USB-C PD, USB-A QC3.0",
+      "note": "Overený turistický/kempingový model s plynulou reguláciou a stojanmi.",
+      "reviews": [
+        {
+          "title": "testing rockpals 60w foldable solar panels : r/SolarDIY - Reddit",
+          "url": "https://www.reddit.com/r/SolarDIY/comments/y0cxrw/testing_rockpals_60w_foldable_solar_panels/",
+          "snippet": "Are you building a solar system for your house? Shed? RV? This subreddit is for you! Discuss your…"
+        },
+        {
+          "title": "testing rockpals 60w portable solar panels : r/solarpanels",
+          "url": "https://www.reddit.com/r/solarpanels/comments/y0d9gn/testing_rockpals_60w_portable_solar_panels/",
+          "snippet": "3.9K subscribers in the solarpanels community. All things solar panel. Latest news, prices, talk, DIY."
+        },
+        {
+          "title": "ROCKPALS SP002 Foldable 60W Solar Panel Charger2024 Review ROCKPALS SP002 Foldable 60W Solar Panel Charger ...Amazon.com : ROCKPALS Foldable 60W Solar Panel and 350W ...",
+          "url": "https://bestviewsreviews.com/solar-battery-chargers-charging-kits/rockpals-sp002-foldable-60w-solar-panel-charger-for-jackery-explorer-flashfish-marbero-baldr-paxcess-portable-power-station-generator-and-usb-devices-qc30-usb-ports-visit-the-rockpals-store/",
+          "snippet": "We analyzed a total of 244 reviews for this product out of which, 20 reviews were received in the last 6 months. The analysis indicates that around 100% reviews were positive while around 0% of reviews had negative senti"
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "2025 Review ROCKPALS SP002 Foldable 60W Solar Panel Charger - Powerful, portable, and convienent!",
+          "url": "https://www.youtube.com/watch?v=4dAMeB4ofzM",
+          "channel": "Generators & Portable Power"
+        },
+        {
+          "title": "Review: ROCKPALS SP002 Foldable 60W Solar Panel Ch",
+          "url": "https://www.youtube.com/watch?v=RNNAM3Pd5sM",
+          "channel": "NTGreen Products"
+        },
+        {
+          "title": "Special Discount on ROCKPALS SP002 Foldable 60W Solar Panel Charger for SuaokiJackery Explorer",
+          "url": "https://www.youtube.com/watch?v=aRLoU5-Ai1w",
+          "channel": "najie cadir"
+        }
+      ]
+    },
+    {
+      "id": "rockpals-sp003-100w",
+      "brand": "Rockpals",
+      "model": "Rockpals SP003 100W",
+      "rated_power_w": 100,
+      "real_power_w": 70,
+      "weight_kg": 4.9,
+      "price_eur": 189,
+      "power_to_weight_rated": 20.4,
+      "power_to_weight_real": 14.3,
+      "price_per_real_w": 2.7,
+      "efficiency_pct": 22.0,
+      "category_power": "100 W+",
+      "outputs": "MC4, DC5525, USB-C, USB-A",
+      "note": "Odolnejšia a ťažšia konštrukcia pre kemp, dobrý reálny výkon na slnku.",
+      "reviews": [
+        {
+          "title": "ROCKPALS SP003 100W Portable Solar Panel Review",
+          "url": "https://outdoorpowergenerators.com/rockpals-sp003-100w-portable-solar-panel-review/",
+          "snippet": "Aug 10, 2025 · The ROCKPALS SP003 100W Portable Solar Panel is a well-rounded choice for those eager to maintain a green, efficient lifestyle while adventuring outdoors. Its high conversion rates, smart charging technolo"
+        },
+        {
+          "title": "Rockpals 100W Foldable Solar Panel Review - New Day Practical ...",
+          "url": "https://nstaronline.com/rockpals-100w-foldable-solar-panel-review/",
+          "snippet": "The Rockpals 100W SP003 Foldable Solar Panel breaks the mold. Read our in-depth review to find out how it could revolutionize your solar setup."
+        },
+        {
+          "title": "Tested the Rockpals 100 watt folding solar panel > General ...",
+          "url": "https://www.ar15.com/forums/General/Tested-the-Rockpals-100-watt-folding-solar-panel/5-2552957/",
+          "snippet": "May 15, 2022 · My cheap Newpowa 100W panels typically do 70-75W. Your 60W is typical for those 100W RockPal folding panels (I own 4 of them). It will also be affected by their temperature, so be sure to suspend them such"
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "ROCKPALS SP003 100W Foldable Solar Panel - Any Good?",
+          "url": "https://www.youtube.com/watch?v=ZMxwyNZftWA",
+          "channel": "Vapor Trail Channel"
+        },
+        {
+          "title": "Rockpals 100W Foldable Solar Panel Review",
+          "url": "https://www.youtube.com/watch?v=rnXXrx3Bn60",
+          "channel": "9to5Toys"
+        },
+        {
+          "title": "Three Years Later! Rockpals 100w Portable Solar Panel Long Tern Review",
+          "url": "https://www.youtube.com/watch?v=N8jj-bdhsfA",
+          "channel": "The Hippie Geeks"
+        }
+      ]
+    },
+    {
+      "id": "vtoman-vs110",
+      "brand": "Vtoman",
+      "model": "Vtoman VS110",
+      "rated_power_w": 110,
+      "real_power_w": 80,
+      "weight_kg": 5.2,
+      "price_eur": 149,
+      "power_to_weight_rated": 21.2,
+      "power_to_weight_real": 15.4,
+      "price_per_real_w": 1.86,
+      "efficiency_pct": 23.0,
+      "category_power": "100 W+",
+      "outputs": "MC4 + 3-v-1 kábel (XT60/Anderson/DC)",
+      "note": "Výborná cena na 110 W, IP67, no hmotnosť je vhodnejšia do základného tábora.",
+      "reviews": [
+        {
+          "title": "VTOMAN VS110 110W Portable Solar Panel Review",
+          "url": "https://power.hometechcorner.com/articles/vtoman-vs110-110w-portable-solar-panel-review",
+          "snippet": "Nov 25, 2026 · In the real world, factors like cloud cover, panel temperature, and sun angle mean you'll typically see 70W to 85W. This is completely normal and expected for portable solar panels, not a sign of a faulty "
+        },
+        {
+          "title": "VTOMAN VS110 Portable Solar Panel Review - Cubed3",
+          "url": "https://www.cubed3.com/tech/reviews/accessories/vtoman-vs110-portable-solar-panel",
+          "snippet": "Nov 10, 2026 · While weather conditions, panel positioning, seasonal changes, and cloud cover all influence real-world results, the underlying technology places the panel comfortably within expectations for modern portab"
+        },
+        {
+          "title": "VTOMAN VS110 110W Portable Solar Panel | Charged Reviews",
+          "url": "https://chargedreviews.com/panels/vtoman-vs110",
+          "snippet": "Each input is scored against the best documented value for a solar panel, and weight per watt against the best in the panel’s own format. A documented value always earns points; an undisclosed one earns 0 and is listed a"
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "VTOMAN VS40 Portable Power Station + Solar Panel Review | Real World Test",
+          "url": "https://www.youtube.com/watch?v=d4DnGRl_7-o",
+          "channel": "Drive Stick Shift"
+        },
+        {
+          "title": "VTOMAN Jump 600x + VS110 Solar Panel: Real‑World Off‑Grid Power",
+          "url": "https://www.youtube.com/watch?v=gstT1K83Z_4",
+          "channel": "DestinationOpenRoad"
+        },
+        {
+          "title": "VTOMAN JUMP 600X POWER STATION AND VS110 SOLAR PANEL REVIEW -- LGH",
+          "url": "https://www.youtube.com/watch?v=Vc-_6g81a5I",
+          "channel": "Last Game Hunter"
+        }
+      ]
+    },
+    {
+      "id": "oupes-100w-foldable",
+      "brand": "Oupes",
+      "model": "Oupes 100W Foldable",
+      "rated_power_w": 100,
+      "real_power_w": 72,
+      "weight_kg": 5.7,
+      "price_eur": 159,
+      "power_to_weight_rated": 17.5,
+      "power_to_weight_real": 12.6,
+      "price_per_real_w": 2.21,
+      "efficiency_pct": 23.0,
+      "category_power": "100 W+",
+      "outputs": "MC4 / Anderson, IP65",
+      "note": "Odolný rám pre kemping a karavan, na dlhé túry s batohom už dosť ťažký.",
+      "reviews": [
+        {
+          "title": "OUPES Solar Panel 100W Portable Power Panel review",
+          "url": "https://powerstationinfo.com/oupes-solar-panel-100w-portable-power-panel-review/",
+          "snippet": "We should not expect a full 100W output every moment—no solar panel delivers its nameplate rating constantly—but higher efficiency means we get closer to that target more often."
+        },
+        {
+          "title": "OUPES 100W Portable Solar Panel Review: Cables Included",
+          "url": "https://powerpicked.com/guides/oupes-100w-portable-solar-panel-review/",
+          "snippet": "Nov 27, 2026 · This review is built only from OUPES’s published figures for the panel as of November 2026, with the same figures for two other 100 W panels beside them. We have not used the panel, so the strengths and li"
+        },
+        {
+          "title": "OUPES 100W Foldable Portable Solar Panel Review",
+          "url": "https://stuffvsthings.com/p/oupes-100w-foldable-portable-solar-panel/",
+          "snippet": "The OUPES 100W Portable Solar Panel (manual version OPS-PV-100W-V1.0, store SKU OPS-PV-100) is a folding panel of monocrystalline cells laminated in ETFE, with fold-out brackets and a detachable sundial indicator for aim"
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "100w Portable Solar Panels for Camping Tested! (Jackery vs AllPowers vs VDL vs BioLite vs Oupes)",
+          "url": "https://www.youtube.com/watch?v=fSx1VRFHL8g",
+          "channel": "Urban Survivor"
+        },
+        {
+          "title": "AllPowers 100w Solar Panel Review Folding Portable",
+          "url": "https://www.youtube.com/watch?v=x4rhkBI_skc",
+          "channel": "Tech Made Easy"
+        },
+        {
+          "title": "Portable Solar Panels - Test & Review",
+          "url": "https://www.youtube.com/watch?v=sWdTITkHi8E",
+          "channel": "Need Want Buy"
+        }
+      ]
+    },
+    {
+      "id": "elecaenta-lsfc-60",
+      "brand": "Elecaenta",
+      "model": "Elecaenta LSFC-60",
+      "rated_power_w": 60,
+      "real_power_w": 44,
+      "weight_kg": 1.9,
+      "price_eur": 89,
+      "power_to_weight_rated": 31.6,
+      "power_to_weight_real": 23.2,
+      "price_per_real_w": 2.02,
+      "efficiency_pct": 23.5,
+      "category_power": "60 W",
+      "outputs": "USB-C PD 45 W, USB-A QC3.0, DC5521 + adaptéry",
+      "note": "ETFE povrch, ľahký skladací dizajn a veľmi obľúbený medzi turistami.",
+      "reviews": [
+        {
+          "title": "Elecaenta 120W Portable & Foldable Solar Panel Test & Review",
+          "url": "https://thecampingnerd.com/elecaenta-120w-solar-panel-review/",
+          "snippet": "May 4, 2026 · Looking for a portable solar panel for your power station/solar generator? Check out my review of the Elecaenta 120W which is compatible with a lot of them."
+        },
+        {
+          "title": "LSFC 60W Portable Solar Panel - ELECAENTA",
+          "url": "https://elecaenta.com/products/lsfc-60w-portable-solar-panel",
+          "snippet": "The well made ETFE coating on the surface is highly waterproof, flame retardant, dustproof and self-cleaning, making this solar charger virtually indestructible and extremely durable."
+        },
+        {
+          "title": "ELECAENTA 60W Portable Solar Panel for Power Station Review ...",
+          "url": "https://power.eliteaifinds.com/blog/elecaenta-60w-portable-solar-panel-for-power-station-review-is-it-worth-it-in-2026-202608",
+          "snippet": "Aug 17, 2026 · If you’re on the hunt for a portable solar solution, the ELECAENTA 60W Portable Solar Panel could be worth your attention. We put it through its paces, assessing efficiency, usability, and value for the pr"
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "Best Portable Solar Panel? ELECAENTA 60W Hands-On",
+          "url": "https://www.youtube.com/watch?v=8yDvUyyqfi4",
+          "channel": "Top 5 Reviews"
+        },
+        {
+          "title": "Elecaenta 120w 2025 version problems",
+          "url": "https://www.youtube.com/watch?v=5lGZubx4d2g",
+          "channel": "Chris Sinclair"
+        },
+        {
+          "title": "ELECAENTA LSFC-60 01Unboxing(開封の儀)と動作チェック",
+          "url": "https://www.youtube.com/watch?v=gsNL39BHDrE",
+          "channel": "Fish Sleeping"
+        }
+      ]
+    },
+    {
+      "id": "elecaenta-lsfc-120",
+      "brand": "Elecaenta",
+      "model": "Elecaenta LSFC-120",
+      "rated_power_w": 120,
+      "real_power_w": 87,
+      "weight_kg": 4.2,
+      "price_eur": 165,
+      "power_to_weight_rated": 28.6,
+      "power_to_weight_real": 20.7,
+      "price_per_real_w": 1.9,
+      "efficiency_pct": 24.0,
+      "category_power": "100 W+",
+      "outputs": "USB-C PD 45 W, USB-A QC3.0, DC + adaptéry",
+      "note": "Vysoká rezerva pre istých 60+ W aj pri mierne oblačnom dni.",
+      "reviews": [
+        {
+          "title": "Elecaenta 120W Portable & Foldable Solar Panel Test & Review",
+          "url": "https://thecampingnerd.com/elecaenta-120w-solar-panel-review/",
+          "snippet": "May 4, 2026 · Looking for a portable solar panel for your power station/solar generator? Check out my review of the Elecaenta 120W which is compatible with a lot of them."
+        },
+        {
+          "title": "ELECAENTA 120W Foldable Solar Panel Review (Real-World ...Elecaenta 120 Watt Folding Solar Panel - Excellent BUDGET ...Complete REVIEW & TEST - Elecaenta 120W Solar PanelElecaenta 120w Foldable Solar Panel Review - PROTON POWERLSFC 120W Portable Solar Panel - ELECAENTAELECAENTA 120W Portable Solar Panel Review - Solar Power ...",
+          "url": "https://bestgeneratorsolar.com/review/elecaenta-120w-solar-panel-review/",
+          "snippet": "This review focuses on how the ELECAENTA 120W Foldable Solar Panel performs in real-world use rather than relying only on published specs. Charging speed, output limits, portability, and day-to-day usability are central "
+        },
+        {
+          "title": "Elecaenta 120w Foldable Solar Panel Review - PROTON POWER",
+          "url": "https://proton-engineering.eu/elecaenta-120w-foldable-solar-panel-review/",
+          "snippet": "Solar panels are the fundamental components to generate electrical energy in a photovoltaic solar system. Solar power is a renewable energy that can be stored in batteries or supplied directly to the electrical grid."
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "Elecaenta 120w 2025 version problems",
+          "url": "https://www.youtube.com/watch?v=5lGZubx4d2g",
+          "channel": "Chris Sinclair"
+        },
+        {
+          "title": "Unboxing ELECAENTA 120W Solar Panel for Power Station 充電寶專用太陽能板開箱體驗",
+          "url": "https://www.youtube.com/watch?v=vvI2GPdfbso",
+          "channel": "LovelyBeing 尽善尽美"
+        },
+        {
+          "title": "Elecaenta 120 Watt Folding Solar Panel - Excellent BUDGET Option - Full Testing and Review Video",
+          "url": "https://www.youtube.com/watch?v=BGl_O-vB4LQ",
+          "channel": "Jasonoid - Solar Power, Batteries, and More!"
+        }
+      ]
+    },
+    {
+      "id": "fossibot-sp100-pro-bifacial",
+      "brand": "Fossibot",
+      "model": "Fossibot SP100 Pro Bifacial",
+      "rated_power_w": 100,
+      "real_power_w": 76,
+      "weight_kg": 3.1,
+      "price_eur": 149,
+      "power_to_weight_rated": 32.3,
+      "power_to_weight_real": 24.5,
+      "price_per_real_w": 1.96,
+      "efficiency_pct": 23.4,
+      "category_power": "100 W+",
+      "outputs": "MC4 + XT60/DC adaptéry",
+      "note": "Bifaciálny 100 W panel so stojanmi a veľmi dobrou cenou v EÚ.",
+      "reviews": [
+        {
+          "title": "Why Your Solar Panel’s Real-World Output Is Lower Than Its ...",
+          "url": "https://eu.fossibot.com/blogs/news/why-your-solar-panel-s-real-world-output-is-lower-than-its-rated-power-a-complete-guide",
+          "snippet": "Jul 1, 2026 · Recently, a few customers who bought our high-wattage FOSSiBOT portable solar panels told us that in actual use, the measured power output was noticeably lower than the number on the label."
+        },
+        {
+          "title": "FOSSiBOT Portable Power Stations Review 2026: Is This the ...",
+          "url": "https://producthunter.co/fossibot-review/",
+          "snippet": "Apr 17, 2026 · But does the hardware live up to the marketing? This review covers every major model — from the compact F1200 to the flagship F7200 — examining real specs, verified pricing, use cases, and how FOSSiBOT sta"
+        },
+        {
+          "title": "FOSSiBOT SP100 Pro Bifacial Portable Solar Panel (100W)",
+          "url": "https://eu.fossibot.com/products/fossibot-sp100-pro",
+          "snippet": "25% Conversion Efficiency: Engineered with advanced solar cells that minimise energy loss while performing in high temperatures — delivering more power, faster, even in demanding conditions."
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "Fossibot FDC300 - Charging via FOSSiBOT SP100 Pro 100W solar panel",
+          "url": "https://www.youtube.com/watch?v=jEjF3DedZUE",
+          "channel": "DeviceSpecifications"
+        },
+        {
+          "title": "Finding the BEST 400 Watt Portable Solar Panel! - SIX Different Brands TESTED! Surprising Results!",
+          "url": "https://www.youtube.com/watch?v=Y2uhKnHIUl4",
+          "channel": "Jasonoid - Solar Power, Batteries, and More!"
+        },
+        {
+          "title": "Start Buying THESE Solar Panels",
+          "url": "https://www.youtube.com/watch?v=XJRwv740e8Q",
+          "channel": "The Solar Lab Plus and The Solar Lab"
+        }
+      ]
+    },
+    {
+      "id": "dokio-ffsp-110m",
+      "brand": "Dokio",
+      "model": "Dokio FFSP-110M",
+      "rated_power_w": 110,
+      "real_power_w": 72,
+      "weight_kg": 2.5,
+      "price_eur": 79,
+      "power_to_weight_rated": 44.0,
+      "power_to_weight_real": 28.8,
+      "price_per_real_w": 1.1,
+      "efficiency_pct": 21.0,
+      "category_power": "100 W+",
+      "outputs": "SAE + PWM regulátor (12 V / USB)",
+      "note": "Nízka hmotnosť (2,5 kg) a extrémne nízka cena. Jednoduchšie látkové spracovanie.",
+      "reviews": [
+        {
+          "title": "DOKIO 100W Solar Panel Kit Review: 110W Label & Setup",
+          "url": "https://solarpowerpicks.com/solar-panels/reviews/dokio-100w-solar-panel-kit/",
+          "snippet": "DOKIO FFSP110M review: the 100W/110W naming conflict, genuine small-panel owner results, PWM setup, cable checks and lightweight-folding trade-offs."
+        },
+        {
+          "title": "Dokio 110W 18V Portable Solar Panel Kit Review: Direct 12V",
+          "url": "https://wattmojo.com/dokio-110w-18v-portable-solar-panel-kit/",
+          "snippet": "Nov 19, 2026 · The dokio 110w 18v portable solar panel kit is not a panel looking for accessories: it is a complete direct-charging kit, a folding 110W panel sold in one box with a detachable 10A PWM charge controller, t"
+        },
+        {
+          "title": "DOKIO FFSP-110M im Test: Wie gut sind die 100 W?",
+          "url": "https://www.gartenwerkzeugtest.de/mobile-solarpanels/dokio-faltbares-solarpanel-ffsp-110m-100w",
+          "snippet": "Wie viel Leistung liefert das faltbare DOKIO Solarpanel wirklich? Test, Erfahrungen, Anschlüsse sowie Vor- und Nachteile für Camping und Wohnmobil."
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "Best Budget Foldable Rigid Solar Panel? DOKIO 200W REVIEW & Real-World Test!",
+          "url": "https://www.youtube.com/watch?v=lOkWlkLuOHA",
+          "channel": "There's A Trick For That"
+        },
+        {
+          "title": "Amazon Solar Panel Review n Test (Anker, Renogy & Dokio)",
+          "url": "https://www.youtube.com/watch?v=6eMvgps5_bI",
+          "channel": "Mower Mike"
+        },
+        {
+          "title": "amazon-dokio Dokio folding solar panel connection（Solar panel - mobile phone）",
+          "url": "https://www.youtube.com/watch?v=5Dw2XyjygMo",
+          "channel": "alex cc"
+        }
+      ]
+    },
+    {
+      "id": "biolite-solarpanel-100",
+      "brand": "BioLite",
+      "model": "BioLite SolarPanel 100",
+      "rated_power_w": 100,
+      "real_power_w": 74,
+      "weight_kg": 4.3,
+      "price_eur": 315,
+      "power_to_weight_rated": 23.3,
+      "power_to_weight_real": 17.2,
+      "price_per_real_w": 4.26,
+      "efficiency_pct": 23.0,
+      "category_power": "100 W+",
+      "outputs": "USB-C PD 45 W, USB-A, HPP (High Power Pole)",
+      "note": "Premyslený outdoor dizajn so slnečnými hodinami na nastavenie ideálneho uhla.",
+      "reviews": [
+        {
+          "title": "BioLite SolarPanel 100 Review 2026: Is the Sundial Worth the ...",
+          "url": "https://www.offgridbenchmark.com/solar-panels/reviews/biolite-solarpanel-100/",
+          "snippet": "It is a genuinely clever product. Skip it if budget is your primary concern or you are scaling beyond a single panel. At $300, you are halfway to a 200W panel from several competitors. The sundial is smart, but math is s"
+        },
+        {
+          "title": "BioLite SolarPanel 100 review (2026) — PreparedBritain",
+          "url": "https://www.preparedbritain.co.uk/kit/review/biolite-solarpanel-100",
+          "snippet": "A well-made 100W panel with a genuinely quick, foolproof setup and a useful 45W USB-C output for charging devices directly. It is premium-priced and fairly heavy for the job, so it only earns its keep if you are pairing "
+        },
+        {
+          "title": "BioLite SolarPanel 100 Review: Camping and RV Power",
+          "url": "https://www.todaystechbytes.com/biolite-solarpanel-100-review/",
+          "snippet": "Sep 4, 2026 · Weigh it against the Jackery SolarSaga 100W portable solar panel and the Anker Solix PS100 solar panel if ecosystem compatibility points elsewhere. For car campers, van dwellers, and RV owners who want a pa"
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "Biolite solar panel 10+ awesome piece of kit",
+          "url": "https://www.youtube.com/watch?v=BFbCmrCzcAI",
+          "channel": "Sharp Ends"
+        },
+        {
+          "title": "Biolite SolarPanel 100W Review with Charging Test ☀️",
+          "url": "https://www.youtube.com/watch?v=CPX7Ecx-DB4",
+          "channel": "Urban Survivor"
+        },
+        {
+          "title": "(REVIEW & TEST) BioLite BaseCharge 600 & SolarPanel 100",
+          "url": "https://www.youtube.com/watch?v=FlmNVQuhKpY",
+          "channel": "Pure Power Solar with Max"
+        }
+      ]
+    },
+    {
+      "id": "soshine-60w-portable",
+      "brand": "Soshine",
+      "model": "Soshine 60W Portable",
+      "rated_power_w": 60,
+      "real_power_w": 41,
+      "weight_kg": 1.8,
+      "price_eur": 89,
+      "power_to_weight_rated": 33.3,
+      "power_to_weight_real": 22.8,
+      "price_per_real_w": 2.17,
+      "efficiency_pct": 22.0,
+      "category_power": "60 W",
+      "outputs": "DC5521, USB-C, USB-A",
+      "note": "Ľahký rozpočtový panel s hmotnosťou pod 2 kg pre minimalistov.",
+      "reviews": [
+        {
+          "title": "Best Portable Solar Panels of 2026 (Field-Tested)The Best Portable Solar Panels, According to Popular Mechanics60W Portable Solar Panel Charger (Foldable) ReviewSoshine USB Solar Panel: Real-World Performance for Outdoor ...Is a 60W Solar Panel for Car Battery Really Worth It? My Real ...Best Portable Solar Chargers | Tested & Ranked - GearLabBest Portable Solar Panels of 2026, Tested and Reviewed ...",
+          "url": "https://www.treelinereview.com/gearreviews/best-portable-solar-panels",
+          "snippet": "Apr 13, 2026 · I measured actual power output in milliamp-hours using a digital USB tester, tested device compatibility across GPS units, headlamps, Bluetooth headphones, and bike lights, evaluated portability and setup "
+        },
+        {
+          "title": "The Best Portable Solar Panels, According to Popular Mechanics",
+          "url": "https://www.popularmechanics.com/technology/gear/g64945229/best-portable-solar-panels/",
+          "snippet": "Nov 6, 2026 · We tested portable solar panels from Bluetti, Jackery, EcoFlow, and more to find the best for camping, RVs, and home backup with a power station."
+        },
+        {
+          "title": "60W Portable Solar Panel Charger (Foldable) Review",
+          "url": "https://thebest-generators.com/w-portable-solar-panel-charger-foldable-review",
+          "snippet": "Not quite 60W in real conditions—discover what this foldable charger actually delivers and whether it’s worth your outdoor kit."
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "TOP 5 Best Solar Panels for Bike Touring 2026  | Lightweight Power for Your Cycling Adventure",
+          "url": "https://www.youtube.com/watch?v=b6Af45biIEE",
+          "channel": "Parcel Pick"
+        },
+        {
+          "title": "Finally a Backpacking Solar Panel That Actually Works! - Light & Efficient Panel Tested in Full Sun!",
+          "url": "https://www.youtube.com/watch?v=LUuevxCDhdo",
+          "channel": "Northern Dirtbag"
+        },
+        {
+          "title": "Mini Solar Panel with an AWESOME Innovation [Ecosonique 20w]",
+          "url": "https://www.youtube.com/watch?v=ONG_dmgfDMg",
+          "channel": "SoGenFan"
+        }
+      ]
+    },
+    {
+      "id": "poweroak-voltero-s120",
+      "brand": "PowerOak / Voltero",
+      "model": "PowerOak / Voltero S120",
+      "rated_power_w": 120,
+      "real_power_w": 86,
+      "weight_kg": 4.2,
+      "price_eur": 179,
+      "power_to_weight_rated": 28.6,
+      "power_to_weight_real": 20.5,
+      "price_per_real_w": 2.08,
+      "efficiency_pct": 23.0,
+      "category_power": "100 W+",
+      "outputs": "MC4 (súčasťou predlžovacie káble)",
+      "note": "Kvalitný európsky rebrand ETFE panelov so stabilným výkonom v teréne.",
+      "reviews": [
+        {
+          "title": "Voltero S120 120W 18V solar panel with SunPower cellsSolar Panel Efficiency: Ratings vs. Real-World OutputVoltero S120 | 120 W Portable Solar Panel - poweroak.euExpected output from Solar Panels … theory vs practice:Voltero S120 120w Foldable Solar Panel: The Ultimate Portable ...",
+          "url": "https://poweroak.eu/solar-panels/voltero-s120-120w-18v-solar-panel-with-sunpower-cells",
+          "snippet": "With an excellent 95% transparency, this Voltero S120-watt solar panel outperforms all other polycrystalline or monocrystalline solar panels in low light conditions. It comes with four fixed stands that ensure direct sun"
+        },
+        {
+          "title": "Solar Panel Efficiency: Ratings vs. Real-World Output",
+          "url": "https://portablevolt.com/articles/solar-panel-efficiency.html",
+          "snippet": "May 13, 2026 · Decode solar panel efficiency ratings and discover how they translate to real-world power, along with the six key factors that influence actual output."
+        },
+        {
+          "title": "Voltero S120 | 120 W Portable Solar Panel - poweroak.eu",
+          "url": "https://poweroak.eu/en/portable-solar-panels/voltero-s120-foldable-solar-panel-120w-18v",
+          "snippet": "Movable solar generation for camping, motorhome and other locations without fixed grid connection. The Voltero S120 converts sunlight into electrical energy. The rated power is 120 W. The foldable design allows you to ex"
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "Autark das E-Bike aufladen, mein Plan funktioniert. WERBEVIDEO",
+          "url": "https://www.youtube.com/watch?v=j_mRIQR-uZM",
+          "channel": "Seppi macht sich Frei !!!"
+        }
+      ]
+    }
+  ]
+}
