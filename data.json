@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T22:25:30",
-  "count": 44,
+  "generated_at": "2026-12-19T23:22:01",
+  "count": 48,
   "currency": "EUR",
   "note": "Reálny výkon v teréne je odhad pre letné slnko v strednej Európe (~68–76 % STC). Ceny a hmotnosti sú orientačné.",
   "panels": [
@@ -2237,6 +2237,194 @@
         }
       ],
       "product_url": "https://poweroak.eu/solar-panels/voltero-s120-120w-18v-solar-panel-with-sunpower-cells"
+    },
+    {
+      "id": "vevor-60w-foldable-n-type",
+      "brand": "VEVOR",
+      "model": "VEVOR 60W Foldable N-Type",
+      "rated_power_w": 60,
+      "real_power_w": 45,
+      "weight_kg": 1.83,
+      "price_eur": 60,
+      "power_to_weight_rated": 32.8,
+      "power_to_weight_real": 24.6,
+      "price_per_real_w": 1.33,
+      "efficiency_pct": 24.0,
+      "category_power": "60 W",
+      "outputs": "MC4, USB-C, USB-A QC3.0, DC",
+      "note": "Veľmi lacný a kompaktný 16BB N-Type skladací panel, IP65, ideálny na ľahké výlety.",
+      "product_url": "https://www.vevor.com/solar-panels-c_13594/vevor-60w-foldable-solar-panel-charger-16bb-n-type-monocrystalline-solar-panel-24-efficiency-lightweight-portable-with-mc4-output-type-c-usb-a-dc-ports-for-power-stations-camping-hiking-p_010985240169",
+      "reviews": [
+        {
+          "title": "Vevor Official Site - Vevor Official Website Online - Vevor",
+          "url": "https://www.bing.com/aclick?ld=e82k7GC4dLSV26XYGSgVDUmTVUCUyCTVfsU7lU5QkYroEXBcHyAJVgmduSWHl0OX6iD6lFO_6RjTd67YSDsTkuD1osngvEeqDdJVsKfc8Ga0_z1y9Wvy2w1vBW_fIQ4i6qLCai7wNGFcYegLJB4OgwthV1JNwiyv50DqsXPCI4os7IqcZWQ_qV6_k17QdGlkVpgQaz6w&u=aHR0cHMlM2ElMmYlMmZldXIudmV2b3IuY29tJTJmJTNmdXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2lkJTNkNDIyNzYwMjQ1JTI2dXRtX2NhbXBhaWduJTNkTkMtQUQtQWxsLVNLLURvbWFpbi0lZTglYWYlOGQlZTclYmIlODQtZUNQQy0yMDIxMTIxNi0yNDEwMzFiJTI1MkIxMC0xMTExYiUyNTJCLTI1MDMxMSVlNSU4YSVhMCVlOCVhZiU4ZCVlZiViYyU4YyVlNiU5NCViOSVlNSU4YyViOSVlOSU4NSU4ZCUyNm1zY2xraWQlM2Q1NjY5ZTA5ZTllNzcxOGMwZTVlZThiYjk5ZDY3MTJkMyUyNnV0bV90ZXJtJTNkdmV2b3IlMjZ1dG1fY29udGVudCUzZCVlNSViOSViZiVlNSU5MSU4YSVlNyViYiU4NCUyNTIwMQ&rlid=5669e09e9e7718c0e5ee8bb99d6712d3",
+          "snippet": "Vevor Offer The Best Selection Of Equipment & Tools At The Lowest Price. Shop Now. Various Kinds Of Equipment & Tools With High Quality, Fast Shipping & Global Warehouse. 12-months Warranty · Fast & Reliable Shipping · M"
+        },
+        {
+          "title": "Reviews for VEVOR 60W Foldable Solar Panel Charger, 16BB N ...",
+          "url": "https://www.vevor.com/reviews/vevor-60w-foldable-solar-panel-charger-16bb-n-type-monocrystalline-solar-panel-24-efficiency-lightweight-portable-with-mc4-output-type-c-usb-a-dc-ports-for-power-stations-camping-hiking-p_010985240169.html",
+          "snippet": "Read honest reviews of VEVOR 60W Foldable Solar Panel Charger, 16BB N-Type Monocrystalline Solar Panel 24% Efficiency, Lightweight Portable with MC4 Output, Type-C, USB-A & DC Ports for Power Stations Camping Hiking from"
+        },
+        {
+          "title": "10 Best Foldable Solar Panels (December 2026) Real Reviews",
+          "url": "https://www.ofzenandcomputing.com/best-foldable-solar-panels/",
+          "snippet": "Sep 22, 2026 · Discover the best foldable solar panels in 2026. We tested 10 portable models for efficiency, weight, and real-world output to help you choose."
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "VEVOR 60W Foldable Solar Panel Charger 16BB N Type Monocrystalline Solar Panel 24%",
+          "url": "https://www.youtube.com/watch?v=Ph3aChAtHPI",
+          "channel": "Very Important Product Review (VIP Review)"
+        },
+        {
+          "title": "Amazon LOW COST & Good Quality Compact 18V 60W Folding USB Solar Panel",
+          "url": "https://www.youtube.com/watch?v=q7Ubrv8DxBU",
+          "channel": "electronicsNmore"
+        },
+        {
+          "title": "VEVOR Portable Monocrystalline ETFE 4 Panel Solar Charger",
+          "url": "https://www.youtube.com/watch?v=Rd_SDvRm_10",
+          "channel": "Randy Reviews"
+        }
+      ]
+    },
+    {
+      "id": "vevor-100w-flexible-solar-panel",
+      "brand": "VEVOR",
+      "model": "VEVOR 100W Flexible Solar Panel",
+      "rated_power_w": 100,
+      "real_power_w": 73,
+      "weight_kg": 1.55,
+      "price_eur": 67,
+      "power_to_weight_rated": 64.5,
+      "power_to_weight_real": 47.1,
+      "price_per_real_w": 0.92,
+      "efficiency_pct": 23.0,
+      "category_power": "100 W+",
+      "outputs": "MC4 (bez USB regulátora)",
+      "note": "Extrémne ľahký ohybný panel (nie je skladací do tašky), super pomer cena/výkon/hmotnosť.",
+      "product_url": "https://www.vevor.com/solar-panels-c_13594/vevor-flexible-solar-panel-100w-semi-flexible-bendable-monocrystalline-solar-panel-23-efficiency-mono-off-grid-charger-with-mc4-output-ip67-waterproof-for-marine-rv-car-cabin-curved-surfaces-p_010944208890",
+      "reviews": [],
+      "youtube_reviews": [
+        {
+          "title": "How Much Energy Does a 100 Watt Solar Panel Produce?",
+          "url": "https://www.youtube.com/watch?v=HAU5K6uH5Cw",
+          "channel": "Footprint Hero with Alex Beale"
+        },
+        {
+          "title": "Is This $65 Panel Worth It? VEVOR 100W High-Efficiency Test",
+          "url": "https://www.youtube.com/watch?v=fYzxjxAp-vo",
+          "channel": "Ashley ADHD Home-Friendly Tips"
+        },
+        {
+          "title": "100W Flexible Vs 100W Rigid Solar Panels | Don't Buy Until You Watch!",
+          "url": "https://www.youtube.com/watch?v=HLsz18oXEgo",
+          "channel": "Everyday Solar"
+        }
+      ]
+    },
+    {
+      "id": "vevor-100w-foldable-n-type-frame-kit",
+      "brand": "VEVOR",
+      "model": "VEVOR 100W Foldable N-Type (Frame Kit)",
+      "rated_power_w": 100,
+      "real_power_w": 74,
+      "weight_kg": 7.32,
+      "price_eur": 96,
+      "power_to_weight_rated": 13.7,
+      "power_to_weight_real": 10.1,
+      "price_per_real_w": 1.3,
+      "efficiency_pct": 24.0,
+      "category_power": "100 W+",
+      "outputs": "MC4, 30A PWM regulátor, USB-A, USB-C, DC",
+      "note": "Cenovo dostupný 16BB N-Type skladací kit s rámom a 30A regulátorom (IP67). Ťažší — skôr do kempu/auta.",
+      "product_url": "https://www.vevor.com/solar-panels-c_13594/vevor-100w-foldable-solar-panel-with-frame-16bb-n-type-portable-monocrystalline-solar-panel-charger-24-efficiency-ip67-waterproof-with-30a-pwm-controller-mc4-output-for-camping-hiking-rv-trips-p_010243667061",
+      "reviews": [
+        {
+          "title": "Reviews for VEVOR 100W Foldable Solar Panel, 24% High ...",
+          "url": "https://www.vevor.com/reviews/vevor-100w-foldable-solar-panel-24-high-efficiency-portable-monocrystalline-solar-panel-charger-with-mc4-output-usb-a-type-c-dc-ports-ip65-waterproof-for-power-stations-camping-hiking-trips-p_010483322298.html",
+          "snippet": "Our overall rating is not a simple average. We prioritize authentic, trustworthy reviews and filter out duplicates or invalid content before calculating the final score. This helps ensure the rating truly reflects real c"
+        },
+        {
+          "title": "Reviews for VEVOR 100W Bifacial Solar Panel, 16BB N-Type ...",
+          "url": "https://www.vevor.com/reviews/vevor-100w-bifacial-solar-panel-16bb-n-type-foldable-monocrystalline-solar-panel-charger-24-efficiency-portable-with-mc4-output-usb-a-qc3-0-type-c-dc-ports-for-power-stations-camping-hiking-p_010538076379.html",
+          "snippet": "The highest solar power that I saw was displayed on my power station was 118W. The highest solar power that I saw was displayed on my iPhone was 113W. The test continued until the power station stopped charging at 100%. "
+        },
+        {
+          "title": "VEVOR 100W Foldable Solar Panel with Frame Review",
+          "url": "https://portablepowerbackup.com/vevor-100w-foldable-solar-panel-with-frame-review/",
+          "snippet": "Jun 19, 2026 · This solar charger is really for campers and hikers who need portable power without a heavy setup. It includes a 30A PWM controller and MC4 output, making hookup straightforward. The IP67 rating means it h"
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "Is This $65 Panel Worth It? VEVOR 100W High-Efficiency Test",
+          "url": "https://www.youtube.com/watch?v=fYzxjxAp-vo",
+          "channel": "Ashley ADHD Home-Friendly Tips"
+        },
+        {
+          "title": "VEVOR 100W Foldable Solar Panel with Frame 16BB N Type Portable Monocrystalline Solar",
+          "url": "https://www.youtube.com/watch?v=7mvV6AdSQZA",
+          "channel": "Very Important Product Review (VIP Review)"
+        },
+        {
+          "title": "How Much Energy Does a 100 Watt Solar Panel Produce?",
+          "url": "https://www.youtube.com/watch?v=HAU5K6uH5Cw",
+          "channel": "Footprint Hero with Alex Beale"
+        }
+      ]
+    },
+    {
+      "id": "vevor-120w-foldable-etfe",
+      "brand": "VEVOR",
+      "model": "VEVOR 120W Foldable ETFE",
+      "rated_power_w": 120,
+      "real_power_w": 86,
+      "weight_kg": 5.39,
+      "price_eur": 119,
+      "power_to_weight_rated": 22.3,
+      "power_to_weight_real": 16.0,
+      "price_per_real_w": 1.38,
+      "efficiency_pct": 23.0,
+      "category_power": "100 W+",
+      "outputs": "18 V DC, USB-C, 2× USB-A QC3.0",
+      "note": "Odolný ETFE panel s IP67 za výbornú cenu, hmotnosťou vhodnejší skôr do kempu.",
+      "product_url": "https://www.vevor.com/solar-panels-c_12515/vevor-portable-monocrystalline-solar-panel-120w-foldable-etfe-solar-charger-kit-p_010101258093",
+      "reviews": [
+        {
+          "title": "Vevor Official Website Online - Vevor Official Site",
+          "url": "https://www.bing.com/aclick?ld=e8xBikC47GRNi35-hZtZSEKjVUCUzO_zjEmusOOYWM2jKrlXwv2zBbrdxnYcDPflZaMeNGCfUn324ZWCRN4WvgW3h_KPxQvziKmQXLY5vsGIOXw4L4PPmI9AvZ3aINc7bNWEK3W0n3UYGWI4I17W1BWuvAgb2p6Nk-bQK4445gcrhyOuMwsMW-ur9XJaOKM6ARNdDVkg&u=aHR0cHMlM2ElMmYlMmZldXIudmV2b3IuY29tJTJmJTNmdXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2lkJTNkNDIyNzYwMjQ1JTI2dXRtX2NhbXBhaWduJTNkTkMtQUQtQWxsLVNLLURvbWFpbi0lZTglYWYlOGQlZTclYmIlODQtZUNQQy0yMDIxMTIxNi0yNDEwMzFiJTI1MkIxMC0xMTExYiUyNTJCLTI1MDMxMSVlNSU4YSVhMCVlOCVhZiU4ZCVlZiViYyU4YyVlNiU5NCViOSVlNSU4YyViOSVlOSU4NSU4ZCUyNm1zY2xraWQlM2QwOGUzZmQyZThlZWExMzZjYjJiMTk2MDk4ZDkyOGNhOSUyNnV0bV90ZXJtJTNkdmV2b3IlMjUyMHByb2R1Y3RzJTI2dXRtX2NvbnRlbnQlM2QlZTUlYjklYmYlZTUlOTElOGElZTclYmIlODQlMjUyMDE&rlid=08e3fd2e8eea136cb2b196098d928ca9",
+          "snippet": "Vevor Offer The Best Selection Of Equipment & Tools At The Lowest Price. Shop Now. Supplier Review, Arrival Inspection, After-sales Feedback Monitor, Strict Quality Control. Most popular coupons · 12-months Warranty · Fa"
+        },
+        {
+          "title": "Reviews for VEVOR Portable Monocrystalline Solar Panel ...",
+          "url": "https://www.vevor.com/reviews/vevor-portable-monocrystalline-solar-panel-120w-foldable-etfe-solar-charger-kit-p_010101258093.html",
+          "snippet": "I'm betting earlier in the day testing will yield higher output. They are built with an easy to carry method, with a strong handle, and I like the bag thats attached with the adapter in it. For those thinking they come w"
+        },
+        {
+          "title": "Watch the Real-World Quality Demonstration of VEVOR ...",
+          "url": "https://www.vevor.ca/videos/electrical/watch-the-real-world-quality-demonstration-of-vevor-monocrystalline-solar-panels-for-rv-v_7426205452865609798",
+          "snippet": "Watch the video to learn how well the VEVOR panels work under real-life situations, how changing the angle affects performance, how they even charge on cloudy days and why the construction quality of these panels provide"
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "Vevor 200W Portable Foldable Solar Panel - TEST -",
+          "url": "https://www.youtube.com/watch?v=PYO17vnzMLw",
+          "channel": "Krzysiek Raus"
+        },
+        {
+          "title": "VEVOR Solární panel 120W",
+          "url": "https://www.youtube.com/watch?v=_hwEe4-0kek",
+          "channel": "Marek OK2"
+        },
+        {
+          "title": "VEVOR 200W Monocrystalline Solar Panel 18V Mobile off-grid $380 vs $215",
+          "url": "https://www.youtube.com/watch?v=nQaA710Ahh8",
+          "channel": "Marko"
+        }
+      ]
     }
   ]
 }

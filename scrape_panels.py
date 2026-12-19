@@ -38,7 +38,7 @@ DATA_JSON_PATH = ROOT_DIR / "data.json"
 EXCEL_PATH = ROOT_DIR / "solarne_panely_prehlad.xlsx"
 CACHE_PATH = ROOT_DIR / ".scrape_cache.json"
 
-# 44 reálnych modelov ľahkých skladacích solárnych panelov (60 W – 120 W STC)
+# 48 reálnych modelov ľahkých skladacích solárnych panelov (60 W – 120 W STC)
 # Reálny výkon v teréne (real_power_w) je orientačný odhad pri dobrom letnom slnku
 # v strednej Európe (~68–76 % štítkovej STC hodnoty podľa typu článkov/povrchu).
 PANELS: list[dict[str, Any]] = [
@@ -526,6 +526,50 @@ PANELS: list[dict[str, Any]] = [
         "outputs": "MC4 (súčasťou predlžovacie káble)",
         "note": "Kvalitný európsky rebrand ETFE panelov so stabilným výkonom v teréne.",
     },
+    {
+        "brand": "VEVOR",
+        "model": "VEVOR 60W Foldable N-Type",
+        "rated_power_w": 60,
+        "real_power_w": 45,
+        "weight_kg": 1.83,
+        "price_eur": 60,
+        "efficiency_pct": 24.0,
+        "outputs": "MC4, USB-C, USB-A QC3.0, DC",
+        "note": "Veľmi lacný a kompaktný 16BB N-Type skladací panel, IP65, ideálny na ľahké výlety.",
+    },
+    {
+        "brand": "VEVOR",
+        "model": "VEVOR 100W Flexible Solar Panel",
+        "rated_power_w": 100,
+        "real_power_w": 73,
+        "weight_kg": 1.55,
+        "price_eur": 67,
+        "efficiency_pct": 23.0,
+        "outputs": "MC4 (bez USB regulátora)",
+        "note": "Extrémne ľahký ohybný panel (nie je skladací do tašky), super pomer cena/výkon/hmotnosť.",
+    },
+    {
+        "brand": "VEVOR",
+        "model": "VEVOR 100W Foldable N-Type (Frame Kit)",
+        "rated_power_w": 100,
+        "real_power_w": 74,
+        "weight_kg": 7.32,
+        "price_eur": 96,
+        "efficiency_pct": 24.0,
+        "outputs": "MC4, 30A PWM regulátor, USB-A, USB-C, DC",
+        "note": "Cenovo dostupný 16BB N-Type skladací kit s rámom a 30A regulátorom (IP67). Ťažší — skôr do kempu/auta.",
+    },
+    {
+        "brand": "VEVOR",
+        "model": "VEVOR 120W Foldable ETFE",
+        "rated_power_w": 120,
+        "real_power_w": 86,
+        "weight_kg": 5.39,
+        "price_eur": 119,
+        "efficiency_pct": 23.0,
+        "outputs": "18 V DC, USB-C, 2× USB-A QC3.0",
+        "note": "Odolný ETFE panel s IP67 za výbornú cenu, hmotnosťou vhodnejší skôr do kempu.",
+    },
 ]
 
 
@@ -688,6 +732,7 @@ BRAND_DOMAINS: dict[str, tuple[str, ...]] = {
     "BioLite": ("bioliteenergy.com",),
     "Soshine": ("soshine.com.cn", "soshine.com"),
     "PowerOak / Voltero": ("poweroak.eu", "voltero.com"),
+    "VEVOR": ("vevor.com", "eur.vevor.com", "vevor.de"),
 }
 
 

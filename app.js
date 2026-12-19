@@ -564,11 +564,19 @@
       els.maxWeightRange.value = els.maxWeightRange.max;
       state.maxWeight = Number(els.maxWeightRange.max);
       els.maxWeightValue.textContent = `${formatNumber(state.maxWeight, 1)} kg`;
+      const weightScaleMax = els.maxWeightRange.nextElementSibling?.lastElementChild;
+      if (weightScaleMax) {
+        weightScaleMax.textContent = `${formatNumber(state.maxWeight, 1)} kg`;
+      }
 
       els.maxPriceRange.max = String(Math.max(maxP, 400));
       els.maxPriceRange.value = els.maxPriceRange.max;
       state.maxPrice = Number(els.maxPriceRange.max);
       els.maxPriceValue.textContent = `${state.maxPrice} €`;
+      const priceScaleMax = els.maxPriceRange.nextElementSibling?.lastElementChild;
+      if (priceScaleMax) {
+        priceScaleMax.textContent = `${state.maxPrice} €`;
+      }
 
       const updated = formatDate(payload.generated_at);
       if (updated) {

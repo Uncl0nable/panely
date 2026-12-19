@@ -14,7 +14,7 @@ python scrape_panels.py
 ```
 
 Skript `scrape_panels.py`:
-- obsahuje **44 reálnych modelov** skladacích solárnych panelov (60 W – 120 W STC),
+- obsahuje **48 reálnych modelov** skladacích solárnych panelov (60 W – 120 W STC),
 - pre každý model dohľadá **3 písomné recenzie / testy** cez DuckDuckGo,
 - pre každý model dohľadá **3 YouTube recenzie** vrátane názvu cez `yt-dlp` (`ytsearch3:`, bez sťahovania videí),
 - uloží výsledky do `data.json` (pre web) a `solarne_panely_prehlad.xlsx` (Excel záloha).
