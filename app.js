@@ -244,6 +244,20 @@
       (Array.isArray(panel.reviews) ? panel.reviews.length : 0) +
       (Array.isArray(panel.youtube_reviews) ? panel.youtube_reviews.length : 0);
 
+    const productUrl = safeUrl(panel.product_url);
+    let productDomain = "";
+    if (productUrl) {
+      try {
+        productDomain = new URL(productUrl).hostname.replace(/^www\./, "");
+      } catch {
+        productDomain = "";
+      }
+    }
+    const productLinkHref =
+      productUrl ||
+      `https://duckduckgo.com/?q=${encodeURIComponent(`${panel.model} solar panel official`)}`;
+    const productLinkLabel = productUrl ? "Stránka produktu ↗" : "Nájsť produkt ↗";
+
     const ddgFallback = `https://duckduckgo.com/?q=${encodeURIComponent(`${panel.model} solar panel review real world output`)}`;
 
     return `
@@ -262,7 +276,11 @@
             ${badges.join("")}
           </div>
 
-          <h3 class="card-title">${escapeHtml(panel.model)}</h3>
+          <h3 class="card-title">
+            <a class="product-title-link" href="${escapeHtml(productLinkHref)}" target="_blank" rel="noopener noreferrer">
+              ${escapeHtml(panel.model)}
+            </a>
+          </h3>
           <p class="card-note">${escapeHtml(panel.note)}</p>
 
           <div class="power-bar-wrap" aria-label="Reálny výkon ${panel.real_power_w} W zo štítkových ${panel.rated_power_w} W">
@@ -295,6 +313,15 @@
           </div>
 
           <div class="side-actions">
+            <a
+              class="btn-product-link"
+              href="${escapeHtml(productLinkHref)}"
+              target="_blank"
+              rel="noopener noreferrer"
+              ${productDomain ? `title="${escapeHtml(productDomain)}"` : ""}
+            >
+              ${productLinkLabel}
+            </a>
             <button
               type="button"
               class="btn-reviews ${isExpanded ? "open" : ""}"
@@ -306,6 +333,7 @@
             <a class="btn-secondary-link" href="${escapeHtml(ddgFallback)}" target="_blank" rel="noopener noreferrer">
               Hľadať aktuálne testy ↗
             </a>
+            ${productDomain ? `<span class="product-domain">${escapeHtml(productDomain)}</span>` : ""}
           </div>
         </div>
 

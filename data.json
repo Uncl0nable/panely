@@ -52,7 +52,8 @@
           "url": "https://www.youtube.com/watch?v=on8DDAuQJpg",
           "channel": "MobileReviewsEh"
         }
-      ]
+      ],
+      "product_url": "https://bigblue-tech.com/products/solarpowa-x60"
     },
     {
       "id": "bigblue-b406-80w",
@@ -102,7 +103,8 @@
           "url": "https://www.youtube.com/watch?v=apaxJCUnpb8",
           "channel": "Pop Nomad Adventures"
         }
-      ]
+      ],
+      "product_url": "https://bigblue-tech.com/"
     },
     {
       "id": "bigblue-solarpowa-100",
@@ -152,7 +154,8 @@
           "url": "https://www.youtube.com/watch?v=ci-hs75jggk",
           "channel": "Jeffery Geer"
         }
-      ]
+      ],
+      "product_url": "https://bigblue-tech.com/collections/solar-panel"
     },
     {
       "id": "anker-solix-ps60",
@@ -202,7 +205,8 @@
           "url": "https://www.youtube.com/watch?v=8Ngk4PdjMqc",
           "channel": "Footprint Hero with Alex Beale"
         }
-      ]
+      ],
+      "product_url": "https://www.ankersolix.com/eu/products/ps60-portable-solar-panel"
     },
     {
       "id": "anker-solix-ps100-bifacial",
@@ -252,7 +256,8 @@
           "url": "https://www.youtube.com/watch?v=8Ngk4PdjMqc",
           "channel": "Footprint Hero with Alex Beale"
         }
-      ]
+      ],
+      "product_url": "https://anker.com.sg/products/anker-solix-ps100-bifacial-portable-solar-panel-100w-power-foldable-dual-sided-solar-charger-as310"
     },
     {
       "id": "anker-625-solar-panel-100w",
@@ -302,7 +307,8 @@
           "url": "https://www.youtube.com/watch?v=8Ngk4PdjMqc",
           "channel": "Footprint Hero with Alex Beale"
         }
-      ]
+      ],
+      "product_url": "https://service.anker.com/article-description/Introduction-to-Anker-625-Solar-Panel-100W"
     },
     {
       "id": "ecoflow-60w-portable-type-c",
@@ -352,7 +358,8 @@
           "url": "https://www.youtube.com/watch?v=LqFiUWi8jxI",
           "channel": "Tech Made Easy"
         }
-      ]
+      ],
+      "product_url": "https://eu.ecoflow.com/products/ecoflow-60w-portable-solar-panel"
     },
     {
       "id": "ecoflow-100w-flexible",
@@ -402,7 +409,8 @@
           "url": "https://www.youtube.com/watch?v=tqfjO_9FYyg",
           "channel": "James Flores"
         }
-      ]
+      ],
+      "product_url": "https://us.ecoflow.com/products/100w-flexible-solar-panel"
     },
     {
       "id": "ecoflow-110w-portable-nextgen",
@@ -452,7 +460,8 @@
           "url": "https://www.youtube.com/watch?v=vM48ej7LhOk",
           "channel": "vuaeco"
         }
-      ]
+      ],
+      "product_url": "https://us.ecoflow.com/products/110w-portable-solar-panel"
     },
     {
       "id": "allpowers-sp026-60w",
@@ -502,7 +511,8 @@
           "url": "https://www.youtube.com/watch?v=hYjIRs76rgE",
           "channel": "Urban Survivor"
         }
-      ]
+      ],
+      "product_url": "https://iallpowers.eu/products/allpowers-sp026-60w-foldable-solar-panelpolysilicon-cells"
     },
     {
       "id": "allpowers-sp012-100w",
@@ -552,7 +562,8 @@
           "url": "https://www.youtube.com/watch?v=ybrUG8aw-Q8",
           "channel": "Ana's Food & Lifestyle"
         }
-      ]
+      ],
+      "product_url": "https://iallpowers.eu/products/allpowers-sp012-solar-panel-100w"
     },
     {
       "id": "allpowers-sp027-100w",
@@ -602,7 +613,8 @@
           "url": "https://www.youtube.com/watch?v=eLtbWeBf8KE",
           "channel": "Survival Superhero"
         }
-      ]
+      ],
+      "product_url": "https://iallpowers.eu/products/allpowers-sp027-solar-panel-100w-polycrystalline-cells"
     },
     {
       "id": "allpowers-sf100-flexible-100w",
@@ -652,7 +664,8 @@
           "url": "https://www.youtube.com/watch?v=OZufp8mJ5BQ",
           "channel": "James Flores"
         }
-      ]
+      ],
+      "product_url": "https://iallpowers.com/products/allpowers-sf100-flexible-solar-panel-100w"
     },
     {
       "id": "jackery-solarsaga-80",
@@ -702,7 +715,8 @@
           "url": "https://www.youtube.com/watch?v=tGSIrcnwWL4",
           "channel": "Italjohn"
         }
-      ]
+      ],
+      "product_url": "https://www.jackery.com/products/solarsaga-80w-solar-panel"
     },
     {
       "id": "jackery-solarsaga-100-air",
@@ -752,7 +766,8 @@
           "url": "https://www.youtube.com/watch?v=o71hDUG_r8E",
           "channel": "Greyson’s Garage"
         }
-      ]
+      ],
+      "product_url": "https://www.jackery.com/products/jackery-solarsaga-100-air"
     },
     {
       "id": "jackery-solarsaga-100",
@@ -802,7 +817,8 @@
           "url": "https://www.youtube.com/watch?v=o71hDUG_r8E",
           "channel": "Greyson’s Garage"
         }
-      ]
+      ],
+      "product_url": "https://www.jackery.com/products/solarsaga-100w-solar-panel"
     },
     {
       "id": "bluetti-pv68",
@@ -852,7 +868,8 @@
           "url": "https://www.youtube.com/watch?v=q8lcjVG0J_E",
           "channel": "Raspberry Rock ASMR"
         }
-      ]
+      ],
+      "product_url": "https://www.bluettipower.com/products/bluetti-pv68-solar-panel"
     },
     {
       "id": "bluetti-pv100",
@@ -902,7 +919,8 @@
           "url": "https://www.youtube.com/watch?v=uYPsW2-R0GU",
           "channel": "Rob"
         }
-      ]
+      ],
+      "product_url": "https://www.bluettipower.com/products/pv100fx-flexible-solar-panel"
     },
     {
       "id": "bluetti-sp120",
@@ -952,7 +970,8 @@
           "url": "https://www.youtube.com/watch?v=ttIilac517s",
           "channel": "MakeUseOf"
         }
-      ]
+      ],
+      "product_url": "https://www.bluettipower.com/products/bluetti-120w-solar-panel"
     },
     {
       "id": "goal-zero-nomad-100",
@@ -1002,7 +1021,8 @@
           "url": "https://www.youtube.com/watch?v=JGe9src4Npw",
           "channel": "Danny Blanchard"
         }
-      ]
+      ],
+      "product_url": "https://goalzero.com/products/nomad-100-solar-panel"
     },
     {
       "id": "renogy-e-flex-80",
@@ -1052,7 +1072,8 @@
           "url": "https://www.youtube.com/watch?v=xG9c1Xx7FhM",
           "channel": "MegaWoodswalker"
         }
-      ]
+      ],
+      "product_url": "https://ca.renogy.com/products/renogy-e-flex-80w-portable-solar-panel"
     },
     {
       "id": "renogy-e-flex-100",
@@ -1102,7 +1123,8 @@
           "url": "https://www.youtube.com/watch?v=nBHQICXr2W0",
           "channel": "Everyday Solar"
         }
-      ]
+      ],
+      "product_url": "https://www.renogy.com/e-flex-100-200w-n-type-portable-solar-panel/"
     },
     {
       "id": "renogy-120w-foldable",
@@ -1152,7 +1174,8 @@
           "url": "https://www.youtube.com/watch?v=zXVuaTBQsAg",
           "channel": "Sailing Sunday"
         }
-      ]
+      ],
+      "product_url": "https://www.renogy.com/collections/solar-panels"
     },
     {
       "id": "nitecore-fsp100",
@@ -1202,7 +1225,8 @@
           "url": "https://www.youtube.com/watch?v=ZN15wcb5UMI",
           "channel": "GeneratorGrid"
         }
-      ]
+      ],
+      "product_url": "https://www.nitecore.com/product/fsp100"
     },
     {
       "id": "ugreen-sc100",
@@ -1252,7 +1276,8 @@
           "url": "https://www.youtube.com/watch?v=8damxIBuI_I",
           "channel": "TUSTIC Tecnologia"
         }
-      ]
+      ],
+      "product_url": "https://ugreen.jp/products/solar-panel-100w-sc100"
     },
     {
       "id": "flexsolar-c60",
@@ -1302,7 +1327,8 @@
           "url": "https://www.youtube.com/watch?v=CfmBikgJtRE",
           "channel": "AskIve Solar"
         }
-      ]
+      ],
+      "product_url": "https://flexsolarenergies.com/products/60w-foldable-solar-panel"
     },
     {
       "id": "flexsolar-c100",
@@ -1352,7 +1378,8 @@
           "url": "https://www.youtube.com/watch?v=9yNd1tFzOao",
           "channel": "2 Standard Deviations"
         }
-      ]
+      ],
+      "product_url": "https://flexsolarenergies.com/products/flexsolar-c100-foldable-solar-panel-charger-100w"
     },
     {
       "id": "flexsolar-c120-pro",
@@ -1402,7 +1429,8 @@
           "url": "https://www.youtube.com/watch?v=ZCcPgxdmOK8",
           "channel": "FlexSolar"
         }
-      ]
+      ],
+      "product_url": "https://flexsolarenergies.com/products/flexsolar-c120-foldable-solar-panel-charger-120w"
     },
     {
       "id": "flashfish-tsp60",
@@ -1452,7 +1480,8 @@
           "url": "https://www.youtube.com/watch?v=9yJS1ZagFsE",
           "channel": "Jason Chen"
         }
-      ]
+      ],
+      "product_url": "https://www.flashfishtech.com/products/flashfish-tsp60-portable-solar-panel-18v-60w-foldable-charger"
     },
     {
       "id": "flashfish-tsp100",
@@ -1502,7 +1531,8 @@
           "url": "https://www.youtube.com/watch?v=oqBkYp6aRAI",
           "channel": "L HR"
         }
-      ]
+      ],
+      "product_url": "https://www.flashfishtech.com/products/flashfish-tsp100-portable-solar-panel-100w-18v-foldable"
     },
     {
       "id": "choetech-sc007-80w",
@@ -1552,7 +1582,8 @@
           "url": "https://www.youtube.com/watch?v=ufTjYxYBoSg",
           "channel": "Aus Power Banks"
         }
-      ]
+      ],
+      "product_url": "https://choetech.com/products/sc007-choetech-80w-18v-solar-charger-with-usb-c-pd-30w"
     },
     {
       "id": "choetech-sc008-120w",
@@ -1602,7 +1633,8 @@
           "url": "https://www.youtube.com/watch?v=zbXcwFEgKg4",
           "channel": "Colin Russell Scottish wild camper"
         }
-      ]
+      ],
+      "product_url": "https://choetech.com/products/choetech-120w-foldable-solar-charger-with-kickstands-18v-dc-60w-pd-type-c"
     },
     {
       "id": "daranener-sp100",
@@ -1652,7 +1684,8 @@
           "url": "https://www.youtube.com/watch?v=8yrn4gn0LCA",
           "channel": "We Review For You"
         }
-      ]
+      ],
+      "product_url": "https://www.daranener.de/products/daranener-100w-solar-panel"
     },
     {
       "id": "rockpals-sp002-60w",
@@ -1702,7 +1735,8 @@
           "url": "https://www.youtube.com/watch?v=aRLoU5-Ai1w",
           "channel": "najie cadir"
         }
-      ]
+      ],
+      "product_url": "https://solarparadise.com/products/rockpals-sp002-foldable-solar-panel"
     },
     {
       "id": "rockpals-sp003-100w",
@@ -1752,7 +1786,8 @@
           "url": "https://www.youtube.com/watch?v=N8jj-bdhsfA",
           "channel": "The Hippie Geeks"
         }
-      ]
+      ],
+      "product_url": "https://solarparadise.com/products/rockpals-sp003-portable-solar-panel"
     },
     {
       "id": "vtoman-vs110",
@@ -1802,7 +1837,8 @@
           "url": "https://www.youtube.com/watch?v=Vc-_6g81a5I",
           "channel": "Last Game Hunter"
         }
-      ]
+      ],
+      "product_url": "https://vtoman.com/products/vtoman-110w-portable-solar-panel"
     },
     {
       "id": "oupes-100w-foldable",
@@ -1852,7 +1888,8 @@
           "url": "https://www.youtube.com/watch?v=sWdTITkHi8E",
           "channel": "Need Want Buy"
         }
-      ]
+      ],
+      "product_url": "https://oupes.com/products/oupes-100-portable-solar-panel"
     },
     {
       "id": "elecaenta-lsfc-60",
@@ -1902,7 +1939,8 @@
           "url": "https://www.youtube.com/watch?v=gsNL39BHDrE",
           "channel": "Fish Sleeping"
         }
-      ]
+      ],
+      "product_url": "https://elecaenta.com/products/lsfc-60w-portable-solar-panel"
     },
     {
       "id": "elecaenta-lsfc-120",
@@ -1952,7 +1990,8 @@
           "url": "https://www.youtube.com/watch?v=BGl_O-vB4LQ",
           "channel": "Jasonoid - Solar Power, Batteries, and More!"
         }
-      ]
+      ],
+      "product_url": "https://elecaenta.com/products/elecaenta-120w-portable-solar-panel"
     },
     {
       "id": "fossibot-sp100-pro-bifacial",
@@ -2002,7 +2041,8 @@
           "url": "https://www.youtube.com/watch?v=XJRwv740e8Q",
           "channel": "The Solar Lab Plus and The Solar Lab"
         }
-      ]
+      ],
+      "product_url": "https://eu.fossibot.com/products/fossibot-sp100-pro"
     },
     {
       "id": "dokio-ffsp-110m",
@@ -2052,7 +2092,8 @@
           "url": "https://www.youtube.com/watch?v=5Dw2XyjygMo",
           "channel": "alex cc"
         }
-      ]
+      ],
+      "product_url": "http://www.dokiosolar.com/product/show-11.html"
     },
     {
       "id": "biolite-solarpanel-100",
@@ -2102,7 +2143,8 @@
           "url": "https://www.youtube.com/watch?v=FlmNVQuhKpY",
           "channel": "Pure Power Solar with Max"
         }
-      ]
+      ],
+      "product_url": "https://www.bioliteenergy.com/products/solarpanel-100"
     },
     {
       "id": "soshine-60w-portable",
@@ -2152,7 +2194,8 @@
           "url": "https://www.youtube.com/watch?v=ONG_dmgfDMg",
           "channel": "SoGenFan"
         }
-      ]
+      ],
+      "product_url": "http://www.soshine.com.cn/c86-1.aspx"
     },
     {
       "id": "poweroak-voltero-s120",
@@ -2192,7 +2235,8 @@
           "url": "https://www.youtube.com/watch?v=j_mRIQR-uZM",
           "channel": "Seppi macht sich Frei !!!"
         }
-      ]
+      ],
+      "product_url": "https://poweroak.eu/solar-panels/voltero-s120-120w-18v-solar-panel-with-sunpower-cells"
     }
   ]
 }

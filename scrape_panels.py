@@ -662,7 +662,101 @@ def fetch_youtube_reviews(model: str, max_results: int = 3, retries: int = 2) ->
     return []
 
 
-def build_record(base: dict[str, Any], reviews: list[dict[str, str]], videos: list[dict[str, str]]) -> dict[str, Any]:
+# Preferované oficiálne domény výrobcov pre presnejší odkaz na produkt
+BRAND_DOMAINS: dict[str, tuple[str, ...]] = {
+    "BigBlue": ("bigblue-tech.com", "ibigblue.com"),
+    "Anker SOLIX": ("anker.com",),
+    "Anker": ("anker.com",),
+    "EcoFlow": ("ecoflow.com",),
+    "Allpowers": ("iallpowers.eu", "iallpowers.com", "allpowers.com"),
+    "Jackery": ("jackery.com",),
+    "Bluetti": ("bluettipower.eu", "bluettipower.com"),
+    "Goal Zero": ("goalzero.com",),
+    "Renogy": ("renogy.com",),
+    "Nitecore": ("nitecore.com", "nitecorestore.com"),
+    "Ugreen": ("ugreen.com",),
+    "FlexSolar": ("flexsolarenergies.com",),
+    "Flashfish": ("flashfishtech.com", "ffflashfish.com"),
+    "Choetech": ("choetech.com",),
+    "DaranEner": ("daranener.com", "daranener.de"),
+    "Rockpals": ("rockpals.com",),
+    "Vtoman": ("vtoman.com",),
+    "Oupes": ("oupes.com",),
+    "Elecaenta": ("elecaenta.com",),
+    "Fossibot": ("fossibot.com",),
+    "Dokio": ("dokiosolar.com", "dokio.com"),
+    "BioLite": ("bioliteenergy.com",),
+    "Soshine": ("soshine.com.cn", "soshine.com"),
+    "PowerOak / Voltero": ("poweroak.eu", "voltero.com"),
+}
+
+
+def fetch_product_url(brand: str, model: str, retries: int = 2) -> str:
+    """Vyhľadá oficiálnu alebo obchodnú stránku produktu cez DDGS."""
+    preferred = BRAND_DOMAINS.get(brand, ())
+    skip_domains = (
+        "youtube.com",
+        "youtu.be",
+        "pinterest.",
+        "facebook.com",
+        "instagram.com",
+        "tiktok.com",
+        "reddit.com",
+        "quora.com",
+        "wikipedia.org",
+    )
+    query = f"{model} solar panel official product page"
+    backends = ["yahoo", "duckduckgo", "bing"] if USING_DDGS else [None]
+
+    for attempt in range(retries + 1):
+        candidates: list[tuple[int, str]] = []
+        for backend in backends:
+            try:
+                with DDGS() as ddgs:
+                    kwargs: dict[str, Any] = {"max_results": 8}
+                    if backend:
+                        kwargs["backend"] = backend
+                    raw_results = list(ddgs.text(query, **kwargs))
+                for rank, item in enumerate(raw_results):
+                    href = (item.get("href") or "").strip()
+                    if not (href.startswith("http://") or href.startswith("https://")):
+                        continue
+                    lower = href.lower()
+                    if any(dom in lower for dom in skip_domains):
+                        continue
+                    score = 100 - rank
+                    if any(dom in lower for dom in preferred):
+                        score += 500
+                    if any(k in lower for k in ("/products/", "/product/", "/solar-panel", "/shop/")):
+                        score += 60
+                    if any(k in lower for k in ("/review", "blog", "forum", "news", "youtube")):
+                        score -= 120
+                    if any(k in lower for k in ("amazon.", "ebay.", "aliexpress.")):
+                        score -= 20
+                    candidates.append((score, href))
+                if candidates:
+                    candidates.sort(key=lambda x: x[0], reverse=True)
+                    if candidates[0][0] >= 500 or backend == "yahoo":
+                        return candidates[0][1]
+            except Exception as exc:
+                msg = str(exc)
+                if "No results found" in msg:
+                    continue
+                wait_s = 1.8 + attempt * 2.0 + random.uniform(0.3, 1.0)
+                print(f"  [Product URL upozornenie] {model} [{backend}]: {exc} -> čakám {wait_s:.1f}s")
+                time.sleep(wait_s)
+        if candidates:
+            candidates.sort(key=lambda x: x[0], reverse=True)
+            return candidates[0][1]
+    return ""
+
+
+def build_record(
+    base: dict[str, Any],
+    reviews: list[dict[str, str]],
+    videos: list[dict[str, str]],
+    product_url: str = "",
+) -> dict[str, Any]:
     rated = base["rated_power_w"]
     real = base["real_power_w"]
     weight = base["weight_kg"]
@@ -682,6 +776,7 @@ def build_record(base: dict[str, Any], reviews: list[dict[str, str]], videos: li
         "category_power": power_category(rated),
         "outputs": base["outputs"],
         "note": base["note"],
+        "product_url": product_url,
         "reviews": reviews,
         "youtube_reviews": videos,
     }
@@ -703,6 +798,7 @@ def export_excel(records: list[dict[str, Any]]) -> None:
             "Cena na reálny watt (EUR/W)": rec["price_per_real_w"],
             "Účinnosť článkov (%)": rec["efficiency_pct"],
             "Výstupy": rec["outputs"],
+            "Odkaz na produkt": rec.get("product_url", ""),
             "Poznámka": rec["note"],
         }
         for i in range(3):
@@ -737,24 +833,28 @@ def main() -> None:
         cached = cache.get(model_id)
         print(f"[{idx:02d}/{len(PANELS)}] {panel['model']} ({panel['rated_power_w']} W / {panel['weight_kg']} kg)")
 
-        if cached and cached.get("reviews") and cached.get("youtube_reviews"):
+        if cached and cached.get("reviews") and cached.get("youtube_reviews") and cached.get("product_url"):
             reviews = cached["reviews"]
             videos = cached["youtube_reviews"]
+            product_url = cached["product_url"]
             print("  -> načítané z lokálnej cache")
         else:
             reviews = (cached or {}).get("reviews") or fetch_web_reviews(panel["model"], max_results=3)
-            time.sleep(random.uniform(1.6, 2.8))
+            time.sleep(random.uniform(1.4, 2.4))
             videos = (cached or {}).get("youtube_reviews") or fetch_youtube_reviews(panel["model"], max_results=3)
-            time.sleep(random.uniform(1.2, 2.4))
+            time.sleep(random.uniform(1.0, 2.0))
+            product_url = (cached or {}).get("product_url") or fetch_product_url(panel["brand"], panel["model"])
+            time.sleep(random.uniform(1.0, 1.8))
 
             cache[model_id] = {
                 "reviews": reviews,
                 "youtube_reviews": videos,
+                "product_url": product_url,
             }
             save_cache(cache)
-            print(f"  -> nájdené: {len(reviews)} recenzií, {len(videos)} YT videí")
+            print(f"  -> nájdené: {len(reviews)} recenzií, {len(videos)} YT videí, URL: {'áno' if product_url else 'nie'}")
 
-        records.append(build_record(panel, reviews, videos))
+        records.append(build_record(panel, reviews, videos, product_url))
 
     payload = {
         "generated_at": datetime.now().isoformat(timespec="seconds"),
