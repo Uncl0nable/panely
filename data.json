@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T23:22:01",
-  "count": 48,
+  "generated_at": "2026-12-20T00:07:14",
+  "count": 49,
   "currency": "EUR",
   "note": "Reálny výkon v teréne je odhad pre letné slnko v strednej Európe (~68–76 % STC). Ceny a hmotnosti sú orientačné.",
   "panels": [
@@ -2420,7 +2420,7 @@
           "channel": "Footprint Hero with Alex Beale"
         }
       ],
-      "dimensions_cm": "61,3 × 60,8 × 7,0 cm"
+      "dimensions_cm": "69,3 × 42,0 × 6,3 cm"
     },
     {
       "id": "vevor-120w-foldable-etfe",
@@ -2473,6 +2473,53 @@
         }
       ],
       "dimensions_cm": "47,9 × 53,5 × 3,0 cm"
+    },
+    {
+      "id": "vevor-100w-bifacial-foldable-16bb",
+      "brand": "VEVOR",
+      "model": "VEVOR 100W Bifacial Foldable 16BB",
+      "rated_power_w": 100,
+      "real_power_w": 76,
+      "weight_kg": 3.7,
+      "price_eur": 95,
+      "power_to_weight_rated": 27.0,
+      "power_to_weight_real": 20.5,
+      "price_per_real_w": 1.25,
+      "efficiency_pct": 24.0,
+      "category_power": "100 W+",
+      "outputs": "MC4, USB-C, USB-A QC3.0, DC",
+      "dimensions_cm": "60,5 × 60,8 × 4,0 cm",
+      "note": "2-dielny obojstranný (bifacial) 16BB N-Type skladací kufrík, IP65, výborná cena na VEVOR EÚ webe.",
+      "product_url": "https://www.vevor.com/solar-panels-c_13594/vevor-100w-bifacial-solar-panel-16bb-n-type-foldable-monocrystalline-solar-panel-charger-24-efficiency-portable-with-mc4-output-usb-a-qc3-0-type-c-dc-ports-for-power-stations-camping-hiking-p_010538076379",
+      "reviews": [
+        {
+          "title": "Reviews for VEVOR 100W Bifacial Solar Panel, 16BB N-Type ...",
+          "url": "https://www.vevor.com/reviews/vevor-100w-bifacial-solar-panel-16bb-n-type-foldable-monocrystalline-solar-panel-charger-24-efficiency-portable-with-mc4-output-usb-a-qc3-0-type-c-dc-ports-for-power-stations-camping-hiking-p_010538076379.html",
+          "snippet": "The highest solar power that I saw was displayed on my power station was 118W. The highest solar power that I saw was displayed on my iPhone was 113W. The test continued until the power station stopped charging at 100%. "
+        },
+        {
+          "title": "VEVOR 100W Bifacial Solar Panel – 24%, -10°C to 65°C Temp",
+          "url": "https://www.vevor.com/solar-panels-c_13594/vevor-100w-bifacial-solar-panel-16bb-n-type-foldable-monocrystalline-solar-panel-charger-24-efficiency-portable-with-mc4-output-usb-a-qc3-0-type-c-dc-ports-for-power-stations-camping-hiking-p_010538076379",
+          "snippet": "Featuring 16BB N-Type high-efficiency monocrystalline solar cells and ≥24% conversion efficiency, this solar panel captures more sunlight and ensures steady, consistent energy output to keep your devices powered."
+        }
+      ],
+      "youtube_reviews": [
+        {
+          "title": "REVIEW (2026): VEVOR 100W Foldable Solar Panel. DETAILS",
+          "url": "https://www.youtube.com/watch?v=frd34TrEhxs",
+          "channel": "Detalles del Producto"
+        },
+        {
+          "title": "Vevor 200W Portable Foldable Solar Panel - TEST -",
+          "url": "https://www.youtube.com/watch?v=PYO17vnzMLw",
+          "channel": "Krzysiek Raus"
+        },
+        {
+          "title": "VEVOR 200W Monocrystalline Solar Panel 18V Mobile off-grid $380 vs $215",
+          "url": "https://www.youtube.com/watch?v=nQaA710Ahh8",
+          "channel": "Marko"
+        }
+      ]
     }
   ]
 }

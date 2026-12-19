@@ -38,7 +38,7 @@ DATA_JSON_PATH = ROOT_DIR / "data.json"
 EXCEL_PATH = ROOT_DIR / "solarne_panely_prehlad.xlsx"
 CACHE_PATH = ROOT_DIR / ".scrape_cache.json"
 
-# 48 reálnych modelov ľahkých skladacích solárnych panelov (60 W – 120 W STC)
+# 49 reálnych modelov ľahkých skladacích solárnych panelov (60 W – 120 W STC)
 # Reálny výkon v teréne (real_power_w) je orientačný odhad pri dobrom letnom slnku
 # v strednej Európe (~68–76 % štítkovej STC hodnoty podľa typu článkov/povrchu).
 PANELS: list[dict[str, Any]] = [
@@ -603,8 +603,20 @@ PANELS: list[dict[str, Any]] = [
         "price_eur": 96,
         "efficiency_pct": 24.0,
         "outputs": "MC4, 30A PWM regulátor, USB-A, USB-C, DC",
-        "dimensions_cm": "61,3 × 60,8 × 7,0 cm",
+        "dimensions_cm": "69,3 × 42,0 × 6,3 cm",
         "note": "Cenovo dostupný 16BB N-Type skladací kit s rámom a 30A regulátorom (IP67). Ťažší — skôr do kempu/auta.",
+    },
+    {
+        "brand": "VEVOR",
+        "model": "VEVOR 100W Bifacial Foldable 16BB",
+        "rated_power_w": 100,
+        "real_power_w": 76,
+        "weight_kg": 3.70,
+        "price_eur": 95,
+        "efficiency_pct": 24.0,
+        "outputs": "MC4, USB-C, USB-A QC3.0, DC",
+        "dimensions_cm": "60,5 × 60,8 × 4,0 cm",
+        "note": "2-dielny obojstranný (bifacial) 16BB N-Type skladací kufrík, IP65, výborná cena na VEVOR EÚ webe.",
     },
     {
         "brand": "VEVOR",
